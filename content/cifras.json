@@ -1615,17 +1615,73 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0h47il-q3gnk",
-          "label": "Aviso",
-          "chordBg": "#6a1b4d",
+          "id": "blk-mx0nul25-pqfr9",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
           "chordText": "#ffffff",
           "lyricBg": "transparent",
           "lyricColor": "",
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "TOM: C",
-          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+          "chords": "C  G  Dm  F  ·  C  G  Dm  F/C  C4",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0nul25-r729q",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C  G  Dm  F",
+          "lyrics": "Desculpe, estou um pouco atrasado, mas espero que ainda dê tempo\nDe dizer que andei errado, e eu entendo\nAs suas queixas tão justificáveis, e a falta que eu fiz nessa semana\nCoisas que pareceriam óbvias, até pra uma criança",
+          "detail": "             C\nDesculpe, estou um pouco atrasado\n       G\nMas espero que ainda dê tempo\n      Dm                           F\nDe dizer que andei errado, e eu entendo\n          C\nAs suas queixas tão justificáveis\n            G\nE a falta que eu fiz nessa semana\n Dm\nCoisas que pareceriam óbvias\n  F\nAté pra uma criança"
+        },
+        {
+          "id": "blk-mx0nul25-st056",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "C  G  Bb2  F ",
+          "lyrics": "Por onde andei, enquanto você me procurava?\nSerá que eu sei que você é mesmo\nTudo aquilo que me faltava?",
+          "detail": "    C\nPor onde andei\n            G\nEnquanto você me procurava?\n   Bb2                   F\nSerá que eu sei que você é mesmo\n                       C\nTudo aquilo que me faltava?"
+        },
+        {
+          "id": "blk-mx0nul25-1wepv",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Amor, eu sinto a sua falta, e a falta é a morte da esperança\nComo o dia em que roubaram o seu carro, deixou uma lembrança\nQue a vida é mesmo coisa muito frágil, uma bobagem, uma irrelevância\nDiante da eternidade do amor, de quem se ama",
+          "detail": "          C\nAmor, eu sinto a sua falta\n               G\nE a falta é a morte da esperança\n        Dm\nComo o dia em que roubaram o seu carro\n    F\nDeixou uma lembrança\n              C\nQue a vida é mesmo coisa muito frágil\n       G\nUma bobagem, uma irrelevância\n  Dm                      F\nDiante da eternidade do amor\nDe quem se ama"
+        },
+        {
+          "id": "blk-mx0nul25-cub8s",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "C  G  Bb2  F",
+          "lyrics": "Por onde andei, enquanto você me procurava?\nE o que eu te dei, foi muito pouco ou quase nada\nE o que eu deixei? Algumas roupas penduradas\nSerá que eu sei que você é mesmo tudo, aquilo que me faltava?",
+          "detail": "    C\nPor onde andei\n            G\nEnquanto você me procurava?\n      Bb2\nE o que eu te dei\n           F\nFoi muito pouco ou quase nada\n\n      C\nE o que eu deixei?\n         G\nAlgumas roupas penduradas\n   Bb2\nSerá que eu sei que\n        F\nVocê é mesmo tudo\n                  C\nAquilo que me faltava?"
         }
       ]
     },
@@ -1801,7 +1857,9 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "A9  A7M(9)  D  Dm",
-          "lyrics": "Hoje é o dia, eu quase posso tocar o silêncio\nA casa vazia, só as coisas que você não quis\nMe fazem companhia, eu fico à vontade"
+          "lyrics": "Hoje é o dia, eu quase posso tocar o silêncio\nA casa vazia, só as coisas que você não quis\nMe fazem companhia, eu fico à vontade",
+          "lineSpacing": 80,
+          "detail": " A9       A7M(9)\nHoje é o dia\n     D               Dm\nEu quase posso tocar o silêncio\n   A9     A7M(9)\nA casa vazia\n D                  Dm\nSó as coisas que você não quis\n    A9          A7M(9)\nMe fazem companhia\n    D\nEu fico à vontade"
         },
         {
           "id": "blk-mx0nmh9y-srgbr",
@@ -1813,8 +1871,9 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Bm  D  Bm  D  Dm",
-          "lyrics": "Com a sua ausência aaaahhhh...\nEu já me acostumei a esquecer"
+          "chords": "Dm  Bm  D  ·  Bm  D  Dm",
+          "lyrics": "Com a sua ausência aaaahhhh...\nEu já me acostumei a esquecer",
+          "detail": "       Dm             Bm       D\nCom a sua ausência aaaahhhh...\n           Bm        D         Dm\nEu já me acostumei a esquecer"
         },
         {
           "id": "blk-mx0nmh9y-bob1e",
@@ -1827,7 +1886,8 @@
           "lyricItalic": true,
           "interleaved": false,
           "chords": "A9  A5+(9)  D7M  E",
-          "lyrics": "Tudo que vai, deixa o gosto, deixa as fotos\nQuanto tempo faz, deixa os dedos, deixa a memória\nEu nem me lembro"
+          "lyrics": "Tudo que vai, deixa o gosto, deixa as fotos\nQuanto tempo faz, deixa os dedos, deixa a memória\nEu nem me lembro",
+          "detail": "          A9\nTudo que vai\n         A5+(9)          D7M\nDeixa o gosto, deixa as fotos\n  E           A9\nQuanto tempo faz\n          A5+(9)           D7M\nDeixa os dedos, deixa a memória\n    E\nEu nem me lembro"
         },
         {
           "id": "blk-mx0nmh9y-a5su7",
@@ -1840,7 +1900,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "A9  A7M(9)  D  Dm",
-          "lyrics": "Salas e quartos, somem sem deixar vestígio\nSeu rosto em pedaços, misturado com o que não sobrou\nDo que eu sentia"
+          "lyrics": "Salas e quartos, somem sem deixar vestígio\nSeu rosto em pedaços, misturado com o que não sobrou\nDo que eu sentia",
+          "detail": " A9       A7M(9)\nSalas e quartos\n D                   Dm\nSomem sem deixar vestígio\n     A9         A7M(9)\nSeu rosto em pedaços\n D                   Dm\nMisturado com o que não sobrou\n     A9       A7M(9)\nDo que eu sentia"
         },
         {
           "id": "blk-mx0nmh9y-hi19w",
@@ -1852,8 +1913,9 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Bm  D  Bm  D  Dm",
-          "lyrics": "Eu lembro dos filmes que eu nunca vi\nPassando sem parar em algum lugar"
+          "chords": "D  Dm  Bm  ·  D  Bm  D  Dm",
+          "lyrics": "Eu lembro dos filmes que eu nunca vi\nPassando sem parar em algum lugar",
+          "detail": "    D                        Dm    Bm\nEu lembro dos filmes que eu nunca vi\nD           Bm             D         Dm\n  Passando sem parar em algum lugar"
         },
         {
           "id": "blk-mx0nmh9y-p3liu",
@@ -1866,7 +1928,8 @@
           "lyricItalic": true,
           "interleaved": false,
           "chords": "REFRÃO + 2ª VEZ",
-          "lyrics": "Fica o gosto, ficam as fotos\nQuanto tempo faz, ficam os dedos, fica a memória\nEu nem me lembro mais"
+          "lyrics": "Fica o gosto, ficam as fotos\nQuanto tempo faz, ficam os dedos, fica a memória\nEu nem me lembro mais",
+          "detail": "        A5+(9)          D7M\nFica o gosto, ficam as fotos\n  E           A9\nQuanto tempo faz\n          A5+(9)          D7M\nFicam os dedos, fica a memória\n    E\nEu nem me lembro mais"
         },
         {
           "id": "blk-mx0nmh9y-u8r5o",
@@ -1892,7 +1955,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "A  Bm/A  D  Dm6",
-          "lyrics": "Quanto tempo, eu já nem sei mais o que é meu"
+          "lyrics": "Quanto tempo, eu já nem sei mais o que é meu",
+          "detail": "        A                Bm/A\nQuanto tempo, eu já nem sei\n              D  Dm6\nmais o que é meu"
         },
         {
           "id": "blk-mx0nmh9y-jooj0",
@@ -1905,7 +1969,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "A  A5-  A11  Dm7",
-          "lyrics": "Nem quando, nem onde"
+          "lyrics": "Nem quando, nem onde",
+          "detail": "      A        A5-  A11  Dm7\nNem quando, nem onde"
         },
         {
           "id": "blk-mx0nmh9y-urkve",
@@ -1931,7 +1996,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "A5+(9)  D7M  E  A9  (repete)",
-          "lyrics": "Eu nem me lembro mais (4x)"
+          "lyrics": "Eu nem me lembro mais (4x)",
+          "detail": "    A5+(9)        D7M\nEu nem me lembro mais\n    E             A9\nEu nem me lembro mais\n    A5+(9)        D7M\nEu nem me lembro mais\n    E\nEu nem me lembro mais"
         }
       ]
     },
@@ -1966,8 +2032,9 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Bm7  Em7  A  [ACÚSTICO]  ·  BATERIA ENTRA EM \"EU TENTEI\"",
-          "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar"
+          "chords": "Bm7  Em7  A  [ACÚSTICO]  ",
+          "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar",
+          "detail": "        Bm       Em\nEu cheguei a deixar\n    A\nVestígios pra você me achar\n       Bm\nFoi assim\n           Em          A\nQue entreguei meu coração devagar\n       Bm        Em\nEu tentei te roubar\n     A\nAos poucos pra você notar\n        Bm\nQue fui eu\n        Em           A\nTe guardei onde ninguém vai tirar"
         },
         {
           "id": "blk-mx0nm4uu-57i8y",
@@ -1980,7 +2047,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "Bm7  Em7  A",
-          "lyrics": "No fundo dos meus olhos (olhos)\nPra dentro da memória te levei\nAmor, você me tentou, ô Carla"
+          "lyrics": "No fundo dos meus olhos (olhos)\nPra dentro da memória te levei\nAmor, você me tentou, ô Carla",
+          "detail": "    Bm            Em\nNo fundo dos meus olhos\n     A                      Bm\nPra dentro da memória te levei\n  Em             A\nAmor, você me tentou"
         },
         {
           "id": "blk-mx0nm4uu-1xss3",
@@ -1993,7 +2061,8 @@
           "lyricItalic": true,
           "interleaved": false,
           "chords": "D  G  Em7  A",
-          "lyrics": "Eu te amei como jamais\nUm outro alguém vai te amar\nAntes que o sol pudesse acordar\nEu te amei, ô Carla, ô Carla"
+          "lyrics": "Eu te amei como jamais\nUm outro alguém vai te amar\nAntes que o sol pudesse acordar\nEu te amei, ô Carla, ô Carla",
+          "detail": "        D\nOh! Carla\n      G          Em\nEu te amei como jamais\n             A           D\nUm outro alguém vai te amar\n          G               Em\nAntes que o sol pudesse acordar\n        A\nEu te amei\n        D\nOh! Carla"
         },
         {
           "id": "blk-mx0nm4uu-8wtpu",
@@ -2006,7 +2075,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "[ACÚSTICO]  ·  ENTRA BATERIA EM \"VESTÍGIOS\"",
-          "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar"
+          "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar",
+          "detail": "        Bm       Em\nEu cheguei a deixar\n    A\nVestígios pra você me achar\n       Bm\nFoi assim\n           Em          A\nQue entreguei meu coração devagar\n       Bm        Em\nEu tentei te roubar\n     A\nAos poucos pra você notar\n        Bm\nQue fui eu\n        Em           A\nTe guardei onde ninguém vai tirar"
         },
         {
           "id": "blk-mx0nm4uu-fu6u3",
@@ -2031,7 +2101,7 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO  (termina em C)",
+          "chords": "REFRÃO ",
           "lyrics": ""
         },
         {
@@ -2110,7 +2180,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "G  Em7  A  Bm",
-          "lyrics": "Eu te amei, oh Carla"
+          "lyrics": "Eu te amei, oh Carla",
+          "detail": "G       Em  A      Bm\nEu te amei, oh Carla"
         },
         {
           "id": "blk-mx0nm4uu-916bq",
@@ -2123,7 +2194,8 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "Em7  A  C  D",
-          "lyrics": "Eu te amei, oh Carla"
+          "lyrics": "Eu te amei, oh Carla",
+          "detail": "Em      A          C  D\nEu te amei, oh Carla"
         }
       ]
     },
@@ -2755,11 +2827,11 @@
       "title": "PRIMEIROS ERROS",
       "artist": "Capital Inicial",
       "key": "D",
-      "bpm": "124 BPM",
+      "bpm": "",
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "pe-1",
+          "id": "blk-mx0nxktc-jfsaj",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2768,24 +2840,67 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "INTRO: D  A  Em  G  (2x — Violão + Voz)",
+          "chords": "D  E/D  (2x)  ·  D  D7M(9)  G/B  (2x)",
           "lyrics": ""
         },
         {
-          "id": "pe-2",
-          "label": "Estrofe",
-          "chordBg": "#e8eaee",
+          "id": "blk-mx0nxktc-zp52i",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
           "chordText": "#111111",
-          "lyricBg": "transparent",
+          "lyricBg": "#f1f3f5",
           "lyricColor": "",
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "D   A   Em   G",
-          "lyrics": "Meu caminho é cada manhã\nNão procure saber onde estou\nMeu destino não é de ninguém\nE eu não deixo os meus passos no chão"
+          "chords": "D  D7M(9)",
+          "lyrics": "Meu caminho é cada manhã, não procure saber onde estou",
+          "detail": "D        D7M(9)\n  Meu caminho é cada manhã\nD         D7M(9)\n  Não procure saber onde estou"
         },
         {
-          "id": "pe-3",
+          "id": "blk-mx0nxktc-r9by9",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7(11)  Bm7(9/11)  A4(7)  D",
+          "lyrics": "Meu destino não é de ninguém, e eu não deixo os meus passos no chão",
+          "detail": "Bm7(11)         Bm7(9/11)\n        Meu destino não é de ninguém\nBm7(11)           A4(7)                    D\n        E eu não deixo os meus passos no chão"
+        },
+        {
+          "id": "blk-mx0nxktc-5l32h",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "D7M(9)  D",
+          "lyrics": "Se você não entende não vê, se não me vê não entende",
+          "detail": "      D7M(9)             D\nSe você não entende não vê\n           D7M(9)\nSe não me vê não entende"
+        },
+        {
+          "id": "blk-mx0nxktc-w3i7w",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7(11)  Bm7(9/11)  G7M",
+          "lyrics": "Não procure saber onde estou, se o meu jeito te surpreende",
+          "detail": "Bm7(11)         Bm7(9/11)         Bm7(11)\n        Não procure saber onde estou\n          Bm7(9/11)     G7M\nSe o meu jeito te surpreende"
+        },
+        {
+          "id": "blk-mx0nxktc-ha2dl",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2794,8 +2909,130 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO:  G   A   Bm   A/C#",
-          "lyrics": "Se um dia eu pudesse ver\nMeu passado inteiro\nE fizesse parar de chover\nNos primeiros erros..."
+          "chords": "G7M  G4+(6)  Em7",
+          "lyrics": "Se o meu corpo virasse sol, se a minha mente virasse sol",
+          "detail": "          G4+(6)        G7M\nSe o meu corpo virasse sol\n            G4+(6)        Em7\nSe a minha mente virasse sol"
+        },
+        {
+          "id": "blk-mx0nxktc-6eu7r",
+          "label": "",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "Em7(13)  Em7",
+          "lyrics": "Mas só chove, chove, chove, chove",
+          "detail": "         Em7(13)    Em7\nMas só chove, chove\n  Em7(13)\nChove, chove"
+        },
+        {
+          "id": "blk-mx0nxktc-uswij",
+          "label": "Passagem",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "D  D7M(9)  G/B  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0nxktc-zjprv",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "D  D7M(9)",
+          "lyrics": "Se um dia eu pudesse ver, meu passado inteiro",
+          "detail": "D        D7M(9)\n  Se um dia eu pudesse ver\nD         D7M(9)\n  Meu passado inteiro"
+        },
+        {
+          "id": "blk-mx0nxktc-lql8q",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7(11)  Bm7(9/11)",
+          "lyrics": "E fizesse parar de chover, nos primeiros erros",
+          "detail": "Bm7(11)      Bm7(9/11)         Bm7(11)\n        E fizesse parar de chover\n        Bm7(9/11)\nNos primeiros erros"
+        },
+        {
+          "id": "blk-mx0nxktc-n2679",
+          "label": "Refrão 2x",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO 2X",
+          "lyrics": "",
+          "detail": "G7M      G4+(6)        G7M\n    Meu corpo virasse sol\n       G4+(6)        Em7\nMinha mente virasse sol\n         Em7(13)    Em7\nMas só chove, chove\n  Em7(13)\nChove, chove\n\nG7M      G4+(6)        G7M\n    Meu corpo virasse sol\n       G4+(6)       Em7\nMinha mente viraria\n         Em7(13)    Em7\nMas só chove, chove\n  Em7(13)\nChove, chove"
+        },
+        {
+          "id": "blk-mx0nxktc-p8e5q",
+          "label": "Passagem",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "D  E/D  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0nxktc-0q1c5",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "SEGUNDA PARTE (repete)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0nxktc-14hhh",
+          "label": "Refrão 3x",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO 3X",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0nxktc-wowje",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "D  D7M(9)  G/B  (2x)  ·  D  E/D  D",
+          "lyrics": ""
         }
       ]
     },
@@ -3237,5 +3474,5 @@
       ]
     }
   ],
-  "salvoEm": "2026-11-28T16:58:49.785Z"
+  "salvoEm": "2026-11-28T17:15:07.548Z"
 }
