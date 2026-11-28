@@ -34,9 +34,14 @@
     G: [3, 2, 0, 0, 0, 3], G7: [3, 2, 0, 0, 0, 1], 'G7M': [3, 2, 0, 0, 0, 2], Gadd9: [3, 0, 0, 2, 0, 3], G6: [3, 2, 0, 0, 0, 0],
     Gsus4: [3, 3, 0, 0, 1, 3],
     A: [X, 0, 2, 2, 2, 0], Am: [X, 0, 2, 2, 1, 0], A7: [X, 0, 2, 0, 2, 0], Am7: [X, 0, 2, 0, 1, 0], 'A7M': [X, 0, 2, 1, 2, 0],
-    Asus4: [X, 0, 2, 2, 3, 0], Asus2: [X, 0, 2, 2, 0, 0], A5: [X, 0, 2, 2, X, X], Aadd9: [X, 0, 2, 4, 2, 0], A6: [X, 0, 2, 2, 2, 2],
+    Asus4: [X, 0, 2, 2, 3, 0], Asus2: [X, 0, 2, 2, 0, 0], A5: [X, 0, 2, 2, X, X], Aadd9: [X, 0, 7, 6, 0, 0], A6: [X, 0, 2, 2, 2, 2],
     Am6: [X, 0, 2, 2, 1, 2], A7sus4: [X, 0, 2, 0, 3, 0], Am9: [X, 0, 2, 4, 1, 0], A9: [X, 0, 2, 4, 2, 3],
     B7: [X, 2, 1, 2, 0, 2],
+  };
+  // Outras posições comuns, mostradas depois da principal (◀ ▶)
+  const EXTRA = {
+    Aadd9: [[X, 0, 2, 4, 2, 0]],
+    Cadd9: [[X, 3, 2, 0, 3, 3]],
   };
   const QUALITY_NAME = {
     '': 'maior', m: 'menor', 7: 'com sétima', m7: 'menor com sétima', '7M': 'com sétima maior', m7M: 'menor com sétima maior',
@@ -104,6 +109,7 @@
     const flatName = { 'A#': 'Bb', 'D#': 'Eb', 'G#': 'Ab', 'C#': 'Db', 'F#': 'Gb' }[rootName];
     const open = OPEN[rootName + q.key] || (flatName && OPEN[flatName + q.key]);
     if (open) add({ frets: open.slice(), barre: 0 });
+    (EXTRA[rootName + q.key] || []).forEach((f) => add({ frets: f.slice(), barre: 0 }));
     const shapes = [];
     if (E_SHAPE[q.key]) shapes.push(moved(E_SHAPE[q.key], (idx - 4 + 12) % 12));
     if (A_SHAPE[q.key]) shapes.push(moved(A_SHAPE[q.key], (idx - 9 + 12) % 12));

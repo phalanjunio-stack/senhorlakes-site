@@ -18,6 +18,7 @@
   // Palco ao vivo (ver "PALCO AO VIVO"): aqui em cima porque renderStageView() já usa na carga
   const PALCO_KEY = 'cifrapalco_palco_v1';
   let wakeLockAtual = null; // versão web: tela acesa no palco
+  const blocosAbertos = new Set(); // partes com a cifra completa aberta (tocar na parte abre/fecha)
   let palcoUltimoEnviado = '';
   let palcoUltimoTs = 0;
   let palcoUltimaResposta = null;
@@ -970,6 +971,31 @@
         return section(pairsHtml);
       }
 
+      // Cifra completa (acordes em cima de cada linha, estilo Cifra Club): fica escondida e
+      // abre ao tocar na parte, para a folha continuar curta no tablet.
+      const detalhe = String(block.detail || '').replace(/\s+$/, '');
+      if (detalhe) {
+        const linhas = detalhe.split('\n').map((l) => {
+          if (!l.trim()) return '<div class="sheet-full-gap"></div>';
+          const ehAcorde = analyzeChordLine(l).words.some((w) => w.chord)
+            && analyzeChordLine(l).words.every((w) => w.chord || !/[A-Za-zÀ-ÿ]{2,}/.test(w.core));
+          return ehAcorde
+            ? `<div class="sheet-full-chords">${chordLineHtml(l)}</div>`
+            : `<div class="sheet-full-lyric">${formatInlineLyrics(l)}</div>`;
+        }).join('');
+        const aberta = blocosAbertos.has(block.id);
+        const compacto = (() => {
+          const cl = (block.chords || '').split('\n').filter((l) => l.trim().length > 0);
+          const ch = cl.length ? `<div class="sheet-chord-stack${chordBg ? ' sheet-chord-stack--tinted' : ''}">${cl.map((line) => `<div class="sheet-chord-line">${chordLineHtml(line)}</div>`).join('')}</div>` : '';
+          const ll = (block.lyrics || '').split('\n');
+          const ly = ll.some((l) => l.trim()) ? `<div class="sheet-lyrics">${ll.map((line) => (line.trim() ? `<span class="sheet-lyric-line">${lyricSpan(line)}</span>` : '<span class="sheet-lyric-line">&nbsp;</span>')).join('')}</div>` : '';
+          return ch + ly;
+        })();
+        const marcador = `<span class="sheet-full-hint" aria-hidden="true">${aberta ? '▴ resumo' : '▾ cifra completa'}</span>`;
+        const titulo = `<h2 class="sheet-block-label">${escapeHtml(label)}${marcador}</h2>`;
+        return `<section class="sheet-block sheet-block--expansivel${aberta ? ' is-aberta' : ''}" data-block-id="${escapeHtml(block.id)}" style="${blockVars.join(';')}">${titulo}<div class="sheet-compacta">${compacto}</div><div class="sheet-completa">${linhas}</div></section>`;
+      }
+
       const chordLines = (block.chords || '').split('\n').filter((l) => l.trim().length > 0);
       const chordHtml = chordLines.length
         ? `<div class="sheet-chord-stack${chordBg ? ' sheet-chord-stack--tinted' : ''}">${chordLines.map((line) => `<div class="sheet-chord-line">${chordLineHtml(line)}</div>`).join('')}</div>`
@@ -1325,6 +1351,14 @@
               </div>
               <textarea class="block-textarea block-textarea--lyrics" data-field="lyrics" rows="${Math.max(2, Math.min(8, (block.lyrics || '').split('\n').length))}" placeholder="Digite a letra aqui...">${escapeHtml(block.lyrics || '')}</textarea>
             </div>
+
+            <details class="block-field-group block-detail" ${block.detail ? 'open' : ''}>
+              <summary class="block-field-label">
+                <span>Cifra completa (aparece ao tocar na parte)</span>
+                <small>Opcional</small>
+              </summary>
+              <textarea class="block-textarea block-textarea--detail" data-field="detail" rows="${Math.max(3, Math.min(14, (block.detail || '').split('\n').length))}" placeholder="Cole aqui do Cifra Club: acordes em cima da letra, linha a linha">${escapeHtml(block.detail || '')}</textarea>
+            </details>
           </div>
         </div>
       `;
@@ -2917,6 +2951,20 @@
       if (document.visibilityState === 'visible' && state.activeView === 'stage') manterTelaAcesa(true);
     });
   }
+
+  // Tocar numa parte que tem cifra completa abre/fecha (sem mexer nos controles do palco)
+  document.addEventListener('click', (e) => {
+    const sec = e.target.closest && e.target.closest('.sheet-block--expansivel');
+    if (!sec || e.target.closest('.chord-tap')) return;
+    e.stopPropagation();
+    const id = sec.dataset.blockId;
+    const abrir = !sec.classList.contains('is-aberta');
+    if (abrir) blocosAbertos.add(id); else blocosAbertos.delete(id);
+    sec.classList.toggle('is-aberta', abrir);
+    const dica = sec.querySelector('.sheet-full-hint');
+    if (dica) dica.textContent = abrir ? '▴ resumo' : '▾ cifra completa';
+    if (state.activeView === 'stage') requestAnimationFrame(() => fitSongToViewport());
+  }, true);
 
   // =========================================================
   // PALCO AO VIVO — no show, o admin transmite a música e a banda acompanha

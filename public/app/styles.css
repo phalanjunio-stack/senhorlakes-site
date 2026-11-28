@@ -2752,3 +2752,16 @@ body.is-mobile-ui .backup-actions-grid {
 .stage-live-dot.is-follow { background: #4ec7c6; }
 .stage-live-dot[hidden] { display: none; }
 @keyframes palco-pisca { 50% { opacity: .35; } }
+
+/* ===== Cifra completa (abre ao tocar na parte) ===== */
+.sheet-block--expansivel { cursor: pointer; }
+.sheet-full-hint { margin-left: 8px; font-size: .78em; font-weight: 700; letter-spacing: .04em; text-transform: none; opacity: .55; }
+.sheet-completa { display: none; }
+.sheet-block--expansivel.is-aberta .sheet-compacta { display: none; }
+.sheet-block--expansivel.is-aberta .sheet-completa { display: block; }
+.sheet-full-chords, .sheet-full-lyric { font-family: 'Courier New', 'Cascadia Mono', 'Roboto Mono', 'Droid Sans Mono', monospace; white-space: pre; line-height: 1.18; overflow-x: auto; }
+.sheet-full-chords { font-weight: 800; color: var(--sheet-chord-ink); font-size: calc(15px * var(--sheet-scale) * var(--blk-chord-scale)); }
+.sheet-full-lyric { font-weight: 700; font-size: calc(15px * var(--sheet-scale) * var(--blk-lyric-scale)); margin-bottom: 3px; }
+.sheet-full-gap { height: .6em; }
+.block-detail summary { cursor: pointer; list-style: revert; }
+.block-textarea--detail { font-family: 'Courier New', monospace; font-weight: 700; white-space: pre; }
