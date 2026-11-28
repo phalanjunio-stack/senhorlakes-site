@@ -28,6 +28,8 @@ export interface Env {
   GITHUB_TOKEN: string;
   /** "dono/repositorio" */
   GITHUB_REPO: string;
+  /** Senha da banda (aba Cifras), no mesmo formato pbkdf2$… da senha do painel. */
+  BANDA_SENHA_HASH?: string;
 }
 
 const COOKIE = "sessao";
@@ -359,6 +361,207 @@ const json = (corpo: unknown, inicio: ResponseInit = {}) =>
     headers: { "content-type": "application/json; charset=utf-8", ...(inicio.headers ?? {}) },
   });
 
+/* ── Cifras da banda ───────────────────────────────────────
+   O repertório do CifraPalco (o programa do PC, o app do celular e a
+   aba /cifras do site) mora em content/cifras.json, aqui no GitHub.
+
+   Dois papéis:
+     • admin  — quem sabe a senha (BANDA_SENHA_HASH). Lê e grava.
+     • membro — quem leu o QR Code de convite do admin. Só lê.
+   O programa e o celular guardam a chave e mandam no cabeçalho
+   Authorization; o site guarda num cookie. A chave vale um ano e
+   morre sozinha se a senha mudar. */
+
+const ARQUIVO_CIFRAS = "content/cifras.json";
+const COOKIE_BANDA = "banda";
+const DURACAO_BANDA = 60 * 60 * 24 * 365;
+
+/* O programa do PC fala de http://127.0.0.1 e o app do celular de um
+   arquivo local: sem estes cabeçalhos o navegador deles barra a resposta.
+   Não vai cookie nesse caminho, só a chave no Authorization. */
+const CORS = {
+  "access-control-allow-origin": "*",
+  "access-control-allow-methods": "GET, PUT, POST, OPTIONS",
+  "access-control-allow-headers": "authorization, content-type",
+  "access-control-max-age": "86400",
+};
+
+const jsonCifras = (corpo: unknown, inicio: ResponseInit = {}) =>
+  json(corpo, { ...inicio, headers: { ...CORS, ...(inicio.headers ?? {}) } });
+
+/** Pedaço do hash da senha que vai dentro da chave: trocou a senha, a chave antiga não vale mais. */
+const marcaDaSenha = (hash: string) => (hash.split("$")[3] ?? "").slice(0, 12);
+
+type Papel = "admin" | "membro";
+
+async function criarChaveBanda(env: Env, papel: Papel = "admin"): Promise<string> {
+  const corpo = base64Url(
+    new TextEncoder().encode(
+      JSON.stringify({
+        tipo: papel === "admin" ? "banda" : "membro",
+        senha: marcaDaSenha(env.BANDA_SENHA_HASH ?? ""),
+        expira: Math.floor(Date.now() / 1000) + DURACAO_BANDA,
+      }),
+    ),
+  );
+  const assinatura = await crypto.subtle.sign(
+    "HMAC",
+    await chaveDeAssinatura(env.SESSAO_SEGREDO),
+    new TextEncoder().encode(corpo),
+  );
+  return `${corpo}.${base64Url(new Uint8Array(assinatura))}`;
+}
+
+/** Devolve o papel de quem tem a chave, ou null se ela não vale. */
+async function papelDaChave(token: string | null, env: Env): Promise<Papel | null> {
+  if (!token || !env.BANDA_SENHA_HASH) return null;
+  const [corpo, assinatura] = token.split(".");
+  if (!corpo || !assinatura) return null;
+  const confere = await crypto.subtle.verify(
+    "HMAC",
+    await chaveDeAssinatura(env.SESSAO_SEGREDO),
+    deBase64Url(assinatura),
+    new TextEncoder().encode(corpo),
+  );
+  if (!confere) return null;
+  try {
+    const dados = JSON.parse(new TextDecoder().decode(deBase64Url(corpo)));
+    if (dados.expira <= Math.floor(Date.now() / 1000) || dados.senha !== marcaDaSenha(env.BANDA_SENHA_HASH)) return null;
+    return dados.tipo === "banda" ? "admin" : dados.tipo === "membro" ? "membro" : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Admin (chave, cookie ou login do painel), membro, ou ninguém. */
+async function papelDoPedido(pedido: Request, env: Env): Promise<Papel | null> {
+  const cabecalho = pedido.headers.get("authorization") ?? "";
+  const chave = cabecalho.startsWith("Bearer ") ? cabecalho.slice(7).trim() : null;
+  const pelaChave = await papelDaChave(chave, env);
+  if (pelaChave) return pelaChave;
+  const peloCookie = await papelDaChave(lerCookie(pedido, COOKIE_BANDA), env);
+  if (peloCookie) return peloCookie;
+  return (await sessaoVale(lerCookie(pedido, COOKIE), env)) ? "admin" : null;
+}
+
+function cookieDaBanda(token: string, segundos: number): string {
+  return `${COOKIE_BANDA}=${token}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${segundos}`;
+}
+
+type Repertorio = { songs: unknown[]; setlists: unknown[]; salvoEm?: string };
+
+/** Lê content/cifras.json. Arquivo que ainda não existe é repertório vazio, não erro. */
+async function lerCifras(env: Env): Promise<{ dados: Repertorio; versao: string | null } | null> {
+  const url = `https://api.github.com/repos/${env.GITHUB_REPO}/contents/${ARQUIVO_CIFRAS}?ref=${RAMO}`;
+  const resposta = await fetch(url, { headers: cabecalhosGitHub(env) });
+  if (resposta.status === 404) return { dados: { songs: [], setlists: [] }, versao: null };
+  if (!resposta.ok) return null;
+  const corpo = (await resposta.json()) as { content?: string; sha: string; size?: number };
+  let texto: string;
+  if (corpo.content) {
+    texto = base64ParaTexto(corpo.content.replace(/\n/g, ""));
+  } else {
+    /* Acima de 1 MB o GitHub não manda o conteúdo junto; busca o arquivo cru. */
+    const cru = await fetch(url, {
+      headers: { ...cabecalhosGitHub(env), accept: "application/vnd.github.raw" },
+    });
+    if (!cru.ok) return null;
+    texto = await cru.text();
+  }
+  const dados = JSON.parse(texto) as Repertorio;
+  return {
+    dados: { songs: dados.songs ?? [], setlists: dados.setlists ?? [], salvoEm: dados.salvoEm },
+    versao: corpo.sha,
+  };
+}
+
+async function atenderCifras(pedido: Request, rota: string, env: Env): Promise<Response> {
+  if (pedido.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+
+  if (!env.BANDA_SENHA_HASH) {
+    return jsonCifras({ erro: "senha da banda não configurada", faltando: ["BANDA_SENHA_HASH"] }, { status: 503 });
+  }
+
+  if (rota === "/api/cifras/entrar" && pedido.method === "POST") {
+    const { senha } = (await pedido.json().catch(() => ({}))) as { senha?: string };
+    if (typeof senha !== "string" || !(await senhaConfere(senha, env.BANDA_SENHA_HASH))) {
+      return jsonCifras({ erro: "senha não confere" }, { status: 401 });
+    }
+    const chave = await criarChaveBanda(env, "admin");
+    return jsonCifras(
+      { ok: true, chave, papel: "admin" },
+      { headers: { "set-cookie": cookieDaBanda(chave, DURACAO_BANDA) } },
+    );
+  }
+
+  /* Quem abriu o link do QR Code no navegador: troca a chave do convite por cookie */
+  if (rota === "/api/cifras/convite/entrar" && pedido.method === "POST") {
+    const { chave } = (await pedido.json().catch(() => ({}))) as { chave?: string };
+    const papel = await papelDaChave(typeof chave === "string" ? chave : null, env);
+    if (!papel) return jsonCifras({ erro: "convite vencido ou trocado" }, { status: 401 });
+    return jsonCifras({ ok: true, papel }, { headers: { "set-cookie": cookieDaBanda(chave as string, DURACAO_BANDA) } });
+  }
+
+  if (rota === "/api/cifras/sair" && pedido.method === "POST") {
+    return jsonCifras({ ok: true }, { headers: { "set-cookie": cookieDaBanda("", 0) } });
+  }
+
+  const papel = await papelDoPedido(pedido, env);
+  if (!papel) return jsonCifras({ erro: "fora" }, { status: 401 });
+
+  if (rota === "/api/cifras" && pedido.method === "GET") {
+    const atual = await lerCifras(env);
+    return atual
+      ? jsonCifras({ ...atual, papel }, { headers: { "cache-control": "no-store" } })
+      : jsonCifras({ erro: "não consegui ler" }, { status: 502 });
+  }
+
+  /* Daqui para baixo, só o admin */
+  if (papel !== "admin") return jsonCifras({ erro: "só o admin muda as cifras" }, { status: 403 });
+
+  /* O admin gera o convite (só leitura) que vira QR Code no tablet dele */
+  if (rota === "/api/cifras/convite" && pedido.method === "POST") {
+    const chave = await criarChaveBanda(env, "membro");
+    const origem = new URL(pedido.url).origin;
+    return jsonCifras({ ok: true, chave, link: `${origem}/cifras/#convite=${chave}` });
+  }
+
+  if (rota === "/api/cifras" && pedido.method === "PUT") {
+    const { dados, versao, resumo } = (await pedido.json().catch(() => ({}))) as {
+      dados?: Repertorio;
+      versao?: string | null;
+      resumo?: string;
+    };
+    if (!dados || !Array.isArray(dados.songs) || !Array.isArray(dados.setlists)) {
+      return jsonCifras({ erro: "repertório inválido (songs/setlists)" }, { status: 400 });
+    }
+    const salvo: Repertorio = { songs: dados.songs, setlists: dados.setlists, salvoEm: new Date().toISOString() };
+    const texto = `${JSON.stringify(salvo, null, 2)}\n`;
+    const titulo = String(resumo ?? "").replace(/[\r\n]+/g, " ").trim().slice(0, 80);
+    const resposta = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/contents/${ARQUIVO_CIFRAS}`, {
+      method: "PUT",
+      headers: { ...cabecalhosGitHub(env), "content-type": "application/json" },
+      body: JSON.stringify({
+        message: `Cifras: ${titulo || "repertório atualizado"} (CifraPalco)`,
+        content: textoParaBase64(texto),
+        sha: versao ?? undefined,
+        branch: RAMO,
+        committer: { name: "CifraPalco", email: env.ADMIN_EMAIL },
+      }),
+    });
+    /* 409/422: o arquivo mudou desde que quem pediu leu. Quem pediu lê de
+       novo, junta as duas versões e manda outra vez. */
+    if (resposta.status === 409 || resposta.status === 422) {
+      return jsonCifras({ erro: "mudou no meio" }, { status: 409 });
+    }
+    if (!resposta.ok) return jsonCifras({ erro: "não consegui gravar" }, { status: 502 });
+    const corpo = (await resposta.json()) as { content?: { sha?: string } };
+    return jsonCifras({ ok: true, versao: corpo.content?.sha ?? null, salvoEm: salvo.salvoEm });
+  }
+
+  return jsonCifras({ erro: "rota não existe" }, { status: 404 });
+}
+
 /* ── Porta de entrada ──────────────────────────────────── */
 
 export default {
@@ -398,6 +601,9 @@ async function atender(pedido: Request, env: Env): Promise<Response> {
         { status: 503 },
       );
     }
+
+    /* Cifras da banda: senha própria, fora do login do painel */
+    if (rota === "/api/cifras" || rota.startsWith("/api/cifras/")) return atenderCifras(pedido, rota, env);
 
     /* Entrar */
     if (rota === "/api/entrar" && pedido.method === "POST") {
