@@ -51,39 +51,15 @@ No Windows: abra o Terminal, vá até a pasta do site e rode
   process.exit(1);
 }
 
-/* node scripts/gerar-senha.mjs --banda
-   Gera só a senha da banda (aba Cifras do site, programa e celular). */
-const BANDA = process.argv.includes("--banda");
+const senha = (await perguntar("Senha que você quer usar no painel: ")).trim();
 
-const senha = (
-  await perguntar(BANDA ? "Senha da banda (aba Cifras): " : "Senha que você quer usar no painel: ")
-).trim();
-
-if (senha.length < (BANDA ? 6 : 10)) {
-  console.error(
-    BANDA
-      ? "\nCurta demais. Use pelo menos 6 caracteres.\n"
-      : "\nCurta demais. Use pelo menos 10 caracteres — essa senha abre o site inteiro.\n",
-  );
+if (senha.length < 10) {
+  console.error("\nCurta demais. Use pelo menos 10 caracteres — essa senha abre o site inteiro.\n");
   process.exit(1);
 }
 
 const sal = randomBytes(16);
 const hash = pbkdf2Sync(senha, sal, VOLTAS, 32, "sha256");
-
-if (BANDA) {
-  console.log(`
-Cole este valor na Cloudflare, em Settings → Variables and Secrets,
-como "Secret" (não como "Text"):
-
-BANDA_SENHA_HASH
-pbkdf2$${VOLTAS}$${sal.toString("base64")}$${hash.toString("base64")}
-
-Passe a senha para a banda. Trocar este valor depois desconecta todo mundo
-(site, programa e celulares) até entrarem com a senha nova.
-`);
-  process.exit(0);
-}
 
 console.log(`
 Cole estes dois valores na Cloudflare, em Settings → Variables and Secrets.
