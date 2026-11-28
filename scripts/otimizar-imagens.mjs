@@ -42,9 +42,14 @@ const TETO_DESENHO = 800;
 
 const EXTENSOES = new Set([".jpg", ".jpeg", ".png", ".webp"]);
 
+/* public/apk é o pacote de atualização do app CifraPalco: o celular confere o
+   hash de cada arquivo, então ele precisa sair publicado byte a byte igual. */
+const NAO_MEXER = new Set([path.join(ORIGEM, "apk")]);
+
 async function* imagens(pasta) {
   for (const item of await readdir(pasta, { withFileTypes: true })) {
     const caminho = path.join(pasta, item.name);
+    if (item.isDirectory() && NAO_MEXER.has(caminho)) continue;
     if (item.isDirectory()) yield* imagens(caminho);
     else if (EXTENSOES.has(path.extname(item.name).toLowerCase())) yield caminho;
   }
