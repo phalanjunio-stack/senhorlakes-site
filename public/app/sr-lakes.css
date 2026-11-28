@@ -1,0 +1,934 @@
+/* =====================================================================
+   SR LAKES — identidade visual do cartaz
+   Fundo de pôster (navy + retícula + faixas turquesa/dourado),
+   cartões de papel com contorno grosso e sombra de adesivo.
+   Carregado por último: só cuida de cores, bordas, fontes e sombras.
+   A folha de cifra (prévia / palco / PDF) mantém o visual próprio.
+   ===================================================================== */
+
+@media screen {
+
+/* ---------- Tokens ---------- */
+#appShell,
+body .studio-dialog,
+body .color-popover,
+body .toast {
+  --sr-ink: #0b1218;
+  --sr-ink-2: #16222c;
+  --sr-ink-3: #1f2f3b;
+  --sr-paper: #f5ede0;
+  --sr-paper-2: #ede1cc;
+  --sr-card: #fffaf1;
+  --sr-teal: #4ec7c6;
+  --sr-teal-ink: #0c6766;
+  --sr-gold: #f0b429;
+  --sr-gold-ink: #6e4b00;
+  --sr-orange: #e35d3d;
+  --sr-orange-ink: #a8361b;
+  --sr-muted: #4d5862;
+  --sr-line: 2px solid var(--sr-ink);
+  --sr-shadow-sm: 2px 2px 0 var(--sr-ink);
+  --sr-shadow: 3px 3px 0 var(--sr-ink);
+  --sr-shadow-lg: 5px 5px 0 var(--sr-ink);
+  --sr-display: 'Rubik', 'Nunito', 'Segoe UI', sans-serif;
+  --sr-text: 'Nunito', 'Segoe UI', system-ui, sans-serif;
+  --sr-dots: radial-gradient(circle, rgba(11, 18, 24, 0.13) 1px, transparent 1.6px) 0 0 / 7px 7px;
+  --sr-dots-light: radial-gradient(circle, rgba(245, 237, 224, 0.08) 1px, transparent 1.7px) 0 0 / 8px 8px;
+}
+
+/* Áreas claras (papel): editor, repertórios, janelas e seletor de cor */
+#appShell #viewEditor,
+#appShell #viewSetlist,
+body .studio-dialog,
+body .color-popover {
+  --bg-deep: #ffffff;
+  --bg-panel: var(--sr-paper);
+  --bg-elevated: #ffffff;
+  --bg-hover: #fbf0da;
+  --border-subtle: rgba(11, 18, 24, 0.2);
+  --border-strong: var(--sr-ink);
+  --text-main: var(--sr-ink);
+  --text-muted: var(--sr-muted);
+  --text-dim: #6c7680;
+  --gold: var(--sr-gold);
+  --gold-strong: #d99a12;
+  --gold-glow: transparent;
+  --teal: var(--sr-teal-ink);
+  --teal-glow: transparent;
+  --danger: var(--sr-orange-ink);
+  --font-ui: var(--sr-text);
+  --font-display: var(--sr-display);
+  color-scheme: light;
+  color: var(--sr-ink);
+}
+
+/* ---------- Fundo de pôster ---------- */
+#appShell {
+  background:
+    var(--sr-dots-light),
+    linear-gradient(116deg, transparent 0 58%, rgba(78, 199, 198, 0.17) 58% 66%, transparent 66%),
+    linear-gradient(116deg, transparent 0 69%, rgba(240, 180, 41, 0.15) 69% 73%, transparent 73%),
+    linear-gradient(116deg, transparent 0 9%, rgba(227, 93, 61, 0.1) 9% 11%, transparent 11%),
+    var(--sr-ink);
+}
+#appShell :is(button, input, select, textarea) { font-family: var(--sr-text); }
+#appShell :is(button, summary, select, input, textarea):focus-visible,
+body .studio-dialog :is(button, input, select, textarea, label):focus-visible {
+  outline: 3px solid var(--sr-teal);
+  outline-offset: 2px;
+}
+#appShell :is(#viewEditor, #viewSetlist) ::-webkit-scrollbar-thumb,
+body .studio-dialog ::-webkit-scrollbar-thumb { background: rgba(11, 18, 24, 0.28); }
+#appShell :is(#viewEditor, #viewSetlist) ::-webkit-scrollbar-thumb:hover { background: rgba(11, 18, 24, 0.5); }
+
+/* ---------- Barra do topo ---------- */
+#appShell .topbar {
+  --text-main: var(--sr-paper);
+  --text-muted: #c9c1b3;
+  background: var(--sr-ink);
+  border-bottom: 3px solid var(--sr-gold);
+  backdrop-filter: none;
+}
+#appShell .brand-mark {
+  background: var(--sr-paper);
+  border: 2px solid var(--sr-gold);
+  border-radius: 10px;
+  transform: rotate(-4deg);
+}
+#appShell .brand-mark img { filter: none; }
+#appShell .brand-name {
+  color: var(--sr-paper);
+  font-family: var(--sr-display);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+#appShell .brand-tag {
+  color: var(--sr-teal);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+#appShell .main-nav {
+  background: var(--sr-ink-2);
+  border: 1.5px solid rgba(245, 237, 224, 0.16);
+}
+#appShell .nav-pill {
+  color: #e9e0d0;
+  font-weight: 800;
+}
+#appShell .nav-pill:hover { color: #fff; background: rgba(245, 237, 224, 0.08); }
+#appShell .nav-pill.active,
+#appShell .nav-pill.active:not(.nav-pill--stage) {
+  background: var(--sr-gold);
+  color: var(--sr-ink);
+  box-shadow: 2px 2px 0 var(--sr-teal);
+}
+#appShell .nav-pill--stage:not(.active) { color: var(--sr-gold); }
+#appShell .nav-pill--stage.active {
+  background: var(--sr-teal);
+  color: var(--sr-ink);
+  box-shadow: 2px 2px 0 var(--sr-gold);
+}
+#appShell .icon-chip {
+  background: var(--sr-ink-2);
+  border: 1.5px solid rgba(245, 237, 224, 0.2);
+  color: var(--sr-paper);
+  font-weight: 800;
+}
+#appShell .icon-chip:hover { border-color: var(--sr-gold); background: var(--sr-ink-3); }
+#appShell .icon-chip svg { color: var(--sr-gold); }
+#appShell .status-dot--ready { background: var(--sr-teal); box-shadow: 0 0 0 2px rgba(78, 199, 198, 0.25); }
+#appShell .status-dot--gold { background: var(--sr-gold); box-shadow: 0 0 0 2px rgba(240, 180, 41, 0.25); }
+#appShell .status-dot--warn { background: var(--sr-orange); box-shadow: 0 0 0 2px rgba(227, 93, 61, 0.3); }
+
+/* ---------- Faixa do cartaz ---------- */
+#appShell .band-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.2fr);
+  align-items: stretch;
+  height: clamp(118px, 10.5vw, 168px);
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--sr-paper);
+  border: 0;
+  border-bottom: 3px solid var(--sr-ink);
+}
+body.stage-pure-mode #appShell .band-banner { display: none; }
+#appShell .band-banner::after { content: none; }
+#appShell .band-banner-signature {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px 92px 10px clamp(18px, 3.2vw, 48px);
+  border: 0;
+  background:
+    var(--sr-dots),
+    linear-gradient(152deg, transparent 0 56%, var(--sr-gold) 56% 64%, transparent 64%),
+    var(--sr-paper);
+}
+#appShell .band-banner-signature::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  width: clamp(58px, 5.6vw, 88px);
+  aspect-ratio: 160 / 219;
+  transform: translateY(-50%) rotate(7deg);
+  background: url(sr-lakes-adesivo.png) center / contain no-repeat;
+  filter: drop-shadow(2px 3px 0 rgba(11, 18, 24, 0.45));
+}
+#appShell .band-banner-name {
+  width: fit-content;
+  margin: 0;
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-size: clamp(28px, 3.1vw, 50px);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  transform: rotate(-3deg);
+}
+#appShell .band-banner-name span {
+  display: block;
+  width: fit-content;
+  margin-top: 6px;
+  padding: 0.06em 0.2em 0.08em;
+  background: var(--sr-teal);
+  color: var(--sr-ink);
+  border: 2.5px solid var(--sr-ink);
+  box-shadow: 3px 3px 0 var(--sr-ink);
+  white-space: nowrap;
+}
+#appShell .band-banner-genre {
+  margin: 12px 0 0;
+  color: var(--sr-ink);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+#appShell .band-banner-cover {
+  position: relative;
+  min-width: 0;
+  background: var(--sr-ink);
+  border-left: 3px solid var(--sr-ink);
+}
+#appShell .band-banner-photo {
+  position: absolute;
+  inset: 0;
+  z-index: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  filter: none;
+}
+
+/* ---------- Painéis (cartões de papel sobre o pôster) ---------- */
+@media (min-width: 821px) {
+  body:not(.is-mobile-ui) #appShell :is(#viewEditor, #viewSetlist).view--active {
+    padding: 14px 16px 16px;
+    gap: 14px;
+    background: transparent;
+  }
+}
+#appShell :is(#viewEditor, #viewSetlist).view--active { background: transparent; }
+#appShell #viewEditor .panel,
+#appShell #viewSetlist .panel {
+  background: var(--sr-paper);
+  border: 2.5px solid var(--sr-ink);
+  border-radius: 14px;
+  box-shadow: 5px 5px 0 rgba(78, 199, 198, 0.85);
+  color: var(--sr-ink);
+}
+#appShell #viewEditor .panel--library,
+#appShell #viewSetlist .panel--setlist-left { box-shadow: 5px 5px 0 rgba(240, 180, 41, 0.9); }
+#appShell #viewEditor .panel--preview { box-shadow: 5px 5px 0 rgba(227, 93, 61, 0.85); }
+body.is-mobile-ui #appShell #viewEditor .panel,
+body.is-mobile-ui #appShell #viewSetlist .panel {
+  border-width: 0 0 2.5px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+#appShell :is(#viewEditor, #viewSetlist) .panel-header {
+  border-bottom: 2.5px solid var(--sr-ink);
+}
+#appShell :is(#viewEditor, #viewSetlist) .panel-header h2,
+#appShell :is(#viewEditor, #viewSetlist) .panel-header h3 {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+#appShell :is(#viewEditor, #viewSetlist) .panel-sub {
+  color: rgba(11, 18, 24, 0.72);
+  font-weight: 800;
+}
+#appShell #viewEditor .panel--library .panel-header,
+#appShell #viewSetlist .panel--setlist-left > .panel-header:first-child {
+  background: var(--sr-dots), var(--sr-gold);
+}
+#appShell #viewSetlist .panel--setlist-left .panel-header--tight {
+  border-bottom: 0;
+  background: transparent;
+}
+#appShell #viewSetlist .panel--setlist-left .panel-header h2 { font-size: 17px; }
+#appShell #viewSetlist .panel--setlist-left .panel-header--tight h3 { font-size: 16px; }
+#appShell .divider-line {
+  height: 0;
+  margin: 4px 16px;
+  background: none;
+  border-top: 2px dashed rgba(11, 18, 24, 0.3);
+}
+
+/* ---------- Botões ---------- */
+#appShell :is(#viewEditor, #viewSetlist) .btn,
+body .studio-dialog .btn,
+body .color-popover .btn {
+  border: 2px solid var(--sr-ink);
+  border-radius: 9px;
+  font-weight: 800;
+  box-shadow: var(--sr-shadow-sm);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.12s ease;
+}
+#appShell :is(#viewEditor, #viewSetlist) .btn:hover,
+body .studio-dialog .btn:hover { transform: translate(-1px, -1px); box-shadow: var(--sr-shadow); filter: none; }
+#appShell :is(#viewEditor, #viewSetlist) .btn:active,
+body .studio-dialog .btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--sr-ink); }
+#appShell :is(#viewEditor, #viewSetlist) .btn--gold,
+body .studio-dialog .btn--gold,
+#appShell #btnNewSong,
+#appShell #btnOpenCurrentInStage,
+#appShell #btnPlaySetlist {
+  background: var(--sr-gold);
+  color: var(--sr-ink);
+}
+#appShell :is(#viewEditor, #viewSetlist) .btn--gold:hover,
+body .studio-dialog .btn--gold:hover,
+#appShell #btnOpenCurrentInStage:hover { background: #ffc94d; }
+#appShell :is(#viewEditor, #viewSetlist) .btn--ghost,
+body .studio-dialog .btn--ghost,
+body .color-popover .btn--ghost {
+  background: #fff;
+  color: var(--sr-ink);
+}
+#appShell :is(#viewEditor, #viewSetlist) .btn--ghost:hover,
+body .studio-dialog .btn--ghost:hover { background: #fff4dc; }
+#appShell #viewEditor #btnOpenCurrentInStage { background: var(--sr-gold); color: var(--sr-ink); }
+#appShell #viewEditor #btnOpenCurrentInStage:hover { background: #ffc94d; }
+#appShell #viewEditor #btnShowEditorPreview { background: var(--sr-teal); color: var(--sr-ink); }
+#appShell #viewEditor #btnNewSong,
+#appShell #viewSetlist #btnNewSetlist {
+  background: var(--sr-ink);
+  color: var(--sr-gold);
+  border-color: var(--sr-ink);
+  box-shadow: 2px 2px 0 rgba(11, 18, 24, 0.35);
+}
+#appShell #viewEditor #btnNewSong:hover,
+#appShell #viewSetlist #btnNewSetlist:hover { background: var(--sr-ink-3); }
+#appShell .btn--danger-ghost,
+#appShell #btnDeleteSong {
+  background: #fff;
+  border-color: var(--sr-ink);
+  color: var(--sr-orange-ink);
+}
+#appShell .btn--danger-ghost:hover,
+#appShell #btnDeleteSong:hover { background: var(--sr-orange); color: #fff; }
+#appShell .link-danger,
+body .studio-dialog .link-danger {
+  color: var(--sr-orange-ink);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#appShell .btn-mini {
+  background: #fff;
+  border: 1.5px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+#appShell .btn-mini:hover { background: var(--sr-gold); color: var(--sr-ink); border-color: var(--sr-ink); }
+
+/* ---------- Campos ---------- */
+#appShell :is(#viewEditor, #viewSetlist) :is(.search-wrap input, .meta-input, .font-select),
+body .studio-dialog .studio-input {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  border-radius: 9px;
+  color: var(--sr-ink);
+  font-weight: 700;
+}
+#appShell :is(#viewEditor, #viewSetlist) :is(.search-wrap input, .meta-input, .font-select):focus,
+body .studio-dialog .studio-input:focus { border-color: var(--sr-teal-ink); }
+#appShell :is(#viewEditor, #viewSetlist) .search-wrap svg { color: var(--sr-ink); }
+#appShell :is(#viewEditor, #viewSetlist) input::placeholder,
+#appShell :is(#viewEditor, #viewSetlist) textarea::placeholder,
+body .studio-dialog input::placeholder { color: #7d8790; }
+
+/* ---------- Lista de músicas / repertórios / biblioteca ---------- */
+#appShell :is(.song-item, .setlist-tab, .pool-card) {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  border-radius: 10px;
+  box-shadow: var(--sr-shadow-sm);
+  color: var(--sr-ink);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.12s ease;
+}
+#appShell :is(.song-item, .setlist-tab, .pool-card):hover {
+  background: #fff6e2;
+  border-color: var(--sr-ink);
+  transform: translate(-1px, -1px);
+  box-shadow: var(--sr-shadow);
+}
+#appShell :is(.song-item, .setlist-tab).active {
+  background: var(--sr-teal);
+  border-color: var(--sr-ink);
+  box-shadow: var(--sr-shadow);
+  color: var(--sr-ink);
+}
+#appShell :is(.song-item-title, .setlist-tab-name, .pool-card-title) {
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+#appShell :is(.song-item-artist, .setlist-tab-sub, .pool-card-meta) { color: var(--sr-muted); font-weight: 700; }
+#appShell :is(.song-item, .setlist-tab).active :is(.song-item-artist, .setlist-tab-sub) { color: rgba(11, 18, 24, 0.78); }
+#appShell .key-pill,
+#appShell :is(.song-item, .setlist-tab, .set-card) .key-pill,
+#appShell :is(.song-item, .setlist-tab).active .key-pill {
+  background: var(--sr-ink);
+  border: 0;
+  color: var(--sr-gold);
+  font-family: var(--sr-display);
+  font-weight: 700;
+}
+#appShell .pool-add-btn {
+  background: var(--sr-gold);
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+#appShell .pool-add-btn:hover { background: var(--sr-teal); color: var(--sr-ink); }
+
+/* ---------- Editor: cabeçalho da música ---------- */
+#appShell #viewEditor .song-meta-bar {
+  background: var(--sr-dots), var(--sr-paper);
+  border-bottom: 2.5px solid var(--sr-ink);
+}
+#appShell .song-title-label {
+  color: var(--sr-teal-ink);
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+#appShell .meta-title-input,
+#appShell #songTitleInput {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+#appShell .meta-title-input:focus { border-bottom-color: var(--sr-teal-ink); }
+#appShell .key-control {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  border-radius: 9px;
+}
+#appShell .key-label { color: var(--sr-ink); font-weight: 800; letter-spacing: 0.1em; }
+#appShell .meta-key-input { color: var(--sr-teal-ink); font-family: var(--sr-display); font-weight: 800; }
+
+#appShell #viewEditor .quick-add-bar {
+  background: var(--sr-paper-2);
+  border-bottom: 2px dashed rgba(11, 18, 24, 0.35);
+}
+#appShell #viewEditor .quick-add-label {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+#appShell #viewEditor .preset-chip {
+  background: var(--chip, #333);
+  color: var(--chip-ink, #fff);
+  border: 2px solid var(--sr-ink);
+  border-radius: 999px;
+  box-shadow: var(--sr-shadow-sm);
+  font-weight: 800;
+  padding-inline: 11px;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+#appShell #viewEditor .preset-chip:hover { filter: none; transform: translate(-1px, -1px) rotate(-2deg); box-shadow: var(--sr-shadow); }
+#appShell #viewEditor .editor-tip { background: transparent; color: var(--sr-muted); font-weight: 700; border-bottom: 0; }
+#appShell #viewEditor .editor-tip code { background: var(--sr-ink); color: var(--sr-gold); }
+
+/* ---------- Editor: blocos da música ---------- */
+#appShell .block-card {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  border-radius: 12px;
+  box-shadow: var(--sr-shadow);
+}
+#appShell .block-card:focus-within { border-color: var(--sr-ink); box-shadow: 4px 4px 0 var(--sr-teal-ink); }
+#appShell .block-card.dragging { box-shadow: 5px 5px 0 var(--sr-gold); }
+#appShell .block-card.drag-over { box-shadow: 0 -4px 0 0 var(--sr-teal-ink), var(--sr-shadow); }
+#appShell .block-card-head {
+  background: var(--sr-card);
+  border-bottom: 2px solid var(--sr-ink);
+  border-radius: 10px 10px 0 0;
+}
+#appShell .block-color-dot {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--sr-ink);
+  border-radius: 50%;
+}
+#appShell .block-number { color: var(--sr-muted); font-family: var(--sr-display); font-weight: 700; }
+#appShell .block-label-input {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+#appShell .drag-grip { color: var(--sr-ink); }
+#appShell .block-icon-btn {
+  background: #fff;
+  border: 1.5px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+#appShell .block-icon-btn:hover { background: var(--sr-gold); color: var(--sr-ink); }
+#appShell .block-icon-btn--del:hover { background: var(--sr-orange); color: #fff; }
+#appShell .block-field-label {
+  color: var(--sr-ink);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+#appShell .block-field-label small { color: var(--sr-muted); letter-spacing: 0; text-transform: none; }
+#appShell .block-textarea {
+  background: #fff;
+  border: 2px solid rgba(11, 18, 24, 0.55);
+  border-radius: 9px;
+  color: var(--sr-ink);
+}
+#appShell .block-textarea:focus { border-color: var(--sr-ink); box-shadow: 0 0 0 3px rgba(78, 199, 198, 0.45); outline: none; }
+#appShell .block-textarea--chords { color: var(--sr-teal-ink); font-weight: 800; }
+#appShell .block-textarea--lyrics { color: var(--sr-ink); font-weight: 600; }
+#appShell .mode-switch-inline { color: var(--sr-ink); font-weight: 700; }
+#appShell .block-appearance { border-top: 2px dashed rgba(11, 18, 24, 0.2); }
+#appShell .block-appearance summary { color: var(--sr-ink); font-weight: 800; }
+#appShell .block-appearance summary:hover { color: var(--sr-teal-ink); }
+#appShell .appearance-icon { color: var(--sr-gold-ink); }
+#appShell .style-toolbar {
+  background: var(--sr-card);
+  border: 1.5px dashed rgba(11, 18, 24, 0.45);
+}
+#appShell :is(.color-trigger-btn, .size-stepper, .fmt-toggle) {
+  background: #fff;
+  border: 1.5px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 700;
+}
+#appShell .color-trigger-btn:hover { background: #fff4dc; border-color: var(--sr-ink); }
+#appShell .color-trigger-dot { border: 1.5px solid var(--sr-ink); }
+#appShell .color-trigger-caret,
+#appShell .size-stepper-label { color: var(--sr-muted); }
+#appShell .size-stepper-val { color: var(--sr-teal-ink); font-weight: 800; }
+#appShell .size-step-btn {
+  background: var(--sr-card);
+  border: 1.5px solid var(--sr-ink);
+  color: var(--sr-ink);
+}
+#appShell .size-step-btn:hover { background: var(--sr-gold); color: var(--sr-ink); border-color: var(--sr-ink); }
+#appShell .fmt-toggle.active { background: var(--sr-ink); color: var(--sr-gold); border-color: var(--sr-ink); }
+#appShell .toolbar-sep { background: rgba(11, 18, 24, 0.25); }
+#appShell .empty-state { border: 2px dashed rgba(11, 18, 24, 0.4); color: var(--sr-muted); font-weight: 700; }
+
+/* ---------- Editor: folha de palco (prévia) ---------- */
+#appShell #viewEditor .panel--preview { background: var(--sr-paper-2); }
+#appShell #viewEditor .panel--preview .panel-header { background: var(--sr-dots), var(--sr-teal); }
+#appShell #viewEditor .panel--preview .preview-controls :is(.btn-seg, .font-select, .btn) {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+  box-shadow: none;
+}
+#appShell #viewEditor .panel--preview .preview-controls .btn-seg.active {
+  background: var(--sr-ink);
+  color: var(--sr-paper);
+}
+#appShell .panel--preview .preview-scroll { background: var(--sr-dots), var(--sr-paper-2); }
+#appShell .panel--preview .sheet-paper {
+  border: 2px solid var(--sr-ink);
+  box-shadow: 4px 4px 0 var(--sr-ink);
+}
+
+/* ---------- Repertórios: cabeçalho do show ---------- */
+#appShell #viewSetlist .panel--setlist-board { background: var(--sr-paper); }
+#appShell #viewSetlist .setlist-hero {
+  --text-main: var(--sr-paper);
+  position: relative;
+  background:
+    var(--sr-dots-light),
+    linear-gradient(118deg, transparent 0 63%, rgba(78, 199, 198, 0.9) 63% 69%, transparent 69%),
+    linear-gradient(118deg, transparent 0 71%, rgba(240, 180, 41, 0.95) 71% 74%, transparent 74%),
+    var(--sr-ink);
+  border-bottom: 2.5px solid var(--sr-ink);
+  border-radius: 11px 11px 0 0;
+  color: var(--sr-paper);
+}
+body.is-mobile-ui #appShell #viewSetlist .setlist-hero { border-radius: 0; }
+#appShell #viewSetlist .setlist-hero .section-eyebrow {
+  color: var(--sr-gold);
+  font-weight: 800;
+  letter-spacing: 0.2em;
+}
+#appShell #viewSetlist .setlist-title-input {
+  color: var(--sr-paper);
+  font-family: var(--sr-display);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+#appShell #viewSetlist .setlist-title-input:focus { border-bottom-color: var(--sr-gold); }
+#appShell #viewSetlist .setlist-meta-pills .meta-input {
+  background: var(--sr-ink-2);
+  border: 1.5px solid rgba(245, 237, 224, 0.35);
+  color: var(--sr-paper);
+}
+#appShell #viewSetlist .setlist-meta-pills .meta-input::placeholder { color: #a9a294; }
+#appShell #viewSetlist .stat-pill {
+  background: var(--sr-gold);
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+#appShell #viewSetlist .stat-pill--teal { background: var(--sr-teal); }
+#appShell #viewSetlist .setlist-hero .btn--ghost {
+  background: rgba(11, 18, 24, 0.55);
+  border-color: rgba(245, 237, 224, 0.7);
+  color: var(--sr-paper);
+  box-shadow: none;
+}
+#appShell #viewSetlist .setlist-hero .btn--ghost:hover { background: var(--sr-paper); color: var(--sr-ink); transform: none; }
+#appShell #viewSetlist #btnPlaySetlist {
+  border-color: var(--sr-ink);
+  box-shadow: 3px 3px 0 var(--sr-teal);
+}
+#appShell #viewSetlist #btnPlaySetlist:hover { background: #ffc94d; box-shadow: 4px 4px 0 var(--sr-teal); }
+
+/* ---------- Repertórios: sequência do show ---------- */
+#appShell #viewSetlist .setlist-drop-hint {
+  background: transparent;
+  border-bottom: 2px dashed rgba(11, 18, 24, 0.3);
+  color: var(--sr-muted);
+}
+#appShell #viewSetlist .setlist-order-title {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-size: 17px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+#appShell #viewSetlist .setlist-order-help { color: var(--sr-muted); font-weight: 700; }
+#appShell #viewSetlist .setlist-cards { background: transparent; }
+#appShell #viewSetlist .setlist-cards.drop-target-active { outline: 2px dashed var(--sr-teal-ink); outline-offset: -6px; }
+#appShell .set-card {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  border-radius: 12px;
+  box-shadow: var(--sr-shadow);
+  color: var(--sr-ink);
+}
+#appShell .set-card::before { width: 6px; }
+#appShell .set-card:hover {
+  background: #fff6e2;
+  border-color: var(--sr-ink);
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--sr-ink);
+}
+#appShell .set-card.drag-over { box-shadow: 0 -4px 0 0 var(--sr-teal-ink), var(--sr-shadow); }
+#appShell .set-card-num {
+  background: var(--sr-gold);
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-weight: 800;
+}
+#appShell .set-card-title {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+#appShell .set-card-sub { color: var(--sr-muted); font-weight: 700; }
+#appShell .set-card-actions .block-icon-btn[data-set-action="play"] {
+  background: var(--sr-teal);
+  color: var(--sr-ink);
+}
+#appShell .set-divider-card {
+  background: var(--sr-dots), var(--sr-teal);
+  border: 2px solid var(--sr-ink);
+  border-radius: 9px;
+  box-shadow: var(--sr-shadow-sm);
+}
+#appShell .set-divider-tag {
+  background: var(--sr-ink);
+  color: var(--sr-paper);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+#appShell .set-divider-title {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+#appShell .set-divider-card .block-icon-btn { background: rgba(255, 255, 255, 0.85); }
+
+/* ---------- Faixa offline, navegação do celular, toast ---------- */
+#appShell .offline-strip {
+  background: var(--sr-teal);
+  border-bottom: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+}
+#appShell .offline-strip-badge { color: var(--sr-ink); font-weight: 800; }
+#appShell .offline-strip-meta { color: rgba(11, 18, 24, 0.75); font-weight: 700; }
+#appShell .offline-strip-btn {
+  background: var(--sr-ink);
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-gold);
+  font-weight: 800;
+}
+#appShell .mobile-bottom-nav {
+  background: var(--sr-ink);
+  border-top: 3px solid var(--sr-gold);
+}
+#appShell .mnav-btn { color: #d9d0c1; font-weight: 800; }
+#appShell .mnav-btn.active { background: var(--sr-gold); color: var(--sr-ink); }
+#appShell .mnav-btn--stage.active { background: var(--sr-teal); color: var(--sr-ink); }
+body .toast {
+  background: var(--sr-ink);
+  border: 2px solid var(--sr-gold);
+  box-shadow: 3px 3px 0 var(--sr-gold);
+  color: var(--sr-paper);
+  font-weight: 800;
+}
+
+/* ---------- Janelas (Wi-Fi, Pedal, Backup, Bloco) ---------- */
+body dialog.studio-dialog {
+  background: var(--sr-paper);
+  border: 3px solid var(--sr-ink);
+  border-radius: 16px;
+  box-shadow: 7px 7px 0 var(--sr-teal);
+  color: var(--sr-ink);
+}
+body dialog.studio-dialog::backdrop { background: rgba(11, 18, 24, 0.72); backdrop-filter: blur(3px); }
+body .studio-dialog .dialog-header {
+  background: var(--sr-dots), var(--sr-gold);
+  border-bottom: 3px solid var(--sr-ink);
+}
+body .studio-dialog .dialog-header h1 {
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+body .studio-dialog .dialog-sub { color: rgba(11, 18, 24, 0.78); font-weight: 700; }
+body .studio-dialog .dialog-footer {
+  background: var(--sr-paper-2);
+  border-top: 2.5px solid var(--sr-ink);
+}
+body .studio-dialog :is(.pedal-mode-card, .pedal-map-row, .wifi-status-card, .wifi-panel, .backup-card, .midi-box) {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  border-radius: 11px;
+  box-shadow: var(--sr-shadow-sm);
+  color: var(--sr-ink);
+}
+body .studio-dialog .pedal-mode-card--gold { background: #fff2cc; }
+body .studio-dialog :is(.wifi-panel h3, .backup-card h3, strong) { color: var(--sr-ink); }
+body .studio-dialog :is(.wifi-panel h3, .backup-card h3) { font-family: var(--sr-display); font-weight: 800; }
+body .studio-dialog :is(.toggle-row p, .pedal-map-row small, .midi-box p, .backup-card p, .wifi-hint, .wifi-status-desc, .backup-reset-row, .field-label) {
+  color: var(--sr-muted);
+  font-weight: 600;
+}
+body .studio-dialog .field-label { color: var(--sr-ink); font-weight: 800; }
+body .studio-dialog .bind-badge {
+  background: var(--sr-ink);
+  border: 0;
+  color: var(--sr-gold);
+}
+body .studio-dialog .pedal-learn-banner {
+  background: var(--sr-gold);
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+body .studio-dialog .pulse-dot { background: var(--sr-orange); }
+body .studio-dialog .wifi-pill--ok { background: var(--sr-teal); border: 2px solid var(--sr-ink); color: var(--sr-ink); font-weight: 800; }
+body .studio-dialog .wifi-pill--blocked { background: var(--sr-orange); border: 2px solid var(--sr-ink); color: #fff; font-weight: 800; }
+body .studio-dialog .wifi-pill--offline { background: var(--sr-paper-2); border: 2px solid var(--sr-ink); color: var(--sr-ink); font-weight: 800; }
+body .studio-dialog .wifi-saved-badge { color: var(--sr-gold-ink); font-weight: 800; }
+body .studio-dialog .wifi-feedback { color: var(--sr-teal-ink); font-weight: 800; }
+body .studio-dialog .wifi-feedback.error { color: var(--sr-orange-ink); }
+body .studio-dialog .wifi-address-box {
+  background: var(--sr-ink);
+  border: 2px solid var(--sr-ink);
+}
+body .studio-dialog .wifi-address-box small { color: #c9c1b3; }
+body .studio-dialog .wifi-address-box strong { color: var(--sr-teal); }
+body .studio-dialog .wifi-address-box--apk strong { color: var(--sr-gold); }
+body .studio-dialog .wifi-address-box .btn--ghost { background: var(--sr-paper); }
+body .studio-dialog .chip-fill {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+body .studio-dialog .chip-fill:hover { background: var(--sr-teal); color: var(--sr-ink); border-color: var(--sr-ink); }
+body .studio-dialog .btn-icon-close,
+body .color-popover .color-popover-close {
+  background: #fff;
+  border: 2px solid var(--sr-ink);
+  color: var(--sr-ink);
+  font-weight: 800;
+}
+body .studio-dialog .btn-icon-close:hover,
+body .color-popover .color-popover-close:hover { background: var(--sr-orange); color: #fff; }
+
+/* ---------- Seletor de cor ---------- */
+body .color-popover {
+  background: var(--sr-paper);
+  border: 2.5px solid var(--sr-ink);
+  border-radius: 14px;
+  box-shadow: var(--sr-shadow-lg);
+  color: var(--sr-ink);
+}
+body .color-popover .color-popover-head { color: var(--sr-ink); font-family: var(--sr-display); font-weight: 800; text-transform: uppercase; }
+body .color-popover .popover-swatch { border: 2px solid var(--sr-ink); }
+body .color-popover .popover-swatch:hover { border-color: var(--sr-ink); transform: translateY(-1px); box-shadow: var(--sr-shadow-sm); }
+body .color-popover .popover-swatch.active { border-color: var(--sr-ink); box-shadow: 0 0 0 3px var(--sr-teal); }
+body .color-popover .color-popover-custom { border-top: 2px dashed rgba(11, 18, 24, 0.3); }
+body .color-popover .color-custom-btn { color: var(--sr-ink); font-weight: 800; }
+body .color-popover .color-custom-btn input[type="color"] { border: 2px solid var(--sr-ink); }
+
+/* ---------- Modo Palco: só os menus (a folha continua limpa) ---------- */
+#appShell #viewStage {
+  --gold: var(--sr-gold);
+  --teal: var(--sr-teal);
+}
+#appShell #viewStage .stage-hud-top,
+#appShell #viewStage .stage-hud-bottom {
+  background: rgba(11, 18, 24, 0.97);
+  border-color: rgba(240, 180, 41, 0.55);
+}
+#appShell #viewStage .stage-hud-top { border-bottom: 3px solid var(--sr-gold); }
+#appShell #viewStage .stage-hud-bottom { border-top: 3px solid var(--sr-gold); }
+#appShell #viewStage :is(.stage-btn, .stage-select) {
+  background: var(--sr-ink-2);
+  border: 1.5px solid rgba(245, 237, 224, 0.28);
+  color: var(--sr-paper);
+  font-weight: 800;
+}
+#appShell #viewStage .stage-btn:hover { background: var(--sr-ink-3); border-color: var(--sr-gold); }
+#appShell #viewStage .stage-btn.active,
+#appShell #viewStage .stage-btn--exit,
+#appShell #viewStage .stage-btn--exit:hover {
+  background: var(--sr-teal);
+  border-color: var(--sr-teal);
+  color: var(--sr-ink);
+}
+#appShell #viewStage .stage-options[open] summary { border-color: var(--sr-gold); }
+#appShell #viewStage .stage-options-grid {
+  background: var(--sr-ink);
+  border: 2px solid var(--sr-gold);
+  box-shadow: 4px 4px 0 rgba(78, 199, 198, 0.7);
+}
+#appShell #viewStage .stage-song-key {
+  background: var(--sr-gold);
+  color: var(--sr-ink);
+  font-family: var(--sr-display);
+  font-weight: 800;
+}
+#appShell #viewStage .stage-song-title {
+  color: var(--sr-paper);
+  font-family: var(--sr-display);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+#appShell #viewStage .stage-song-artist { color: var(--sr-teal); font-weight: 800; }
+#appShell #viewStage .pedal-foot-btn {
+  background: var(--sr-ink-2);
+  border: 1.5px solid rgba(245, 237, 224, 0.28);
+  color: var(--sr-paper);
+}
+#appShell #viewStage .pedal-foot-btn--next {
+  background: var(--sr-gold);
+  border-color: var(--sr-gold);
+  color: var(--sr-ink);
+}
+#appShell #viewStage .pedal-foot-btn--next small { color: rgba(11, 18, 24, 0.75); }
+#appShell #viewStage .pedal-foot-btn--next kbd { color: var(--sr-ink); border-color: rgba(11, 18, 24, 0.35); }
+#appShell #viewStage .stage-mini-link { color: var(--sr-gold); }
+#appShell #viewStage .stage-drawer { background: rgba(11, 18, 24, 0.98); border-right: 3px solid var(--sr-gold); }
+#appShell #viewStage .stage-drawer-header { color: var(--sr-gold); font-family: var(--sr-display); font-weight: 800; text-transform: uppercase; }
+
+/* ---------- Celular / APK ---------- */
+body.is-mobile-ui #appShell .band-banner {
+  height: 92px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+body.is-mobile-ui #appShell .band-banner-signature { padding: 8px 52px 8px 14px; }
+body.is-mobile-ui #appShell .band-banner-signature::after { width: 42px; right: 6px; }
+body.is-mobile-ui #appShell .band-banner-name { font-size: clamp(19px, 5.6vw, 28px); }
+body.is-mobile-ui #appShell .band-banner-name span { margin-top: 3px; border-width: 2px; box-shadow: 2px 2px 0 var(--sr-ink); }
+body.is-mobile-ui #appShell .band-banner-genre { display: none; }
+body.is-mobile-ui #appShell .band-banner-photo { object-position: center 40%; }
+body.is-mobile-ui #appShell :is(#viewEditor, #viewSetlist).view--active { background: var(--sr-paper); }
+body.is-mobile-ui #appShell #viewEditor .panel--library { height: auto; }
+body.is-mobile-ui #appShell :is(.song-list, .setlist-tabs) { padding-top: 4px; padding-bottom: 14px; }
+body.is-mobile-ui #appShell #viewEditor .meta-input--bpm { width: 104px; }
+body.is-mobile-ui #appShell .brand-name { font-size: 15px; }
+
+@media (max-height: 650px) {
+  body.is-mobile-ui #appShell .band-banner { height: 70px; }
+}
+@media (max-width: 1120px) {
+  body:not(.is-mobile-ui) #appShell .band-banner { grid-template-columns: minmax(230px, 0.9fr) minmax(0, 1.1fr); }
+}
+/* Telas baixas (notebook): o cartaz encolhe para sobrar espaço para a cifra */
+@media (max-height: 820px) {
+  body:not(.is-mobile-ui) #appShell .band-banner { height: 96px; }
+  body:not(.is-mobile-ui) #appShell .band-banner-name { font-size: 30px; }
+  body:not(.is-mobile-ui) #appShell .band-banner-name span { margin-top: 3px; }
+  body:not(.is-mobile-ui) #appShell .band-banner-genre { display: none; }
+  body:not(.is-mobile-ui) #appShell .band-banner-signature::after { width: 56px; }
+}
+@media (max-height: 640px) {
+  body:not(.is-mobile-ui) #appShell .band-banner { height: 74px; }
+  body:not(.is-mobile-ui) #appShell .band-banner-name { font-size: 24px; }
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #appShell *, body .studio-dialog * { transition: none !important; }
+  #appShell :is(.song-item, .setlist-tab, .pool-card, .set-card, .btn, .preset-chip):hover { transform: none !important; }
+}

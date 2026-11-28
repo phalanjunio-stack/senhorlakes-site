@@ -1,0 +1,30 @@
+{
+    "name":  "CifraPalco · SR Lakes",
+    "short_name":  "CifraPalco",
+    "description":  "Cifras de palco da SR Lakes: repertórios, pedal e show ao vivo.",
+    "start_url":  "/app/",
+    "scope":  "/app/",
+    "display":  "standalone",
+    "orientation":  "any",
+    "background_color":  "#0b1218",
+    "theme_color":  "#0b1218",
+    "lang":  "pt-BR",
+    "icons":  [
+                  {
+                      "type":  "image/png",
+                      "sizes":  "192x192",
+                      "src":  "icone-192.png"
+                  },
+                  {
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "icone-512.png"
+                  },
+                  {
+                      "purpose":  "maskable",
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "icone-maskable.png"
+                  }
+              ]
+}

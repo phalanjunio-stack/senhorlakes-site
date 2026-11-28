@@ -9,7 +9,7 @@
     Página do QR Code do show. O tablet do admin mostra o QR com este
     endereço; o celular do integrante abre aqui, e daqui vai direto para o
     app CifraPalco já seguindo o admin (link cifrapalco://palco).
-    Sem o app instalado, o Android cai no download do APK.
+    iPhone, ou Android sem o app: abre a versão web (/app), também seguindo o admin.
   -->
   <style>
     :root { color-scheme: dark; }
@@ -31,14 +31,17 @@
     <h1>Show ao vivo</h1>
     <p>Abrindo o CifraPalco no Modo Palco, seguindo as músicas do admin…</p>
     <a class="abrir" id="abrir" href="cifrapalco://palco">Abrir o app</a>
-    <a class="baixar" href="/CifraPalco.apk">Baixar o app (Android)</a>
+    <a class="baixar" href="/app/#palco">Usar no navegador</a>
   </main>
   <script>
     (function () {
-      var apk = location.origin + "/CifraPalco.apk";
-      var link = /android/i.test(navigator.userAgent)
-        ? "intent://palco#Intent;scheme=cifrapalco;package=com.cifrapalco.app;S.browser_fallback_url=" + encodeURIComponent(apk) + ";end"
-        : "cifrapalco://palco";
+      var web = location.origin + "/app/#palco";
+      var ua = navigator.userAgent;
+      var android = /android/i.test(ua);
+      // iPhone/iPad (e computador): a versão web faz tudo, direto
+      if (!android) { location.replace(web); return; }
+      // Android: tenta o app CifraPalco; sem ele instalado, cai na versão web
+      var link = "intent://palco#Intent;scheme=cifrapalco;package=com.cifrapalco.app;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
       document.getElementById("abrir").href = link;
       setTimeout(function () { location.href = link; }, 300);
     })();

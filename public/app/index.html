@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <script>window.CIFRAPALCO_WEB = true;</script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0b1218">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CifraPalco">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="robots" content="noindex">
+  <style>#btnToggleMobilePreview, #btnDialogToggleMobile, #btnOpenWifiModal { display: none !important; }</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1218">
+  <title>CifraPalco — Cifras Coloridas, Repertórios e Pedal de Palco</title>
+  <link rel="icon" type="image/png" href="sr-lakes-icon.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="design.css">
+  <link rel="stylesheet" href="sr-lakes.css">
+  <link rel="stylesheet" href="splash.css">
+</head>
+<body>
+  <!-- Tela de abertura: aparece uma vez por sessão (não repete quando o app se atualiza sozinho) -->
+  <div id="splash" role="status" aria-label="Abrindo o CifraPalco">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <filter id="splash-rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter>
+      <symbol id="splash-bolt-shape" viewBox="0 0 40 64"><path d="M24 2 4 36h14L12 62l24-38H22L30 2z" stroke="#0b1218" stroke-width="3" stroke-linejoin="round"/></symbol>
+      <symbol id="splash-crown" viewBox="0 0 24 18"><path d="M2 15 1 4l6 5 5-8 5 8 6-5-1 11c-6-2-14-2-20 0z" fill="none" stroke="#f0b429" stroke-width="2" stroke-linejoin="round"/></symbol>
+    </svg>
+    <div class="splash-brush b1"></div>
+    <div class="splash-brush b2"></div>
+    <div class="splash-brush b3"></div>
+    <div class="splash-halftone"></div>
+    <svg class="splash-bolt z1" viewBox="0 0 40 64" aria-hidden="true"><use href="#splash-bolt-shape" fill="#e35d3d"/></svg>
+    <svg class="splash-bolt z2" viewBox="0 0 40 64" aria-hidden="true"><use href="#splash-bolt-shape" fill="#f0b429"/></svg>
+    <svg class="splash-bolt z3" viewBox="0 0 40 64" aria-hidden="true"><use href="#splash-bolt-shape" fill="#4ec7c6"/></svg>
+    <p class="splash-note n1" aria-hidden="true">Boa música<br>sempre<br>conecta</p>
+    <p class="splash-note n2" aria-hidden="true">Mais que<br>banda,<br>amigos</p>
+    <div class="splash-stage">
+      <img class="splash-logo" src="sr-lakes-marca.png" width="525" height="482" alt="SR Lakes">
+      <div class="splash-badge">Cifra<b>Palco</b> · Studio &amp; Stage</div>
+      <p class="splash-tag">Pop rock de boas histórias</p>
+      <div class="splash-cable" aria-hidden="true"><i></i></div>
+    </div>
+    <div class="splash-footer" aria-hidden="true">
+      <div class="splash-marquee"><svg><use href="#splash-crown"/></svg> SR Lakes <span class="dot">|</span> Pop rock de boas histórias <span class="dot">|</span> <em>Música</em> <span class="dot">•</span> Amizade <span class="dot">•</span> Viagem <span class="dot">•</span> Memórias <span class="dot">•</span> Sempre</div>
+      <div class="splash-marquee"><svg><use href="#splash-crown"/></svg> SR Lakes <span class="dot">|</span> Pop rock de boas histórias <span class="dot">|</span> <em>Música</em> <span class="dot">•</span> Amizade <span class="dot">•</span> Viagem <span class="dot">•</span> Memórias <span class="dot">•</span> Sempre</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var el = document.getElementById("splash");
+      var seen = false;
+      try { seen = sessionStorage.getItem("cifrapalcoSplash") === "1"; sessionStorage.setItem("cifrapalcoSplash", "1"); } catch (e) {}
+      if (seen) { el.remove(); return; }
+      var start = Date.now(), done = false;
+      function hide() {
+        if (done) return; done = true;
+        setTimeout(function () {
+          el.classList.add("splash-out");
+          setTimeout(function () { el.remove(); }, 650);
+        }, Math.max(0, 3300 - (Date.now() - start)));
+      }
+      window.addEventListener("load", hide);
+      el.addEventListener("click", function () { start = 0; done = false; hide(); });
+      setTimeout(hide, 6000);
+    })();
+  </script>
+  <div class="app-shell" id="appShell">
+    <!-- Top Studio Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">
+          <img src="sr-lakes-logo.png" width="160" height="160" alt="SR Lakes">
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">CifraPalco</span>
+          <span class="brand-tag" id="brandSubTag">Studio &amp; Stage</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Modos do sistema">
+        <button type="button" class="nav-pill active" data-view="editor" id="navEditor">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M4 5h12M4 10h8M4 15h10"/>
+            <circle cx="15.5" cy="12.5" r="2.5"/>
+          </svg>
+          <span>Editor de Cifras</span>
+        </button>
+        <button type="button" class="nav-pill" data-view="setlist" id="navSetlist">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="3.5" width="14" height="3.5" rx="1.2"/>
+            <rect x="3" y="8.5" width="14" height="3.5" rx="1.2"/>
+            <rect x="3" y="13.5" width="10" height="3.5" rx="1.2"/>
+          </svg>
+          <span>Repertórios</span>
+        </button>
+        <button type="button" class="nav-pill nav-pill--stage" data-view="stage" id="navStage">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <polygon points="6,4 16,10 6,16" fill="currentColor" stroke="none"/>
+          </svg>
+          <span>Modo Palco</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-chip icon-chip--wifi" id="btnOpenWifiModal" title="Sincronizar pelo Wi-Fi (PC ↔ Celular/Tablet)">
+          <span class="status-dot status-dot--ready" id="wifiStatusDot"></span>
+          <span id="wifiTopbarLabel">Wi-Fi Sync</span>
+        </button>
+        <button type="button" class="icon-chip" id="btnOpenNuvemModal" title="Atualização automática das músicas pela internet">
+          <span class="status-dot" id="nuvemStatusDot"></span>
+          <span>Atualizar</span>
+        </button>
+        <button type="button" class="icon-chip" id="btnOpenPedalModal" title="Configurar Pedal Bluetooth / USB / MIDI">
+          <span class="status-dot status-dot--gold" id="pedalStatusDot"></span>
+          <span>Pedal</span>
+        </button>
+        <button type="button" class="icon-chip hide-on-apk" id="btnToggleMobilePreview" title="Visualizar como fica no celular/APK">
+          <span>Celular</span>
+        </button>
+        <button type="button" class="icon-chip hide-on-mobile" id="btnOpenBackupModal" title="Backup, Exportar ou Importar músicas">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M10 3v9m0 0-3-3m3 3 3-3M4 14v2a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-2"/>
+          </svg>
+          <span>Backup</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="band-banner" aria-label="Cifras de palco da SR Lakes">
+      <div class="band-banner-signature">
+        <p class="band-banner-name">Cifras <span>de palco</span></p>
+        <p class="band-banner-genre">SR Lakes · Pop rock dos anos 2000</p>
+      </div>
+      <div class="band-banner-cover">
+        <img class="band-banner-photo" src="sr-lakes-banda.jpg" width="1600" height="900" alt="Cartaz da banda SR Lakes, com os cinco músicos e seus instrumentos">
+      </div>
+    </section>
+
+    <!-- Offline / Sync Status Banner (compact, shown in Mobile/APK or when offline) -->
+    <div class="offline-strip" id="offlineStrip" hidden>
+      <span class="offline-strip-badge" id="offlineStripBadge">Salvo offline no aparelho</span>
+      <span class="offline-strip-meta" id="offlineStripMeta">Pronto para tocar sem internet</span>
+      <button type="button" class="offline-strip-btn" id="btnStripWifiSync">Atualizar Wi-Fi</button>
+    </div>
+
+    <!-- =====================================================
+         VIEW 1: EDITOR DE CIFRAS COLORIDAS
+         ===================================================== -->
+    <main class="view view--active" id="viewEditor" aria-label="Editor de Cifras Coloridas">
+      <!-- Left Sidebar: Song Library -->
+      <aside class="panel panel--library">
+        <div class="panel-header">
+          <div>
+            <h2>Músicas</h2>
+            <p class="panel-sub" id="libraryCountLabel">0 músicas salvas</p>
+          </div>
+          <button type="button" class="btn btn--gold btn--sm" id="btnNewSong">+ Nova</button>
+        </div>
+        <div class="search-wrap">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.5"/>
+            <path d="m13.5 13.5 3.5 3.5"/>
+          </svg>
+          <input type="search" id="editorSearchInput" placeholder="Buscar música, artista ou tom..." aria-label="Buscar música, artista ou tom" autocomplete="off">
+        </div>
+        <div class="song-list" id="editorSongList"></div>
+      </aside>
+
+      <!-- Center: Visual Block Editor -->
+      <section class="panel panel--editor">
+        <div class="song-meta-bar">
+          <div class="song-meta-fields">
+            <label class="song-title-label" for="songTitleInput">Título da música</label>
+            <input type="text" id="songTitleInput" class="meta-title-input" aria-label="Título da música" placeholder="Título da música">
+            <div class="meta-secondary-row">
+              <input type="text" id="songArtistInput" class="meta-input" aria-label="Artista ou banda" placeholder="Artista / Banda">
+              <div class="key-control" title="Tom da música e transposição rápida">
+                <span class="key-label">TOM</span>
+                <input type="text" id="songKeyInput" class="meta-key-input" aria-label="Tom" placeholder="Dm7" maxlength="8">
+                <button type="button" class="btn-mini" id="btnTransposeDown" title="Descer meio tom (-1)">−½</button>
+                <button type="button" class="btn-mini" id="btnTransposeUp" title="Subir meio tom (+1)">+½</button>
+              </div>
+              <input type="text" id="songBpmInput" class="meta-input meta-input--bpm" aria-label="BPM ou observação" placeholder="BPM / Obs">
+            </div>
+          </div>
+          <div class="song-meta-actions">
+            <button type="button" class="btn btn--ghost btn--sm preview-navigation" id="btnShowEditorPreview" aria-controls="editorPreviewPanel" aria-expanded="false">Ver cifra</button>
+            <button type="button" class="btn btn--ghost btn--sm" id="btnOpenCurrentInStage" title="Abrir esta música no Modo Palco">
+              Abrir no Palco
+            </button>
+            <button type="button" class="btn btn--danger-ghost btn--sm" id="btnDeleteSong" title="Excluir esta música">
+              Excluir
+            </button>
+          </div>
+        </div>
+
+        <!-- Quick Add Section Strip -->
+        <div class="quick-add-bar">
+          <span class="quick-add-label">+ Adicionar parte</span>
+          <button type="button" class="preset-chip" data-add-preset="intro" style="--chip:#2d5a27">Intro</button>
+          <button type="button" class="preset-chip" data-add-preset="verso" style="--chip:#8db4e2; --chip-ink:#111">Estrofe</button>
+          <button type="button" class="preset-chip" data-add-preset="refrao" style="--chip:#e69128">Refrão</button>
+          <button type="button" class="preset-chip" data-add-preset="ponte" style="--chip:#38761d">Ponte</button>
+          <button type="button" class="preset-chip" data-add-preset="solo" style="--chip:#2b78e4">Solo</button>
+          <button type="button" class="preset-chip" data-add-preset="aviso" style="--chip:#6a1b4d">Aviso Banda</button>
+          <button type="button" class="preset-chip" data-add-preset="volta" style="--chip:#e6a817">Volta / Pausa</button>
+          <button type="button" class="preset-chip" data-add-preset="final" style="--chip:#1c4587">Final</button>
+        </div>
+
+        <div class="editor-tip">
+          <span>Arraste ⋮⋮ para reordenar · Use <code>**texto**</code> para destacar a letra.</span>
+        </div>
+
+        <div class="blocks-container" id="blocksContainer"></div>
+      </section>
+
+      <!-- Right: Live Visual Sheet Preview -->
+      <section class="panel panel--preview" id="editorPreviewPanel">
+        <div class="panel-header panel-header--compact">
+          <div>
+            <h2>Folha de palco</h2>
+          </div>
+          <div class="preview-controls">
+            <button type="button" class="btn btn--ghost btn--xs preview-navigation" id="btnBackToEditor">← Editor</button>
+            <select id="editorFontSelect" class="font-select" aria-label="Fonte da cifra" title="Fonte da cifra">
+              <option value="nunito">Nunito</option>
+              <option value="fredoka">Fredoka</option>
+              <option value="quicksand">Quicksand</option>
+              <option value="rubik">Rubik</option>
+              <option value="arial">Arial</option>
+            </select>
+            <button type="button" class="btn-seg active" id="previewLightBtn" title="Tema claro">Claro</button>
+            <button type="button" class="btn-seg" id="previewDarkBtn" title="Palco Escuro">Escuro</button>
+            <button type="button" class="btn btn--ghost btn--xs" id="btnPrintSheet" title="Imprimir ou salvar PDF desta cifra">PDF</button>
+          </div>
+        </div>
+        <div class="preview-scroll">
+          <article class="sheet-paper" id="editorPreviewSheet" data-paper-theme="light"></article>
+        </div>
+      </section>
+    </main>
+
+    <!-- =====================================================
+         VIEW 2: MONTAR REPERTÓRIOS (CARDS ARRASTÁVEIS)
+         ===================================================== -->
+    <main class="view" id="viewSetlist" aria-label="Montar Repertórios">
+      <!-- Left: Setlist Selector & Library Pool -->
+      <aside class="panel panel--setlist-left">
+        <div class="panel-header">
+          <div>
+            <h2>Seus repertórios</h2>
+          </div>
+          <button type="button" class="btn btn--gold btn--sm" id="btnNewSetlist">+ Show</button>
+        </div>
+        <div class="setlist-tabs" id="setlistTabs"></div>
+
+        <div class="divider-line"></div>
+
+        <div class="panel-header panel-header--tight">
+          <div>
+            <h3>Biblioteca de Músicas</h3>
+            <p class="panel-sub">Clique em + ou arraste para o show →</p>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.5"/>
+            <path d="m13.5 13.5 3.5 3.5"/>
+          </svg>
+          <input type="search" id="setlistPoolSearch" placeholder="Filtrar biblioteca..." autocomplete="off">
+        </div>
+        <div class="pool-list" id="setlistPoolList"></div>
+      </aside>
+
+      <!-- Right: Draggable Setlist Board -->
+      <section class="panel panel--setlist-board">
+        <div class="setlist-hero">
+          <div class="setlist-hero-info">
+            <span class="section-eyebrow">ROTEIRO DO SHOW</span>
+            <input type="text" id="setlistNameInput" class="setlist-title-input" aria-label="Nome do repertório" placeholder="Nome do repertório">
+            <div class="setlist-meta-pills">
+              <input type="text" id="setlistBandInput" class="meta-input" aria-label="Banda ou local" placeholder="Banda / Local">
+              <span class="stat-pill" id="setlistSongCount">0 músicas</span>
+              <span class="stat-pill stat-pill--teal" id="setlistDurationEst">~0 min</span>
+            </div>
+          </div>
+          <div class="setlist-hero-actions">
+            <button type="button" class="btn btn--ghost btn--sm" id="btnAddDivider">+ Bloco / Pausa</button>
+            <button type="button" class="btn btn--ghost btn--sm" id="btnCopySetlistText" title="Copiar lista formatada para WhatsApp">Copiar Lista</button>
+            <button type="button" class="btn btn--ghost btn--sm hide-on-mobile" id="btnPrintSetlist" title="Imprimir roteiro do show">Imprimir</button>
+            <button type="button" class="btn btn--gold" id="btnPlaySetlist">
+              ▶ Tocar no Palco
+            </button>
+          </div>
+        </div>
+
+        <div class="setlist-drop-hint">
+          <div>
+            <h3 class="setlist-order-title">Sequência do show</h3>
+            <span class="setlist-order-help">Arraste os cartões ou use as setas para reorganizar.</span>
+          </div>
+          <button type="button" class="link-danger" id="btnDeleteSetlist">Excluir repertório</button>
+        </div>
+
+        <div class="setlist-cards" id="setlistCards"></div>
+      </section>
+    </main>
+
+    <!-- =====================================================
+         VIEW 3: MODO PALCO (TELA CHEIA BRANCA + AUTO-AJUSTE + PEDAL)
+         ===================================================== -->
+    <main class="view view--stage" id="viewStage" aria-label="Modo Palco">
+      <div class="stage-hud-top" id="stageHudTop">
+        <div class="stage-hud-left">
+          <button type="button" class="stage-btn stage-btn--exit" id="btnExitStage" title="Voltar para Repertórios / Editor">
+            ← Menu
+          </button>
+          <select id="stageSetlistSelect" class="stage-select" aria-label="Selecionar repertório"></select>
+          <button type="button" class="stage-btn" id="btnToggleDrawer" title="Ver lista rápida das músicas">
+            ☰ <span id="stageCounter">1 / 1</span>
+          </button>
+        </div>
+
+        <div class="stage-hud-center">
+          <div class="stage-now-playing">
+            <span class="stage-song-key" id="stageKeyBadge">Dm7</span>
+            <h1 class="stage-song-title" id="stageSongTitle">NA MORAL</h1>
+            <span class="stage-song-artist" id="stageSongArtist">Jota Quest</span>
+          </div>
+        </div>
+
+        <div class="stage-hud-right">
+          <div class="stage-tool-group" title="Tamanho da letra">
+            <button type="button" class="stage-btn" id="btnFontDown" aria-label="Diminuir a letra">A−</button>
+            <button type="button" class="stage-btn" id="btnFontUp" aria-label="Aumentar a letra">A+</button>
+          </div>
+          <button type="button" class="stage-btn" id="btnStageTheme" title="Alternar entre os temas claro e escuro">Claro</button>
+          <button type="button" class="stage-btn" id="btnAutoScroll" title="Rolagem automática lenta">Auto</button>
+          <button type="button" class="stage-btn stage-btn--live" id="btnPalcoAoVivo" title="Show ao vivo: o admin transmite a música e a banda acompanha">● Ao vivo</button>
+          <details class="stage-options" id="stageOptions">
+            <summary class="stage-btn">Ajustes</summary>
+            <div class="stage-options-grid">
+              <select id="stageFontSelect" class="stage-select" aria-label="Fonte da cifra">
+                <option value="nunito">Nunito</option>
+                <option value="fredoka">Fredoka</option>
+                <option value="quicksand">Quicksand</option>
+                <option value="rubik">Rubik</option>
+                <option value="arial">Arial</option>
+              </select>
+              <button type="button" class="stage-btn active" id="btnAutoFit" title="Ajusta o tamanho da cifra e permite rolar músicas longas">Ajuste auto</button>
+              <button type="button" class="stage-btn active" id="btnCols1">1 coluna</button>
+              <button type="button" class="stage-btn" id="btnCols2">2 colunas</button>
+              <button type="button" class="stage-btn" id="btnStageWifi" title="Sincronizar pelo Wi-Fi">Wi-Fi</button>
+              <button type="button" class="stage-btn" id="btnFullscreen">Tela cheia</button>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="stage-body">
+        <!-- Collapsible Quick Setlist Sidebar (overlay on tap) -->
+        <aside class="stage-drawer collapsed" id="stageDrawer">
+          <div class="stage-drawer-header">
+            <span>Ordem do Show</span>
+            <button type="button" class="btn-icon-close" id="btnCloseDrawer" aria-label="Fechar lista">✕</button>
+          </div>
+          <div class="stage-drawer-list" id="stageDrawerList"></div>
+        </aside>
+
+        <!-- Pure Fullscreen White Sheet Canvas -->
+        <div class="stage-canvas" id="stageCanvas">
+          <article class="sheet-paper sheet-paper--stage" id="stageSheet" data-paper-theme="light"></article>
+        </div>
+
+        <!-- Discreet Whisper Pill (tap anywhere or here to show/hide controls) -->
+        <button type="button" class="stage-corner-hint" id="stageCornerHint" title="Toque para abrir o menu (ou use o pedal para trocar)">
+          <span class="stage-live-dot" id="stageLiveDot" hidden></span>
+          <span id="stageCornerText">1/8</span>
+          <span class="stage-corner-sep">•</span>
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <!-- Bottom Pedal & Next-Song Bar (Floating overlay) -->
+      <footer class="stage-hud-bottom" id="stageHudBottom">
+        <button type="button" class="pedal-foot-btn" id="btnStagePrev">
+          <span class="pedal-foot-icon">◀</span>
+          <span class="pedal-foot-meta">
+            <small>Anterior <kbd id="hintPrevKey">←</kbd></small>
+            <strong id="stagePrevName">—</strong>
+          </span>
+        </button>
+
+        <div class="pedal-center-status">
+          <div class="pedal-indicator" id="pedalLiveIndicator">
+            <span class="pedal-led" id="pedalLed"></span>
+            <span id="pedalModeSummary">Pedal pronto • Troca direta</span>
+          </div>
+          <button type="button" class="stage-mini-link" id="btnStagePedalSetup">Configurar Pedal</button>
+        </div>
+
+        <button type="button" class="pedal-foot-btn pedal-foot-btn--next" id="btnStageNext">
+          <span class="pedal-foot-meta">
+            <small>Próxima <kbd id="hintNextKey">→</kbd></small>
+            <strong id="stageNextName">—</strong>
+          </span>
+          <span class="pedal-foot-icon">▶</span>
+        </button>
+      </footer>
+    </main>
+
+    <!-- Mobile / Tablet Bottom Navigation Bar (APK & Mobile Mode) -->
+    <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Navegação Mobile">
+      <button type="button" class="mnav-btn" data-mview="setlist">
+        <span class="mnav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 9h6M9 13h6M9 17h4"/></svg></span>
+        <span>Repertórios</span>
+      </button>
+      <button type="button" class="mnav-btn mnav-btn--stage" data-mview="stage">
+        <span class="mnav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m8 4 12 8-12 8z"/></svg></span>
+        <span>Palco</span>
+      </button>
+      <button type="button" class="mnav-btn" data-mview="editor">
+        <span class="mnav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h14M4 11h10M4 16h7M17 14v7M14 17h6"/></svg></span>
+        <span>Cifras</span>
+      </button>
+      <button type="button" class="mnav-btn" id="btnMobileNavWifi">
+        <span class="mnav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 8a14 14 0 0 1 18 0M6 12a9 9 0 0 1 12 0M9 16a4 4 0 0 1 6 0"/><circle cx="12" cy="20" r=".8" fill="currentColor"/></svg></span>
+        <span>Wi-Fi Sync</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- =====================================================
+       MODALS (Native <dialog> with closedby="any")
+       ===================================================== -->
+
+  <!-- Modal 1: Sincronização Wi-Fi (PC <-> Celular/Tablet APK) -->
+  <dialog id="wifiDialog" class="studio-dialog" closedby="any" aria-labelledby="wifiDialogTitle">
+    <div class="dialog-header">
+      <div>
+        <h1 id="wifiDialogTitle">Sincronização Wi-Fi (PC ↔ Celular/Tablet)</h1>
+        <p class="dialog-sub">Atualiza somente pelo Wi-Fi e salva tudo offline no aparelho para tocar sem internet</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn-icon-close" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <!-- Current Offline Storage Status -->
+      <div class="wifi-status-card" id="wifiStatusCard">
+        <div class="wifi-status-row">
+          <span class="wifi-pill wifi-pill--ok" id="wifiNetworkBadge">Verificando rede...</span>
+          <span class="wifi-saved-badge">Salvo offline no aparelho</span>
+        </div>
+        <p class="wifi-status-desc" id="wifiLastSyncLabel">Nenhuma sincronização realizada ainda (usando repertório local).</p>
+      </div>
+
+      <!-- Wi-Fi Only Enforcement Toggle -->
+      <div class="pedal-mode-card">
+        <label class="toggle-row">
+          <div>
+            <strong>Atualizar SOMENTE no Wi-Fi</strong>
+            <p>Bloqueia qualquer atualização no 4G/5G (dados móveis). No palco, mesmo em modo avião, suas cifras e repertórios continuam funcionando 100% offline.</p>
+          </div>
+          <input type="checkbox" id="wifiOnlyToggle" checked>
+        </label>
+      </div>
+
+      <!-- Panel for Phone / Tablet (Receiving Update from PC) -->
+      <button type="button" class="btn btn--ghost btn--sm nuvem-atalho" id="btnWifiAbrirNuvem">☁ Atualização automática pela internet</button>
+
+      <div class="wifi-panel" id="wifiReceivePanel">
+        <h3>Receber atualização do PC (Celular / Tablet)</h3>
+        <p class="wifi-hint">Com o PC e o celular no <strong>mesmo Wi-Fi</strong>, clique abaixo. O aplicativo encontra o PC automaticamente (ou digite o endereço IP abaixo).</p>
+        <div class="wifi-input-row">
+          <input type="text" id="wifiServerHostInput" class="studio-input" placeholder="Automático no Wi-Fi (ou ex: 192.168.1.15:8765)">
+          <button type="button" class="btn btn--gold" id="btnSyncNowWifi">↻ Atualizar Wi-Fi</button>
+        </div>
+        <div class="wifi-feedback" id="wifiSyncFeedback"></div>
+      </div>
+
+      <!-- Panel for PC (Sending to Phone / Tablet) -->
+      <div class="wifi-panel" id="wifiHostPanel">
+        <h3>Enviar do PC para o APK no Wi-Fi</h3>
+        <p class="wifi-hint">Tudo que você edita no PC é publicado automaticamente na sua rede Wi-Fi para o APK puxar:</p>
+        <div class="wifi-address-box">
+          <div>
+            <small>Endereço deste PC no Wi-Fi</small>
+            <strong id="pcWifiUrlDisplay">Carregando endereço Wi-Fi...</strong>
+          </div>
+          <button type="button" class="btn btn--ghost btn--sm" id="btnPublishPcNow">Publicar Agora</button>
+        </div>
+        <div class="wifi-address-box wifi-address-box--apk" id="pcApkBox">
+          <div>
+            <small>Instalar APK direto pelo Wi-Fi no celular</small>
+            <strong id="pcApkUrlDisplay">http://.../CifraPalco.apk</strong>
+          </div>
+          <button type="button" class="btn btn--ghost btn--sm" id="btnCopyApkUrl">Copiar Link</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="dialog-footer">
+      <button type="button" class="btn btn--ghost btn--sm hide-on-apk" id="btnDialogToggleMobile">Alternar prévia do celular</button>
+      <form method="dialog">
+        <button type="submit" class="btn btn--gold">Concluir</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Modal: Atualização automática pela internet (repertório no GitHub da banda, via site) -->
+  <dialog id="nuvemDialog" class="studio-dialog studio-dialog--sm" closedby="any" aria-labelledby="nuvemDialogTitle">
+    <div class="dialog-header">
+      <div>
+        <h1 id="nuvemDialogTitle">Atualização automática</h1>
+        <p class="dialog-sub">O app busca sozinho, pela internet, as músicas que o admin coloca ou muda. Não precisa fazer nada.</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn-icon-close" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div class="wifi-status-card">
+        <div class="wifi-status-row">
+          <span class="wifi-pill" id="nuvemBadge">Verificando...</span>
+        </div>
+        <p class="wifi-status-desc" id="nuvemDesc"></p>
+      </div>
+      <div class="wifi-panel" id="nuvemConectadoPanel">
+        <div class="wifi-input-row">
+          <button type="button" class="btn btn--gold" id="btnNuvemSync">↻ Atualizar agora</button>
+          <button type="button" class="btn btn--ghost btn--sm" id="btnNuvemSair" hidden>Sair do modo admin</button>
+        </div>
+      </div>
+      <details class="wifi-panel nuvem-admin" id="nuvemEntrarPanel">
+        <summary>Sou o admin (quem cifra as músicas)</summary>
+        <p class="wifi-hint">Entre com o mesmo e-mail e senha do painel do site (/admin). Só uma vez neste aparelho. A partir daí, o que você cifrar aqui vai para os celulares da banda.</p>
+        <form class="nuvem-form" id="nuvemEntrarForm">
+          <input type="email" id="nuvemEmail" class="studio-input" placeholder="E-mail do painel" autocomplete="username" required>
+          <input type="password" id="nuvemSenha" class="studio-input" placeholder="Senha do painel" autocomplete="current-password" required>
+          <button type="submit" class="btn btn--gold" id="btnNuvemEntrar">Entrar como admin</button>
+        </form>
+      </details>
+      <div class="wifi-feedback" id="nuvemFeedback"></div>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog">
+        <button type="submit" class="btn btn--gold">Concluir</button>
+      </form>
+    </div>
+  </dialog>
+  <!-- Modal: Show ao vivo (admin) — QR Code para a banda entrar seguindo -->
+  <dialog id="palcoDialog" class="studio-dialog studio-dialog--sm" closedby="any" aria-labelledby="palcoDialogTitle">
+    <div class="dialog-header">
+      <div>
+        <h1 id="palcoDialogTitle">Show ao vivo</h1>
+        <p class="dialog-sub">Você está transmitindo: quando trocar de música, a banda troca junto.</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn-icon-close" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div class="nuvem-qr" id="palcoQr">Gerando QR Code...</div>
+      <p class="wifi-hint">A banda lê com a câmera do celular e o app abre no Modo Palco, seguindo você. Todos precisam de internet: ligue o roteador do seu celular.</p>
+    </div>
+    <div class="dialog-footer">
+      <button type="button" class="btn btn--ghost btn--sm" id="btnPalcoParar">Parar transmissão</button>
+      <form method="dialog">
+        <button type="submit" class="btn btn--gold">Continuar o show</button>
+      </form>
+    </div>
+  </dialog>
+  <!-- Modal 2: Configurar Pedal Bluetooth / USB / MIDI -->
+  <dialog id="pedalDialog" class="studio-dialog" closedby="any" aria-labelledby="pedalDialogTitle">
+    <div class="dialog-header">
+      <div>
+        <h1 id="pedalDialogTitle">Configurar Pedal de Palco</h1>
+        <p class="dialog-sub">Funciona com pedais Bluetooth/USB (PageFlip, AirTurn, Donner, Lekato, M-Vave) e Web MIDI</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn-icon-close" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <div class="pedal-mode-card">
+        <label class="toggle-row">
+          <div>
+            <strong>Modo Inteligente (Pedal de 2 botões)</strong>
+            <p>Se a música for longa, pisar em "Avançar" rola a folha; ao chegar no fim, o próximo clique troca para a próxima música automaticamente.</p>
+          </div>
+          <input type="checkbox" id="pedalSmartScrollToggle">
+        </label>
+      </div>
+
+      <div class="pedal-mode-card pedal-mode-card--gold">
+        <label class="toggle-row">
+          <div>
+            <strong>Pedal por Botões de Volume (Android APK)</strong>
+            <p>Ative se o seu pedal Bluetooth envia Volume− / Volume+ no celular ou tablet.</p>
+          </div>
+          <input type="checkbox" id="pedalVolumeKeysToggle">
+        </label>
+      </div>
+
+      <div class="pedal-map-grid">
+        <div class="pedal-map-row">
+          <div>
+            <strong>Próxima Música</strong>
+            <small>Troca para o próximo card do repertório</small>
+          </div>
+          <div class="pedal-bind-controls">
+            <kbd class="bind-badge" id="bindNextDisplay">ArrowRight</kbd>
+            <button type="button" class="btn btn--gold btn--sm" data-learn-action="next">Capturar Pedal</button>
+          </div>
+        </div>
+
+        <div class="pedal-map-row">
+          <div>
+            <strong>Música Anterior</strong>
+            <small>Volta para a música anterior</small>
+          </div>
+          <div class="pedal-bind-controls">
+            <kbd class="bind-badge" id="bindPrevDisplay">ArrowLeft</kbd>
+            <button type="button" class="btn btn--gold btn--sm" data-learn-action="prev">Capturar Pedal</button>
+          </div>
+        </div>
+
+        <div class="pedal-map-row">
+          <div>
+            <strong>Rolar para Baixo</strong>
+            <small>Desce um trecho da cifra atual</small>
+          </div>
+          <div class="pedal-bind-controls">
+            <kbd class="bind-badge" id="bindDownDisplay">ArrowDown</kbd>
+            <button type="button" class="btn btn--ghost btn--sm" data-learn-action="down">Capturar Pedal</button>
+          </div>
+        </div>
+
+        <div class="pedal-map-row">
+          <div>
+            <strong>Rolar para Cima</strong>
+            <small>Sobe um trecho da cifra atual</small>
+          </div>
+          <div class="pedal-bind-controls">
+            <kbd class="bind-badge" id="bindUpDisplay">ArrowUp</kbd>
+            <button type="button" class="btn btn--ghost btn--sm" data-learn-action="up">Capturar Pedal</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pedal-learn-banner" id="pedalLearnBanner" hidden>
+        <span class="pulse-dot"></span>
+        <span id="pedalLearnText">Pise agora no botão do seu pedal (ou aperte a tecla)...</span>
+        <button type="button" class="btn btn--ghost btn--xs" id="btnCancelLearn">Cancelar</button>
+      </div>
+
+      <div class="midi-box">
+        <div class="midi-box-info">
+          <strong>Conexão Web MIDI (Opcional)</strong>
+          <p id="midiStatusText">Se o seu pedal envia sinal MIDI (ex: M-Vave Chocolate modo MIDI), clique para conectar.</p>
+        </div>
+        <button type="button" class="btn btn--ghost btn--sm" id="btnConnectMidi">Ativar MIDI</button>
+      </div>
+    </div>
+
+    <div class="dialog-footer">
+      <button type="button" class="btn btn--ghost btn--sm" id="btnResetPedalDefaults">Restaurar Padrão</button>
+      <form method="dialog">
+        <button type="submit" class="btn btn--gold">Concluir</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Modal 3: Backup / Exportar / Importar -->
+  <dialog id="backupDialog" class="studio-dialog" closedby="any" aria-labelledby="backupDialogTitle">
+    <div class="dialog-header">
+      <div>
+        <h1 id="backupDialogTitle">Backup &amp; Sincronização Offline</h1>
+        <p class="dialog-sub">Tudo fica salvo automaticamente no aparelho — funcione no palco mesmo sem internet</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn-icon-close" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div class="backup-actions-grid">
+        <div class="backup-card">
+          <h3>Exportar Tudo (.json)</h3>
+          <p>Baixe um arquivo com todas as suas cifras coloridas e repertórios para guardar ou enviar para outro aparelho.</p>
+          <button type="button" class="btn btn--gold" id="btnExportJson">Baixar Backup</button>
+        </div>
+        <div class="backup-card">
+          <h3>Importar Backup</h3>
+          <p>Carregue um arquivo .json salvo anteriormente para restaurar suas músicas e repertórios.</p>
+          <label class="btn btn--ghost file-btn">
+            Escolher arquivo .json
+            <input type="file" id="importJsonInput" accept=".json,application/json" hidden>
+          </label>
+        </div>
+      </div>
+      <div class="backup-reset-row">
+        <span>Quer voltar aos dados de exemplo iniciais (Na Moral, Sua Maneira, Sr Lakes)?</span>
+        <button type="button" class="link-danger" id="btnResetSampleData">Restaurar exemplos</button>
+      </div>
+    </div>
+    <div class="dialog-footer">
+      <form method="dialog">
+        <button type="submit" class="btn btn--ghost">Fechar</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Modal 4: Novo Divisor / Bloco de Show -->
+  <dialog id="dividerDialog" class="studio-dialog studio-dialog--sm" closedby="any" aria-labelledby="dividerDialogTitle">
+    <div class="dialog-header">
+      <h1 id="dividerDialogTitle">Adicionar Bloco / Pausa no Show</h1>
+      <form method="dialog">
+        <button type="submit" class="btn-icon-close" aria-label="Fechar">✕</button>
+      </form>
+    </div>
+    <form method="dialog" id="dividerForm">
+      <div class="dialog-body">
+        <label class="field-label" for="dividerTitleInput">Nome do bloco ou aviso</label>
+        <input type="text" id="dividerTitleInput" class="studio-input" placeholder="Ex: Pausa Fala Boa Noite, Chave Violão, Bônus..." autofocus required>
+        <div class="quick-divider-chips">
+          <button type="button" class="chip-fill" data-fill="Abertura">Abertura</button>
+          <button type="button" class="chip-fill" data-fill="Pausa — Fala Boa Noite">Pausa — Fala Boa Noite</button>
+          <button type="button" class="chip-fill" data-fill="Chave Violão">Chave Violão</button>
+          <button type="button" class="chip-fill" data-fill="Internacionais">Internacionais</button>
+          <button type="button" class="chip-fill" data-fill="Guitarras">Guitarras</button>
+          <button type="button" class="chip-fill" data-fill="Bônus / Bis">Bônus / Bis</button>
+        </div>
+      </div>
+      <div class="dialog-footer">
+        <button type="submit" value="cancel" class="btn btn--ghost">Cancelar</button>
+        <button type="submit" value="confirm" class="btn btn--gold">Adicionar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Floating Color Picker Popover (opened on click per block) -->
+  <div class="color-popover" id="colorPopover" hidden role="dialog" aria-label="Escolher cor">
+    <div class="color-popover-head">
+      <span id="colorPopoverTitle">Escolher cor</span>
+      <button type="button" class="color-popover-close" id="btnCloseColorPopover" aria-label="Fechar">✕</button>
+    </div>
+    <div class="color-popover-swatches" id="colorPopoverSwatches"></div>
+    <div class="color-popover-custom">
+      <label class="color-custom-btn">
+        <input type="color" id="colorPopoverCustomInput" value="#2d5a27">
+        <span>Cor personalizada...</span>
+      </label>
+      <button type="button" class="btn btn--ghost btn--xs" id="btnColorPopoverNone">Sem cor</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script src="chord-diagrams.js"></script>
+  <script src="qrcode.js"></script>
+  <script src="web-app.js"></script>
+</body>
+</html>
