@@ -17,7 +17,6 @@ const links = [
   { href: "/#videos", label: "Vídeos" },
   { href: "/galeria", label: "Galeria" },
   { href: "/#contato", label: "Contato" },
-  { href: "/cifras", label: "Cifras" },
 ];
 
 export default function SiteHeader() {
