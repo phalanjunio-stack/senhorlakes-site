@@ -49,6 +49,19 @@
     'Bm/A': { frets: [X, 0, 0, 11, 12, 10], barre: 0 },
     'D7M': { frets: [X, 5, 7, 6, 7, 5], barre: 5 },
     'Dm6': { frets: [X, X, 0, 7, 6, 7], barre: 0 },
+    'Bm7': { frets: [X, 2, 4, 2, 3, 2], barre: 2 },
+    'C': { frets: [X, 3, 2, 0, 1, 0], barre: 0 },
+    'C5': { frets: [X, 3, 5, X, X, X], barre: 0 },
+    'C9': { frets: [X, 3, 2, 0, 3, 0], barre: 0 },
+    'Cm': { frets: [X, 3, 5, 5, 4, 3], barre: 3 },
+    'D#5-': { frets: [X, X, 1, 2, X, X], barre: 0 },
+    'D5': { frets: [X, X, 0, 2, 3, 5], barre: 0 },
+    'D5(9)': { frets: [X, X, 0, 2, 3, 0], barre: 0 },
+    'E5': { frets: [X, X, 2, 4, X, X], barre: 0 },
+    'Em7': { frets: [0, 2, 2, 0, 3, 0], barre: 0 },
+    'F#5+': { frets: [X, X, 4, 7, X, X], barre: 0 },
+    'G': { frets: [3, 2, 0, 0, 3, 3], barre: 0 },
+    'G5': { frets: [X, X, 5, 7, X, X], barre: 0 },
   };
   // Outras posições comuns, mostradas depois da principal (◀ ▶)
   const EXTRA = {
