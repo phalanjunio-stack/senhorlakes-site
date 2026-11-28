@@ -1592,17 +1592,195 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0h48fy-bw1fs",
-          "label": "Aviso",
-          "chordBg": "#6a1b4d",
+          "id": "blk-mx0okfw4-zuz32",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
           "chordText": "#ffffff",
           "lyricBg": "transparent",
           "lyricColor": "",
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "TOM: G",
-          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+          "chords": "G5  F#5+  E5  C5  ·  G5  F#5+  E5  D#5-",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0okfw4-ixa1f",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G5  F#5+  E5  C5",
+          "lyrics": "Quando ela cai no sofá, so far away",
+          "detail": "G5                      F#5+\n   Quando ela cai no sofá\n         E5  C5\nSo far away"
+        },
+        {
+          "id": "blk-mx0okfw4-8ysmu",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Em7  D5(9)  C9",
+          "lyrics": "Vinho à beça na cabeça, eu que sei",
+          "detail": "Em7                    D5(9)\n    Vinho à beça na cabeça\n        C9\nEu que sei"
+        },
+        {
+          "id": "blk-mx0okfw4-a0g1l",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G5  F#5+  E5  C5",
+          "lyrics": "Quando ela insiste em beijar seu travesseiro, eu me viro do avesso",
+          "detail": "G5                           F#5+\n   Quando ela insiste em beijar\nSeu travesseiro\nE5                 C5\n   Eu me viro do avesso"
+        },
+        {
+          "id": "blk-mx0okfw4-uubw3",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Em7  D5(9)  C9",
+          "lyrics": "Eu vou dizer aquelas coisas, mas na hora esqueço",
+          "detail": "Em7                       D5(9)\n    Eu vou dizer aquelas coisas\n                C9\nMas na hora esqueço"
+        },
+        {
+          "id": "blk-mx0okfw4-qp9kl",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "G  Bm7  C9  (4x)",
+          "lyrics": "Por que não eu? Ah! Ah! Por que não eu? (4x)",
+          "detail": "            G\nPor que não eu?\n    Bm7\nAh! Ah!\n            C9\nPor que não eu?\n(4x)"
+        },
+        {
+          "id": "blk-mx0okfw4-mp1ve",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G5  F#5+  E5  C5",
+          "lyrics": "Eu encomendo um jantar, só prá nós dois",
+          "detail": "G5                     F#5+\n   Eu encomendo um jantar\n            E5  C5\nSó prá nós dois"
+        },
+        {
+          "id": "blk-mx0okfw4-47o6r",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Em7  D5(9)  C9",
+          "lyrics": "Se não tem nada prá depois, por que não eu?",
+          "detail": "Em7                        D5(9)\n    Se não tem nada prá depois\n            C9\nPor que não    eu?"
+        },
+        {
+          "id": "blk-mx0okfw4-rr86h",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G5  F#5+  E5  C5",
+          "lyrics": "Você tá nessa, rejeitada, caçando paixão",
+          "detail": "G5                F#5+           E5\n   Você tá nessa,      rejeitada\n            C5\nCaçando paixão"
+        },
+        {
+          "id": "blk-mx0okfw4-pqt3g",
+          "label": "",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Em7  D5(9)  C5",
+          "lyrics": "Eu com a cara mais lavada, digo: por que não? Por que não?",
+          "detail": "Em7                   D5(9)\nEu com a cara mais lavada\nDigo\n         C5\nPor que não?\nPor que não?"
+        },
+        {
+          "id": "blk-mx0okfw4-nswrn",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO  (4x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0okfw4-qrkv0",
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G5  F#5+  E5  C5  ·  Em7  D5(9)  C9",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0okfw4-vk53r",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO  (4x)  →  Cm",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0okfw4-efgka",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G",
+          "lyrics": ""
         }
       ]
     },
@@ -1665,7 +1843,7 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "",
+          "chords": "C  G  Dm  F",
           "lyrics": "Amor, eu sinto a sua falta, e a falta é a morte da esperança\nComo o dia em que roubaram o seu carro, deixou uma lembrança\nQue a vida é mesmo coisa muito frágil, uma bobagem, uma irrelevância\nDiante da eternidade do amor, de quem se ama",
           "detail": "          C\nAmor, eu sinto a sua falta\n               G\nE a falta é a morte da esperança\n        Dm\nComo o dia em que roubaram o seu carro\n    F\nDeixou uma lembrança\n              C\nQue a vida é mesmo coisa muito frágil\n       G\nUma bobagem, uma irrelevância\n  Dm                      F\nDiante da eternidade do amor\nDe quem se ama"
         },
@@ -3088,180 +3266,6 @@
   ],
   "setlists": [
     {
-      "id": "set-mwworqmc-inloi",
-      "name": "Novo Show 7",
-      "band": "Repertório Sr Lakes",
-      "items": [
-        {
-          "id": "it-mwworqmc-btjcd",
-          "type": "divider",
-          "title": "Abertura"
-        }
-      ]
-    },
-    {
-      "id": "set-mwworp8s-kzjrq",
-      "name": "Novo Show 6",
-      "band": "Repertório Sr Lakes",
-      "items": [
-        {
-          "id": "it-mwworp8s-6yb0o",
-          "type": "divider",
-          "title": "Abertura"
-        }
-      ]
-    },
-    {
-      "id": "set-mwworosc-rkz9x",
-      "name": "Novo Show 5",
-      "band": "Repertório Sr Lakes",
-      "items": [
-        {
-          "id": "it-mwworosc-qdevf",
-          "type": "divider",
-          "title": "Abertura"
-        }
-      ]
-    },
-    {
-      "id": "set-mwworoa4-8bxxe",
-      "name": "Novo Show 4",
-      "band": "Repertório Sr Lakes",
-      "items": [
-        {
-          "id": "it-mwworoa4-bmae9",
-          "type": "divider",
-          "title": "Abertura"
-        }
-      ]
-    },
-    {
-      "id": "set-mwwornl8-7qayh",
-      "name": "Novo Show 3",
-      "band": "Repertório Sr Lakes",
-      "items": [
-        {
-          "id": "it-mwwornl8-amjju",
-          "type": "divider",
-          "title": "Abertura"
-        }
-      ]
-    },
-    {
-      "id": "set-emporio-matuto",
-      "name": "Empório Matuto 04.07",
-      "band": "Repertório Sr Lakes",
-      "items": [
-        {
-          "id": "it-1",
-          "type": "divider",
-          "title": "Abertura"
-        },
-        {
-          "id": "it-2",
-          "type": "song",
-          "songId": "song-sua-maneira"
-        },
-        {
-          "id": "it-3",
-          "type": "song",
-          "songId": "song-meu-erro"
-        },
-        {
-          "id": "it-4",
-          "type": "song",
-          "songId": "song-o-sol"
-        },
-        {
-          "id": "it-5",
-          "type": "divider",
-          "title": "Pausa — Fala Boa Noite"
-        },
-        {
-          "id": "it-6",
-          "type": "divider",
-          "title": "Chave Violão"
-        },
-        {
-          "id": "it-7",
-          "type": "song",
-          "songId": "song-tempo-perdido"
-        },
-        {
-          "id": "it-8",
-          "type": "song",
-          "songId": "song-ana-julia"
-        },
-        {
-          "id": "it-9",
-          "type": "song",
-          "songId": "song-primeiros-erros"
-        },
-        {
-          "id": "it-10",
-          "type": "divider",
-          "title": "Internacionais"
-        },
-        {
-          "id": "it-11",
-          "type": "song",
-          "songId": "song-whats-up"
-        },
-        {
-          "id": "it-12",
-          "type": "divider",
-          "title": "Bônus"
-        },
-        {
-          "id": "it-13",
-          "type": "song",
-          "songId": "song-na-moral"
-        }
-      ]
-    },
-    {
-      "id": "set-bar-rock",
-      "name": "Show Barzinho Acústico",
-      "band": "Sr Lakes — Voz e Violão",
-      "items": [
-        {
-          "id": "it-21",
-          "type": "divider",
-          "title": "Bloco 1 — Esquenta"
-        },
-        {
-          "id": "it-22",
-          "type": "song",
-          "songId": "song-tempo-perdido"
-        },
-        {
-          "id": "it-23",
-          "type": "song",
-          "songId": "song-primeiros-erros"
-        },
-        {
-          "id": "it-24",
-          "type": "song",
-          "songId": "song-na-moral"
-        },
-        {
-          "id": "it-25",
-          "type": "divider",
-          "title": "Bloco 2 — Galera Cantando"
-        },
-        {
-          "id": "it-26",
-          "type": "song",
-          "songId": "song-sua-maneira"
-        },
-        {
-          "id": "it-27",
-          "type": "song",
-          "songId": "song-ana-julia"
-        }
-      ]
-    },
-    {
       "id": "set-mx0h53nz-zow8j",
       "name": "Empório Matuto 28.11",
       "band": "Repertório Sr Lakes",
@@ -3474,5 +3478,5 @@
       ]
     }
   ],
-  "salvoEm": "2026-11-28T17:15:07.548Z"
+  "salvoEm": "2026-11-28T17:31:52.504Z"
 }
