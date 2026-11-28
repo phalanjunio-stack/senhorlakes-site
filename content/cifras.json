@@ -1,0 +1,3013 @@
+{
+  "songs": [
+    {
+      "id": "song-mx0lc941-iboty",
+      "title": "Você é algo assim",
+      "artist": "Tim Maia",
+      "key": "A",
+      "bpm": "",
+      "accent": "#f0b443",
+      "blocks": [
+        {
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​A7M   Bm7   C#m7   Bm7",
+          "lyrics": "Você. ​É mais do que sei\n​É mais que pensei. ​É mais que esperava\n​Baby\n\nVocê. ​É mais do que sei\n​É mais que pensei. ​É mais que esperava\n​Baby",
+          "id": "blk-mx0ld1pc-19ucc",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "​A7M   Bm7   C#m7   Bm7",
+          "lyrics": "​Sou feliz agora. ​Não, não vá embora...",
+          "id": "blk-mx0lg06g-cnzy5"
+        },
+        {
+          "label": "Finalização",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​A7M   Bm7   C#m7   Bm7",
+          "lyrics": "E eu. ​Gostava tanto de você\n​Gostava tanto de você",
+          "id": "blk-mx0lhmk9-mmatb"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4x2i-m38ur",
+      "title": "ATÉ O FIM DO MUNDO",
+      "artist": "",
+      "key": "E7",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4x28-208dq",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: E7",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4wap-x7e3s",
+      "title": "HERE WITHOUT YOU",
+      "artist": "3 Doors Down",
+      "key": "Bm",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4wad-1iq95",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: Bm",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4var-zzbh0",
+      "title": "ONE LAST BREATH",
+      "artist": "Creed",
+      "key": "D",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4vae-yfkif",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: D",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4ua5-bcymu",
+      "title": "SEX ON FIRE",
+      "artist": "Kings of Leon",
+      "key": "E",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4u9p-ks9s3",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: E",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4tbc-wv788",
+      "title": " gostava tanto de você",
+      "artist": "Tim Maia",
+      "key": "A",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​A7M   Bm7   C#m7   Bm7\n",
+          "lyrics": "​Nem sei por que você se foi\n​Quantas saudades eu senti\n​E de tristezas vou viver\n​E aquele adeus não pude dar\n​Você marcou na minha vida\n​Viveu, morreu na minha história\n​Chego a ter medo do futuro\n​E da solidão que em minha porta bate\n",
+          "id": "blk-mx0l8b3j-6f6fg",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "​A7M   Bm7   C#m7   Bm7",
+          "lyrics": "E eu\n​Gostava tanto de você\n​Gostava tanto de você\n",
+          "id": "blk-mx0l8psn-n8dhu",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​A7M   Bm7   C#m7   Bm7",
+          "lyrics": "​Eu corro, fujo desta sombra\n​Em sonho vejo este passado\n​E na parede do meu quarto\n​Ainda está o seu retrato\n​Não quero ver pra não lembrar\n​Pensei até em me mudar\n​Lugar qualquer que não exista\n​O pensamento em você\n",
+          "id": "blk-mx0l9dv3-3ioq8",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "​A7M   Bm7   C#m7   Bm7",
+          "lyrics": "",
+          "id": "blk-mx0l9od3-yevl0"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4sb2-ko2f5",
+      "title": "MEDLEY REGGAE",
+      "artist": "",
+      "key": "A",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4sau-vtka9",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: A",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4rff-7cop9",
+      "title": "DIAS ATRÁS",
+      "artist": "CPM 22",
+      "key": "B5",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRODUÇÃO: B5  F#5  E5  F#5 (2x)",
+          "lyrics": "",
+          "id": "blk-mx0me2bi-k0adn"
+        },
+        {
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E5    G#m7",
+          "lyrics": "​Nunca mais espero te encontrar\n​Por tudo que você me fez passar\n​Tantos dias sem entender\n​Esperando por você\n​Que não vai voltar",
+          "id": "blk-mx0meejy-x2ntx",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "​B5    F#5    E5    F#5\n",
+          "lyrics": "​Dias atrás, pensava em você\n​Não é assim\n​Mas olho pra trás\n​Mas penso e sigo em frente\n​Pra nunca mais viver assim",
+          "id": "blk-mx0mezee-7ngob",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E5    G#m7",
+          "lyrics": "Tanto faz o que vai rolar (o que vai rolar)\n​Mas nunca espero voltar lá\n​Sempre tento me esconder\n​Para deixar de te ver\n​Acho que é melhor",
+          "id": "blk-mx0mfmxy-1dk1e",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO ​B5    F#5    E5    F#5",
+          "lyrics": "",
+          "id": "blk-mx0mg2wm-lil46"
+        },
+        {
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G#5  E5  G#5  E5",
+          "lyrics": "",
+          "id": "blk-mx0mk3v2-uhqx8"
+        },
+        {
+          "label": "Ponte ",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​B5    F#5    E5    F#5",
+          "lyrics": "(Viver assim), viver assim\n​(Viver assim), viver assim\n​Pra nunca mais viver assim",
+          "id": "blk-mx0mgp4u-nbw79",
+          "lineSpacing": 80
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4qgh-0pnj9",
+      "title": "ONTEM",
+      "artist": "CPM 22",
+      "key": "A",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4qg8-yh8ly",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: A",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4phn-3ypls",
+      "title": "QUANDO O SOL SE FOR",
+      "artist": "Detonautas",
+      "key": "A5",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i46u1-80if5",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "B5  D5  ·  SOLO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i46u1-16ukd",
+          "label": "Refrão 1x (não repete)",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "A5  G5  B5  D5  (2x)",
+          "lyrics": "Quando o sol se for, meu amor, vou onde você for\nQuando o sol se for, a luz indicará você pra mim"
+        },
+        {
+          "id": "blk-mx0i46u1-jbxap",
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A5  G5  B5  D5  (2x)  SOLO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i46u1-sgpkm",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Passo o tempo todo, tudo passa, passa a solução\nSempre saio a noite, a noite sempre, deixa a sensação"
+        },
+        {
+          "id": "blk-mx0i46u1-azhea",
+          "label": "Refrão 2x (repete)",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO 2X  (A5  G5  B5  D5  4x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i46u1-zd2nv",
+          "label": "Ponte",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "B5  D5  (4x)",
+          "lyrics": "E eu fico a te esperar, abro os olhos, mas não posso ver\nNão me canso de tentar, eu não quero entender"
+        },
+        {
+          "id": "blk-mx0i46u1-s9jqk",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "PARA TUDO PRA COMEÇAR O REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i46u1-drtnn",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO  (A5  G5  B5  D5  2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i46u1-zt3tn",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "LAURO E WITHER, SWING  ·  BASE ALAN (B5  D5)\nFINALIZAÇÃO ALAN, BATERIA ACABA JUNTOS",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i46u1-rga3j",
+          "label": "Finalização Alan",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": true,
+          "chords": "",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4oge-xoqx9",
+      "title": "CARTA AOS MISSIONÁRIOS",
+      "artist": "Uns e Outros",
+      "key": "D",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4og5-5py4h",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: D",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4ng2-pfqu1",
+      "title": "TE LEVAR",
+      "artist": "Charlie Brown Jr.",
+      "key": "D",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRODUÇÃO: ​D5  A5   F#5  G5   (2x)",
+          "lyrics": "",
+          "id": "blk-mx0mmom6-iquj7"
+        },
+        {
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​D5  A5   F#5  G5",
+          "lyrics": "​Tive pensando em me mudar\n​Sem te deixar pra trás, yeah\n​Resolvi pensar em nós, yeah\n​Vou te levar daqui",
+          "id": "blk-mx0mmp5a-kt4s6",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO ​D5  A5   F#5  G5",
+          "lyrics": "​Vou te levar yeah\n​Te levar daqui, vou\n​Vou te levar yeah\n​Te levar daqui",
+          "id": "blk-mx0mn5o7-ccu1e",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​D5  A5   F#5  G5",
+          "lyrics": "​Aquele tempo ficou pra trás\n​Eu nunca fui feliz ali\n​Resolvi pensar em nós\n​Vou te levar daqui",
+          "id": "blk-mx0mnja7-ibrmy",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "​D5  A5   F#5  G5",
+          "lyrics": "​Vou te levar yeah\n​Te levar daqui, vou\n​Vou te levar yeah\n​Te levar daqui",
+          "id": "blk-mx0mnsc7-8xafe",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Ponte / Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "​D5  A5   F#5  G5",
+          "lyrics": "​Eu tenho história de luta e glória\n​Mas só deixa eu te contar o que eu passei por lá\n​Mas eu ainda fico impressionado com as coisas da cidade\n​Aqueles mano se foram chegaram antes se foram\n​Pra onde foram ninguém sabe ninguém faz\n​Anos e anos da correria faz leva e traz\n​Anos e anos da correria faz leva e traz, yeah\n",
+          "id": "blk-mx0mo4hz-vudy7",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": " ​D5  A5   F#5  G5",
+          "lyrics": "",
+          "id": "blk-mx0moqnj-hg43o",
+          "lineSpacing": 80
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4mg2-4p8wj",
+      "title": "O TEMPO NÃO PARA / EU QUE NÃO AMO VOCÊ",
+      "artist": "Cazuza / Engenheiros do Hawaii",
+      "key": "Em",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i3o2m-aok33",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Em7  Am7  D",
+          "lyrics": "Disparo contra o sol, sou forte, sou por acaso\nMinha metralhadora cheia de mágoas, eu sou um cara\nCansado de correr, na direção contrária\nSem pódio de chegada ou beijo de namorada, eu sou mais um cara\nMas se você achar, que eu 'tô derrotado\nSaiba que ainda estão rolando os dados, porque o tempo, o tempo não para\nDias sim, dias não, eu vou sobrevivendo sem um arranhão\nDa caridade de quem me detesta"
+        },
+        {
+          "id": "blk-mx0i3o2m-f0sc2",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "G  Am7  D5  D#5  C  (D  D#)",
+          "lyrics": "A tua piscina 'tá cheia de ratos, tuas ideias não correspondem aos fatos\nO tempo não para\nEu vejo o futuro repetir o passado, eu vejo um museu de grandes novidades\nO tempo não para, não para não, não para"
+        },
+        {
+          "id": "blk-mx0i3o2m-yxyv4",
+          "label": "1º Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "BASE 1º SOLO  Em7  Am7",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3o2m-20e6v",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Eu não tenho data pra comemorar, às vezes os meus dias são de par em par\nProcurando agulha num palheiro\nNas noites de frio é melhor nem nascer, nas de calor, se escolhe, é matar ou morrer\nE assim nos tornamos brasileiros\nTe chamam de ladrão, de bicha, maconheiro\nTransformam um país inteiro num puteiro, pois assim se ganha mais dinheiro"
+        },
+        {
+          "id": "blk-mx0i3o2m-7r13l",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3o2m-iidzg",
+          "label": "2º Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "BASE 2º SOLO  Em7  Am7",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3o2m-c4q78",
+          "label": "Terceira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Dias sim, dias não, eu vou sobrevivendo sem um arranhão\nDa caridade de quem me detesta"
+        },
+        {
+          "id": "blk-mx0i3o2m-0g6fk",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3o2m-opwif",
+          "label": "Emenda",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "EMENDA EM \"EU QUE NÃO AMO VOCÊ\"\n(CIFRA AINDA NÃO CADASTRADA)",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4laf-dn0uw",
+      "title": "O DIA QUE NÃO TERMINOU",
+      "artist": "Detonautas",
+      "key": "Am",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4la6-6bx4z",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: Am",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4h65-sq05d",
+      "title": "OLHOS CERTOS",
+      "artist": "Detonautas",
+      "key": "C#m",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i3sio-7pxz3",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  A7M  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3sio-yks70",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  A7M  C#m  F#7(11)  /  C#m  A7M  C#m  A7M",
+          "lyrics": "Tento te encontrar, tanto pra dizer\nMeu amor, tudo bem\nSorte de nós dois, quero te fazer feliz\nMeu amor, sempre quis"
+        },
+        {
+          "id": "blk-mx0i3sio-fz0w5",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "C#m  A7M  F#7(11)  A7M  (2x)  →  C#m  A7M",
+          "lyrics": "Seus olhos certos, mas não sei o que dizer\nEu não vou, mas o tempo vem\nTá tudo certo, mas não sei o que dizer\nEu não vou, mas o tempo vem aqui"
+        },
+        {
+          "id": "blk-mx0i3sio-zw2wt",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Tento te encontrar, tanto pra dizer\nMeu amor, tudo bem\nMesmo sem te ver, não chegou ao fim\nSeu amor, tudo em mim"
+        },
+        {
+          "id": "blk-mx0i3sio-2ebc0",
+          "label": "Ponte",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  B4  C#m  A5(9)  /  E  B4  A5(9)",
+          "lyrics": "E se não for mais do que tento ser\nSe não for mais\nSe não for mais do que tento ser\nSe não for"
+        },
+        {
+          "id": "blk-mx0i3sio-vv5a1",
+          "label": "Lalá",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  B4  A5(9)  (4x)",
+          "lyrics": "Lalá..."
+        },
+        {
+          "id": "blk-mx0i3sio-rklb8",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3sio-k4bh7",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  B4  A5(9)",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4gbg-11r38",
+      "title": "ACIMA DO SOL / PESCADOR DE ILUSÕES",
+      "artist": "Skank / O Rappa",
+      "key": "Am",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4gb9-1f4xp",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: Am",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4f9w-79xs8",
+      "title": "ESPERANDO NA JANELA",
+      "artist": "Gilberto Gil",
+      "key": "D",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4f9q-s9syj",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: D",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4e9u-siu33",
+      "title": "FÁCIL",
+      "artist": "Jota Quest",
+      "key": "G",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4e9m-il1mh",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: G",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4dch-ks7zn",
+      "title": "O PASSAGEIRO",
+      "artist": "Capital Inicial",
+      "key": "Am",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4dc9-fhrgb",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: Am",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4cdr-rrfqz",
+      "title": "QUANTO TEMPO DEMORA UM MÊS",
+      "artist": "Biquini Cavadão",
+      "key": "F#",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i3xw1-fttwz",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "F#  B  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3xw1-10k6s",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "F#  B",
+          "lyrics": "Eu acordei com o seu gosto, e a lembrança do seu rosto\nPorque você se fez tão linda?\nMas agora você vai embora, quanto tempo será que demora\nUm mês pra passar?"
+        },
+        {
+          "id": "blk-mx0i3xw1-58dbf",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "B  …  C#",
+          "lyrics": "A vida inteira de um inseto, um embrião pra virar feto\nA folha do calendário\nO trabalho pra ganhar o salário"
+        },
+        {
+          "id": "blk-mx0i3xw1-qdlx9",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "F#  B",
+          "lyrics": "Mas daqui a um mês (quando você voltar)\nQuando você voltar (daqui a um mês)\nA lua vai tá cheia, e no mesmo lugar"
+        },
+        {
+          "id": "blk-mx0i3xw1-g9rjc",
+          "label": "Passagem",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "PASSAGEM  F#  B  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3xw1-wy4fw",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Se eu pudesse escolher, outra forma de ser\nEu seria você\nE a saudade em mim agora, quanto tempo será que demora\nUm mês pra passar?"
+        },
+        {
+          "id": "blk-mx0i3xw1-zud2q",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Ser campeão da copa do mundo, um dia em Saturno\nPra criança que não sabe contar, vai levar um tempão"
+        },
+        {
+          "id": "blk-mx0i3xw1-fzc9i",
+          "label": "Refrão 2x",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO 2X",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3xw1-ahow1",
+          "label": "Passagem",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "PASSAGEM  F#  B  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3xw1-2f7nj",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "F#",
+          "lyrics": "Mas daqui a um mês quando você voltar\nA lua vai tá cheia, e no mesmo lugar"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4bdn-z3rmx",
+      "title": "SEM RADAR",
+      "artist": "LS Jack",
+      "key": "E",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i399a-w3b82",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  B9  C#m  G#7  A9  (E  B)  ·  D9 NO FIM",
+          "lyrics": "É só me recompor, mas eu não sei quem sou\nMe falta um pedaço teu\nPreciso me achar, mas em qualquer lugar estou\nRodando sem direção eu vou (D9)\nMorcego sem radar, voando a procurar\nQuem sabe um indício teu\nQueimando toda fé, seja o que Deus quiser eu sei\nQue amargo é o mundo sem você (D9)"
+        },
+        {
+          "id": "blk-mx0i399a-k23kt",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "E  B  C#m  G#7  A9  (E  B)\nG#m7  F#m  /  A9  B  E",
+          "lyrics": "Você me entorpeceu, e desapareceu\nVou ficando sem ar\nO mundo me esqueceu, meu sol escureceu\nVou ficando sem ar, esperando você voltar"
+        },
+        {
+          "id": "blk-mx0i399a-jidwy",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "É só me recompor, mas eu não sei quem sou\nMe falta um pedaço teu\nQueimando toda fé, seja o que Deus quiser eu sei\nQue amargo é o mundo sem você (D9)"
+        },
+        {
+          "id": "blk-mx0i399a-zwhq5",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i399a-fm889",
+          "label": "Ponte",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "F#m  G#m7  A9  B  /  F#m  B  D9",
+          "lyrics": "Escrevendo minha própria lei, desesperadamente eu sei\nTentando aliviar, tentando não chorar\nPor mais que eu tente esquecer, memórias vem me enlouquecer\nMinha sentença é você"
+        },
+        {
+          "id": "blk-mx0i399a-s8pyd",
+          "label": "Refrão (Volta)",
+          "chordBg": "#f1b82d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "REFRÃO SEM BATERIA, SÓ VOZ E VIOLÃO\nATÉ \"VOU FICANDO SEM AR\"\nVOLTA A BATERIA EM \"O MUNDO ME ESQUECEU\"",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i399a-68l56",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  B  G#m  A9",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h4aex-ml42k",
+      "title": "SÓ PRO MEU PRAZER",
+      "artist": "Leoni",
+      "key": "D",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h4aeq-0dkm1",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: D",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h49ge-ip9rh",
+      "title": "FAZ ASSIM / SÓ HOJE",
+      "artist": "Jota Quest",
+      "key": "E",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i3hld-6j6u2",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  A9",
+          "lyrics": "Era tão estranho, te olhar dentro dos olhos\nE ver na minha frente tudo que eu sempre quis\nEu era diferente, dos outros caras de vinte anos\nVocê era uma chance para eu ser feliz"
+        },
+        {
+          "id": "blk-mx0i3hld-ev8hm",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  A9  C#m  B9",
+          "lyrics": "Eu era simplesmente, mais um cara apaixonado\nNo seu coração, não ia ser ninguém\nMas é exatamente, quando a gente está cansado\nO coração distrai, então a sorte vem"
+        },
+        {
+          "id": "blk-mx0i3hld-q0j4x",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "E  B9  C#m  A9  (Am)",
+          "lyrics": "Faz assim, te dou meu telefone\nVocê me diz seu nome, e a gente então se vê\nNão faz assim, não diz que vai ligar e some\nMe deixa ser seu homem e venha ser, uma mulher pra mim"
+        },
+        {
+          "id": "blk-mx0i3hld-86go4",
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "BASE SOLO  E  A9",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3hld-rl077",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  A9  C#m  B9",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3hld-he014",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3hld-879c8",
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "BASE SOLO  E  A9",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3hld-bj3sv",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "MUDA PARA SÓ HOJE\nBASE SOLO  E  B9  C#m  A9",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i3hld-f9zyo",
+          "label": "Só Hoje — Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  B9  C#m  A9",
+          "lyrics": "Hoje eu preciso te encontrar de qualquer jeito\nNem que seja só pra te levar pra casa, depois de um dia normal\nOlhar teus olhos de promessas fáceis\nE te beijar a boca de um jeito que te faça rir, que te faça rir"
+        },
+        {
+          "id": "blk-mx0i3hld-z53mg",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "F#m  B9  (B7(9))",
+          "lyrics": "Hoje eu preciso te abraçar, sentir teu cheiro de roupa limpa\nPra esquecer os meus anseios e dormir em paz"
+        },
+        {
+          "id": "blk-mx0i3hld-ks2sk",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Hoje eu preciso ouvir qualquer palavra tua\nQualquer frase exagerada que me faça sentir alegria, em estar vivo"
+        },
+        {
+          "id": "blk-mx0i3hld-61lr7",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Hoje eu preciso tomar um café, ouvindo você suspirar\nMe dizendo que eu sou causador da tua insônia\nQue eu faço tudo errado sempre, sempre"
+        },
+        {
+          "id": "blk-mx0i3hld-13cs6",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "E  F#m  B9",
+          "lyrics": "Hoje preciso de você, com qualquer humor\nCom qualquer sorriso\nHoje só tua presença, vai me deixar feliz\nSó hoje"
+        },
+        {
+          "id": "blk-mx0i3hld-bmtc1",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "REFRÃO DE NOVO E TERMINA EM  Am  E",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h48gf-f6l1r",
+      "title": "POR QUE NÃO EU",
+      "artist": "Leoni",
+      "key": "G",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h48fy-bw1fs",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: G",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h47ir-1sp5c",
+      "title": "POR ONDE ANDEI",
+      "artist": "Nando Reis",
+      "key": "C",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0h47il-q3gnk",
+          "label": "Aviso",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "TOM: C",
+          "lyrics": "CIFRA AINDA NÃO CADASTRADA"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h46k7-yz8g8",
+      "title": "SEGREDOS",
+      "artist": "Frejat",
+      "key": "G",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i33go-prxo9",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G  C9  (G  D9/F#  C9)",
+          "lyrics": "Eu procuro um amor, que ainda não encontrei\nDiferente de todos que amei\nNos seus olhos, quero descobrir, uma razão para viver\nE as feridas dessa vida, eu quero esquecer",
+          "lineSpacing": 80
+        },
+        {
+          "id": "blk-mx0i33go-kb2pf",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Em  D  (C9)",
+          "lyrics": "Pode ser que eu a encontre, numa fila de cinema\nNuma esquina, ou numa mesa de bar",
+          "lineSpacing": 80
+        },
+        {
+          "id": "blk-mx0i33go-vju31",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "G  D9/F#  C9 ",
+          "lyrics": "Procuro um amor, que seja bom pra mim\nVou procurar, eu vou até o fim",
+          "lineSpacing": 80
+        },
+        {
+          "label": "Ponte / do refrão",
+          "chordBg": "#c0392b",
+          "chordText": "#ffffff",
+          "lyricBg": "#f8d7e8",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": " Em  D  (C9  G/B  Am7)",
+          "lyrics": "E eu vou tratá-la bem, pra que ela não tenha medo\nQuando começar a conhecer os meus segredos",
+          "id": "blk-mx0ly5i4-4ojof",
+          "lineSpacing": 80
+        },
+        {
+          "id": "blk-mx0i33go-c5lvc",
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "SOLO  G  D  C9",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i33go-06lvn",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Eu procuro um amor, uma razão para viver\nE as feridas dessa vida, eu quero esquecer",
+          "lineSpacing": 80
+        },
+        {
+          "id": "blk-mx0i33gp-d8kw3",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Pode ser que eu gagueje, sem saber o que falar\nMas eu disfarço, e não saio sem ela de lá"
+        },
+        {
+          "id": "blk-mx0i33gp-qq0jp",
+          "label": "Refrão ",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i33gp-oo95m",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "SOLO  G  D  C9 (Am)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0m54u4-xq6zc",
+          "label": "Refrão ",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "G  D9/F#  C9  / SEM PONTE DO REFRÃO",
+          "lyrics": "Procuro um amor, que seja bom pra mim\nVou procurar, eu vou até o fim  - **REPETE E FINALIZA**",
+          "lineSpacing": 80
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h45li-vk8h3",
+      "title": "TUDO QUE VAI",
+      "artist": "Capital Inicial",
+      "key": "A",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0hs7qv-px6tk",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "RIFF: A  Bm/A  D  Dm7(6)  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0hs7qv-msc6j",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A9  A7M(9)  D  Dm\nBm  D  Bm  D  Dm",
+          "lyrics": "Hoje é o dia, eu quase posso tocar o silêncio\nA casa vazia, só as coisas que você não quis\nMe fazem companhia, eu fico à vontade\nCom a sua ausência aaaahhhh...\nEu já me acostumei a esquecer"
+        },
+        {
+          "id": "blk-mx0hs7qv-xrn6a",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "A9  A5+(9)  D7M  E",
+          "lyrics": "Tudo que vai, deixa o gosto, deixa as fotos\nQuanto tempo faz, deixa os dedos, deixa a memória\nEu nem me lembro"
+        },
+        {
+          "id": "blk-mx0hs7qv-2lt4o",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Salas e quartos, somem sem deixar vestígio\nSeu rosto em pedaços, misturado com o que não sobrou\nDo que eu sentia, eu lembro dos filmes que eu nunca vi\nPassando sem parar em algum lugar"
+        },
+        {
+          "id": "blk-mx0hs7qv-x1cch",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO + 2ª VEZ",
+          "lyrics": "Fica o gosto, ficam as fotos\nQuanto tempo faz, ficam os dedos, fica a memória\nEu nem me lembro mais"
+        },
+        {
+          "id": "blk-mx0hs7qv-mc0al",
+          "label": "Riff",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "RIFF: A  Bm/A  D  Dm7(6)  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0hs7qv-h66pi",
+          "label": "Ponte",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A  Bm/A  D  Dm6  A  A5-  A11  Dm7",
+          "lyrics": "Quanto tempo, eu já nem sei mais o que é meu\nNem quando, nem onde"
+        },
+        {
+          "id": "blk-mx0hs7qv-cgfca",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO + 2ª VEZ",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0hs7qv-g3r71",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A5+(9)  D7M  E  A9  (repete)",
+          "lyrics": "Eu nem me lembro mais (4x)"
+        }
+      ]
+    },
+    {
+      "id": "song-mx0h44mp-4lasu",
+      "title": "CARLA",
+      "artist": "LS Jack",
+      "key": "Bm",
+      "bpm": "",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "blk-mx0i4djx-yict2",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7  Em7  A  [INICIA SEM A BATERIA]",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i4djx-bybwi",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7  Em7  A  [ACÚSTICO]  ·  BATERIA ENTRA EM \"EU TENTEI\"",
+          "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar"
+        },
+        {
+          "id": "blk-mx0i4djx-a4udj",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7  Em7  A",
+          "lyrics": "No fundo dos meus olhos (olhos)\nPra dentro da memória te levei\nAmor, você me tentou, ô Carla"
+        },
+        {
+          "id": "blk-mx0i4djx-i2sic",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "D  G  Em7  A",
+          "lyrics": "Eu te amei como jamais\nUm outro alguém vai te amar\nAntes que o sol pudesse acordar\nEu te amei, ô Carla, ô Carla"
+        },
+        {
+          "id": "blk-mx0i4djx-wno2v",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "[ACÚSTICO]  ·  ENTRA BATERIA EM \"VESTÍGIOS\"",
+          "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar"
+        },
+        {
+          "id": "blk-mx0i4djx-detit",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7  Em7  A",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i4djx-v53tu",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO  (termina em C)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i4djx-r91gm",
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C  D  C  D  /  G  Em7  G  A  [PAUSA]",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i4djx-unb33",
+          "label": "Pré-Refrão",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "VOZ APENAS  →  Bm7  Em7  A [ACÚSTICO BATIDA] EM \"AMOR\"\n\"Ô CARLA\" SÓ VOZ, TODOS JUNTOS",
+          "lyrics": "No fundo dos meus olhos (olhos)\nPra dentro da memória te levei\nAmor, você me tentou, ô Carla"
+        },
+        {
+          "id": "blk-mx0i4djx-hj6es",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i4djx-56rsf",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "G  Em7  A  Bm  /  Em7  A  C  D",
+          "lyrics": "Eu te amei, oh Carla\nEu te amei, oh Carla"
+        }
+      ]
+    },
+    {
+      "id": "song-na-moral",
+      "title": "NA MORAL",
+      "artist": "Jota Quest",
+      "key": "Dm7",
+      "bpm": "108 BPM",
+      "accent": "#e69128",
+      "blocks": [
+        {
+          "id": "nm-1",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "INTRODUÇÃO: Dm7      Am7  Gm7\nSOLO",
+          "lyrics": "",
+          "lyricSize": 70
+        },
+        {
+          "id": "nm-2",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "#c45c00",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Dm7  Am7  Gm7",
+          "lyrics": "Na moral, na moral **(Só na moral)**\nNa moral.\nNa moral, na moral **(Só na moral)**\nNa moral.",
+          "lyricSize": 100
+        },
+        {
+          "id": "nm-3",
+          "label": "Estrofe 1",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "#111111",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Dm7  Am7  Gm7",
+          "lyrics": "Vivendo de folia e caos\nQuebrando tudo, pra variar\nVivendo entre o sim e o não\nLevando tudo na moral\nUma manchete de jornal\nNão vou deixar me abalar\nMais uma noite, carnaval\nNo Brasil, só na moral"
+        },
+        {
+          "id": "nm-4",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Dm7  Am7  Gm7",
+          "lyrics": "Na moral, na moral **(Só na moral)**\nNa moral.\nNa moral, na moral **(Só na moral)**\nNa moral."
+        },
+        {
+          "id": "nm-5",
+          "label": "Estrofe 2",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "#111111",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Dm7  Am7  Gm7",
+          "lyrics": "Viver entre o medo e a paz\nPode fazer pensarmos mais\nNo que a gente tem que fazer\nPra ficar vivo, pra variar"
+        },
+        {
+          "id": "nm-6",
+          "label": "Ponte (Alinhada)",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": true,
+          "chords": "Bb7   Am7   D4\nD                                    Bb7\n              Am7                  Gm7",
+          "lyrics": "Quando tudo parece não ter lógica\nBombas de amor, tiros de amor, drogas de amor\nQualquer paranóia vai virar prazer de viver"
+        },
+        {
+          "id": "nm-7",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Dm7  Am7  Gm7",
+          "lyrics": "Na moral, na moral **(Só na moral)**\nNa moral.\nNa moral, na moral **(Só na moral)**\nNa moral."
+        },
+        {
+          "id": "nm-8",
+          "label": "Virada / Aviso Banda",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "NESSE PONTO BATERIA VOLTA COMO\nSE FOSSE PRA INICIAR A MÚSICA\n[MARCANDO NO CHIMBAU]\n[Davidson marca no baixo(Slap 2x)]\nDm7  Am7  Gm7  2x",
+          "lyrics": "",
+          "lyricSize": 70
+        },
+        {
+          "id": "nm-9",
+          "label": "Final",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Dm7  Am7  Gm7\nSOLO acaba no seco",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "id": "song-sua-maneira",
+      "title": "SUA MANEIRA",
+      "artist": "Capital Inicial",
+      "key": "Bm",
+      "bpm": "126 BPM",
+      "accent": "#2b78e4",
+      "blocks": [
+        {
+          "id": "sm-1",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRODUÇÃO: Bm  G5  D  A  (4x)",
+          "lyrics": ""
+        },
+        {
+          "id": "sm-2",
+          "label": "Estrofe 1",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm  G5  D  A",
+          "lyrics": "Ela dormiu no calor dos meus braços\nE eu acordei sem saber se era um sonho\nHá um tempo atrás pensei em te dizer\nQue eu nunca caí nas suas armadilhas de amor",
+          "lineSpacing": 80
+        },
+        {
+          "id": "sm-3",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO  Bm  G5  D  A",
+          "lyrics": "Naquele amor\nÀ sua maneira\nPerdendo o meu tempo\nA noite inteira"
+        },
+        {
+          "id": "sm-4",
+          "label": "1º Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm  G5  D  A (1º SOLO)",
+          "lyrics": ""
+        },
+        {
+          "id": "sm-5",
+          "label": "Estrofe 2",
+          "chordBg": "#e8eaee",
+          "chordText": "#111111",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm  G5  D  A",
+          "lyrics": "Não mandarei cinzas de rosas\nNem penso em contar os nossos segredos"
+        },
+        {
+          "id": "sm-6",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO  Bm  G5  D  A",
+          "lyrics": ""
+        },
+        {
+          "id": "sm-7",
+          "label": "2º Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm  G5  D  A (2º SOLO)",
+          "lyrics": ""
+        },
+        {
+          "id": "sm-8",
+          "label": "Pausa",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "PAUSA NA HORA QUE CANTAR",
+          "lyrics": "Ela dormiu no calor dos meus braços\nE eu acordei sem saber se era um sonho"
+        },
+        {
+          "id": "sm-9",
+          "label": "Volta da Banda",
+          "chordBg": "#f1b82d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "VOLTA A CANTAR EM (Bm  G5  D  A)",
+          "lyrics": "Há um tempo atrás pensei em te dizer\nQue eu nunca caí nas suas armadilhas de amor"
+        },
+        {
+          "id": "sm-10",
+          "label": "Refrão 2x",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO 2X  (Bm  G5  D  A)",
+          "lyrics": "Naquele amor\nÀ sua maneira\nPerdendo o meu tempo\nA noite inteira"
+        },
+        {
+          "id": "sm-11",
+          "label": "Finalização",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "PRA FINALIZAR, REPETI (A NOITE INTEIRA) 4X  A  Bm  G5  D",
+          "lyrics": "A noite inteira\nA noite inteira\nA noite inteira\nA noite inteira"
+        }
+      ]
+    },
+    {
+      "id": "song-meu-erro",
+      "title": "MEU ERRO",
+      "artist": "Paralamas do Sucesso",
+      "key": "A",
+      "bpm": "132 BPM",
+      "accent": "#2d5a27",
+      "blocks": [
+        {
+          "id": "me-1",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRO: A  E  F#m  D  (2x — Guitarra limpa)",
+          "lyrics": ""
+        },
+        {
+          "id": "me-2",
+          "label": "Estrofe 1",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "#111111",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A   E   F#m   D",
+          "lyrics": "Eu quis dizer você não quis escutar\nAgora não peça, não me faça promessas\nEu não quero te ver nem quero acreditar\nQue vai ser diferente, que tudo mudou"
+        },
+        {
+          "id": "me-3",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO:  A   E   F#m   D",
+          "lyrics": "O meu erro foi crer\nQue estar ao seu lado bastaria\nAh! Meu Deus, era tudo o que eu queria\nEu dizia o seu nome, não me abandone jamais"
+        },
+        {
+          "id": "me-4",
+          "label": "Aviso / Virada",
+          "chordBg": "#6a1b4d",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "SOLO TECLADO / GUITARRA -> ENTRA BATERIA PESADA\nA  E  F#m  D  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "me-5",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "FINALIZA NO A SECO COM PRATO",
+          "lyrics": "Não me abandone jamais..."
+        }
+      ]
+    },
+    {
+      "id": "song-o-sol",
+      "title": "O SOL",
+      "artist": "Jota Quest",
+      "key": "A",
+      "bpm": "116 BPM",
+      "accent": "#f1b82d",
+      "blocks": [
+        {
+          "id": "os-1",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRO: A  E  G  D  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "os-2",
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "#111111",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A   E   G   D",
+          "lyrics": "Ei, dor! Eu não te escuto mais\nVocê não me leva a nada\nEi, medo! Eu não te escuto mais\nVocê não me leva a nada"
+        },
+        {
+          "id": "os-3",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO:  A   E   G   D",
+          "lyrics": "E se quiser saber pra onde eu vou\nPra onde tenha sol, é pra lá que eu vou\n**(É pra lá que eu vou!)**"
+        }
+      ]
+    },
+    {
+      "id": "song-tempo-perdido",
+      "title": "TEMPO PERDIDO",
+      "artist": "Legião Urbana",
+      "key": "C",
+      "bpm": "122 BPM",
+      "accent": "#4de0ca",
+      "blocks": [
+        {
+          "id": "tp-1",
+          "label": "Introdução (Violão)",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRO VIOLÃO: C  Am7  Bm  Em  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "tp-2",
+          "label": "Estrofe 1",
+          "chordBg": "#e8eaee",
+          "chordText": "#111111",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C   Am7   Bm   Em",
+          "lyrics": "Todos os dias quando acordo\nNão tenho mais o tempo que passou\nMas tenho muito tempo\nTemos todo o tempo do mundo"
+        },
+        {
+          "id": "tp-3",
+          "label": "Parte Forte",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "#fff3cd",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "ENTRA BANDA TODA:  C   Am7   Bm   Em",
+          "lyrics": "Veja o sol dessa manhã tão cinza\nA tempestade que chega é da cor dos teus olhos\nCastanhos..."
+        },
+        {
+          "id": "tp-4",
+          "label": "Final",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "ACABA EM Em DEDILHADO",
+          "lyrics": "Somos tão jovens...\nTão jovens, tão jovens"
+        }
+      ]
+    },
+    {
+      "id": "song-ana-julia",
+      "title": "ANA JÚLIA",
+      "artist": "Los Hermanos",
+      "key": "E",
+      "bpm": "",
+      "accent": "#c0392b",
+      "blocks": [
+        {
+          "id": "blk-mx0i0pbg-jfgww",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  C#m  (2x)",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i0pbg-xx1hw",
+          "label": "Primeira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  C#m  G#m  A  B",
+          "lyrics": "Quem te vê passar assim por mim, não sabe o que é sofrer\nTer que ver você, assim, sempre tão linda\nContemplar o Sol do teu olhar, perder você no ar\nNa certeza de um amor"
+        },
+        {
+          "id": "blk-mx0i0pbg-va9u2",
+          "label": "Pré-Refrão",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A  B  C#m  G#m  A  B",
+          "lyrics": "Me achar um nada, pois sem ter teu carinho\nEu me sinto sozinho, eu me afogo em solidão"
+        },
+        {
+          "id": "blk-mx0i0pbg-1d293",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "E  A  B",
+          "lyrics": "Ô Anna Julia\nÔ Anna Julia"
+        },
+        {
+          "id": "blk-mx0i0pbg-311k4",
+          "label": "Segunda Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Nunca acreditei na ilusão de ter você pra mim\nMe atormenta a previsão do nosso destino\nEu passando o dia a te esperar, você sem me notar\nQuando tudo tiver fim"
+        },
+        {
+          "id": "blk-mx0i0pbg-jgvu9",
+          "label": "Pré-Refrão",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "",
+          "lyrics": "Você vai estar com um cara, um alguém sem carinho\nSerá sempre um espinho, dentro do meu coração"
+        },
+        {
+          "id": "blk-mx0i0pbg-gy79x",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i0pbg-mhrob",
+          "label": "Solo",
+          "chordBg": "#2b78e4",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  A  B  (4x)\nC#m  G#m  A  E  /  C#m  G#m  A  B",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx0i0pbg-k3m0x",
+          "label": "Ponte",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  G#m  A  E  /  C#m  G#m  A  E(B)",
+          "lyrics": "Sei que você já não quer o meu amor\nSei que você já não gosta de mim\nEu sei que eu não sou quem você sempre sonhou\nMas vou reconquistar o seu amor todo pra mim"
+        },
+        {
+          "id": "blk-mx0i0pbg-ky6bi",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO",
+          "lyrics": ""
+        }
+      ]
+    },
+    {
+      "id": "song-primeiros-erros",
+      "title": "PRIMEIROS ERROS",
+      "artist": "Capital Inicial",
+      "key": "D",
+      "bpm": "124 BPM",
+      "accent": "#6a1b4d",
+      "blocks": [
+        {
+          "id": "pe-1",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRO: D  A  Em  G  (2x — Violão + Voz)",
+          "lyrics": ""
+        },
+        {
+          "id": "pe-2",
+          "label": "Estrofe",
+          "chordBg": "#e8eaee",
+          "chordText": "#111111",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "D   A   Em   G",
+          "lyrics": "Meu caminho é cada manhã\nNão procure saber onde estou\nMeu destino não é de ninguém\nE eu não deixo os meus passos no chão"
+        },
+        {
+          "id": "pe-3",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO:  G   A   Bm   A/C#",
+          "lyrics": "Se um dia eu pudesse ver\nMeu passado inteiro\nE fizesse parar de chover\nNos primeiros erros..."
+        }
+      ]
+    },
+    {
+      "id": "song-whats-up",
+      "title": "WHAT'S UP",
+      "artist": "4 Non Blondes",
+      "key": "A",
+      "bpm": "134 BPM",
+      "accent": "#2b78e4",
+      "blocks": [
+        {
+          "id": "wu-1",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "INTRO: A  Bm  D  A  (Música toda nessa sequência!)",
+          "lyrics": ""
+        },
+        {
+          "id": "wu-2",
+          "label": "Estrofe",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "#111111",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "A   Bm   D   A",
+          "lyrics": "25 years and my life is still\nTrying to get up that great big hill of hope\nFor a destination"
+        },
+        {
+          "id": "wu-3",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO:  A   Bm   D   A",
+          "lyrics": "And I say HEY YEAH YEAH YEAH YEAH\nHEY YEAH YEAH\nI said hey, what's going on?"
+        }
+      ]
+    }
+  ],
+  "setlists": [
+    {
+      "id": "set-mwworqmc-inloi",
+      "name": "Novo Show 7",
+      "band": "Repertório Sr Lakes",
+      "items": [
+        {
+          "id": "it-mwworqmc-btjcd",
+          "type": "divider",
+          "title": "Abertura"
+        }
+      ]
+    },
+    {
+      "id": "set-mwworp8s-kzjrq",
+      "name": "Novo Show 6",
+      "band": "Repertório Sr Lakes",
+      "items": [
+        {
+          "id": "it-mwworp8s-6yb0o",
+          "type": "divider",
+          "title": "Abertura"
+        }
+      ]
+    },
+    {
+      "id": "set-mwworosc-rkz9x",
+      "name": "Novo Show 5",
+      "band": "Repertório Sr Lakes",
+      "items": [
+        {
+          "id": "it-mwworosc-qdevf",
+          "type": "divider",
+          "title": "Abertura"
+        }
+      ]
+    },
+    {
+      "id": "set-mwworoa4-8bxxe",
+      "name": "Novo Show 4",
+      "band": "Repertório Sr Lakes",
+      "items": [
+        {
+          "id": "it-mwworoa4-bmae9",
+          "type": "divider",
+          "title": "Abertura"
+        }
+      ]
+    },
+    {
+      "id": "set-mwwornl8-7qayh",
+      "name": "Novo Show 3",
+      "band": "Repertório Sr Lakes",
+      "items": [
+        {
+          "id": "it-mwwornl8-amjju",
+          "type": "divider",
+          "title": "Abertura"
+        }
+      ]
+    },
+    {
+      "id": "set-emporio-matuto",
+      "name": "Empório Matuto 04.07",
+      "band": "Repertório Sr Lakes",
+      "items": [
+        {
+          "id": "it-1",
+          "type": "divider",
+          "title": "Abertura"
+        },
+        {
+          "id": "it-2",
+          "type": "song",
+          "songId": "song-sua-maneira"
+        },
+        {
+          "id": "it-3",
+          "type": "song",
+          "songId": "song-meu-erro"
+        },
+        {
+          "id": "it-4",
+          "type": "song",
+          "songId": "song-o-sol"
+        },
+        {
+          "id": "it-5",
+          "type": "divider",
+          "title": "Pausa — Fala Boa Noite"
+        },
+        {
+          "id": "it-6",
+          "type": "divider",
+          "title": "Chave Violão"
+        },
+        {
+          "id": "it-7",
+          "type": "song",
+          "songId": "song-tempo-perdido"
+        },
+        {
+          "id": "it-8",
+          "type": "song",
+          "songId": "song-ana-julia"
+        },
+        {
+          "id": "it-9",
+          "type": "song",
+          "songId": "song-primeiros-erros"
+        },
+        {
+          "id": "it-10",
+          "type": "divider",
+          "title": "Internacionais"
+        },
+        {
+          "id": "it-11",
+          "type": "song",
+          "songId": "song-whats-up"
+        },
+        {
+          "id": "it-12",
+          "type": "divider",
+          "title": "Bônus"
+        },
+        {
+          "id": "it-13",
+          "type": "song",
+          "songId": "song-na-moral"
+        }
+      ]
+    },
+    {
+      "id": "set-bar-rock",
+      "name": "Show Barzinho Acústico",
+      "band": "Sr Lakes — Voz e Violão",
+      "items": [
+        {
+          "id": "it-21",
+          "type": "divider",
+          "title": "Bloco 1 — Esquenta"
+        },
+        {
+          "id": "it-22",
+          "type": "song",
+          "songId": "song-tempo-perdido"
+        },
+        {
+          "id": "it-23",
+          "type": "song",
+          "songId": "song-primeiros-erros"
+        },
+        {
+          "id": "it-24",
+          "type": "song",
+          "songId": "song-na-moral"
+        },
+        {
+          "id": "it-25",
+          "type": "divider",
+          "title": "Bloco 2 — Galera Cantando"
+        },
+        {
+          "id": "it-26",
+          "type": "song",
+          "songId": "song-sua-maneira"
+        },
+        {
+          "id": "it-27",
+          "type": "song",
+          "songId": "song-ana-julia"
+        }
+      ]
+    },
+    {
+      "id": "set-mx0h53nz-zow8j",
+      "name": "Empório Matuto 28.11",
+      "band": "Repertório Sr Lakes",
+      "items": [
+        {
+          "id": "it-mx0h53nz-q8d4m",
+          "type": "divider",
+          "title": "Abertura"
+        },
+        {
+          "id": "it-mx0h53nz-4rh2b",
+          "type": "song",
+          "songId": "song-mx0h44mp-4lasu"
+        },
+        {
+          "id": "it-mx0h53nz-cd6b3",
+          "type": "song",
+          "songId": "song-mx0h45li-vk8h3"
+        },
+        {
+          "id": "it-mx0h53nz-dyn5n",
+          "type": "song",
+          "songId": "song-mx0h46k7-yz8g8"
+        },
+        {
+          "id": "it-mx0h53nz-8bejb",
+          "type": "song",
+          "songId": "song-primeiros-erros"
+        },
+        {
+          "id": "it-mx0h53nz-cern1",
+          "type": "song",
+          "songId": "song-mx0h47ir-1sp5c"
+        },
+        {
+          "id": "it-mx0h53nz-1rwz9",
+          "type": "song",
+          "songId": "song-mx0h48gf-f6l1r"
+        },
+        {
+          "id": "it-mx0h53nz-wtc0e",
+          "type": "divider",
+          "title": "Bloco 2"
+        },
+        {
+          "id": "it-mx0h53nz-2m213",
+          "type": "song",
+          "songId": "song-mx0h49ge-ip9rh"
+        },
+        {
+          "id": "it-mx0h53nz-d7hy8",
+          "type": "song",
+          "songId": "song-mx0h4aex-ml42k"
+        },
+        {
+          "id": "it-mx0h53nz-d18zb",
+          "type": "song",
+          "songId": "song-mx0h4bdn-z3rmx"
+        },
+        {
+          "id": "it-mx0h53nz-bhx3i",
+          "type": "song",
+          "songId": "song-mx0h4cdr-rrfqz"
+        },
+        {
+          "id": "it-mx0h53nz-b022w",
+          "type": "song",
+          "songId": "song-mx0h4dch-ks7zn"
+        },
+        {
+          "id": "it-mx0h53nz-rev7n",
+          "type": "song",
+          "songId": "song-mx0h4e9u-siu33"
+        },
+        {
+          "id": "it-mx0h53nz-gawm7",
+          "type": "divider",
+          "title": "Bloco 3"
+        },
+        {
+          "id": "it-mx0h53nz-7uizp",
+          "type": "song",
+          "songId": "song-mx0h4f9w-79xs8"
+        },
+        {
+          "id": "it-mx0h53nz-84pjs",
+          "type": "song",
+          "songId": "song-tempo-perdido"
+        },
+        {
+          "id": "it-mx0h53nz-v30v2",
+          "type": "song",
+          "songId": "song-mx0h4gbg-11r38"
+        },
+        {
+          "id": "it-mx0h53nz-s1dje",
+          "type": "song",
+          "songId": "song-mx0h4h65-sq05d"
+        },
+        {
+          "id": "it-mx0h53nz-7aol2",
+          "type": "divider",
+          "title": "Bloco 4"
+        },
+        {
+          "id": "it-mx0h53nz-cfv9r",
+          "type": "song",
+          "songId": "song-ana-julia"
+        },
+        {
+          "id": "it-mx0h53nz-t17eb",
+          "type": "song",
+          "songId": "song-o-sol"
+        },
+        {
+          "id": "it-mx0h53nz-ioc3e",
+          "type": "song",
+          "songId": "song-mx0h4laf-dn0uw"
+        },
+        {
+          "id": "it-mx0h53nz-ynisq",
+          "type": "song",
+          "songId": "song-sua-maneira"
+        },
+        {
+          "id": "it-mx0h53nz-zqvck",
+          "type": "song",
+          "songId": "song-meu-erro"
+        },
+        {
+          "id": "it-mx0h53nz-vorjx",
+          "type": "divider",
+          "title": "Bloco 5"
+        },
+        {
+          "id": "it-mx0h53nz-ah80w",
+          "type": "song",
+          "songId": "song-mx0h4mg2-4p8wj"
+        },
+        {
+          "id": "it-mx0h53nz-h4zl8",
+          "type": "song",
+          "songId": "song-mx0h4ng2-pfqu1"
+        },
+        {
+          "id": "it-mx0h53nz-2efhe",
+          "type": "song",
+          "songId": "song-mx0h4oge-xoqx9"
+        },
+        {
+          "id": "it-mx0h53nz-kkexn",
+          "type": "song",
+          "songId": "song-mx0h4phn-3ypls"
+        },
+        {
+          "id": "it-mx0h53nz-32omx",
+          "type": "song",
+          "songId": "song-mx0h4qgh-0pnj9"
+        },
+        {
+          "id": "it-mx0h53nz-xtp0t",
+          "type": "song",
+          "songId": "song-mx0h4rff-7cop9"
+        },
+        {
+          "id": "it-mx0h53nz-zpa88",
+          "type": "divider",
+          "title": "Bônus"
+        },
+        {
+          "id": "it-mx0h53nz-1pown",
+          "type": "song",
+          "songId": "song-mx0h4sb2-ko2f5"
+        },
+        {
+          "id": "it-mx0h53nz-v7snh",
+          "type": "song",
+          "songId": "song-mx0h4tbc-wv788"
+        },
+        {
+          "id": "it-mx0lkg1t-avh7q",
+          "type": "song",
+          "songId": "song-mx0lc941-iboty"
+        },
+        {
+          "id": "it-mx0h53nz-t39k5",
+          "type": "song",
+          "songId": "song-whats-up"
+        },
+        {
+          "id": "it-mx0h53nz-i6vwu",
+          "type": "song",
+          "songId": "song-mx0h4ua5-bcymu"
+        },
+        {
+          "id": "it-mx0h53nz-k22v6",
+          "type": "song",
+          "songId": "song-mx0h4var-zzbh0"
+        },
+        {
+          "id": "it-mx0h53nz-mc20d",
+          "type": "song",
+          "songId": "song-mx0h4wap-x7e3s"
+        },
+        {
+          "id": "it-mx0h53nz-m9yul",
+          "type": "song",
+          "songId": "song-mx0h4x2i-m38ur"
+        }
+      ]
+    }
+  ],
+  "salvoEm": "2026-11-28T16:42:24.368Z"
+}
