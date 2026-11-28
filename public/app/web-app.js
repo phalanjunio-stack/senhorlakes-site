@@ -8,8 +8,19 @@
 
   // ---- Offline -------------------------------------------------------------
   if ('serviceWorker' in navigator) {
+    // Já tinha versão guardada? Então uma troca de service worker significa versão nova do programa.
+    const tinhaVersao = !!navigator.serviceWorker.controller;
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('sw.js').catch(() => {});
+      navigator.serviceWorker.register('sw.js').then((reg) => {
+        // Procura versão nova ao abrir e a cada 10 minutos (e ao voltar para o app)
+        setInterval(() => reg.update().catch(() => {}), 10 * 60 * 1000);
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'visible') reg.update().catch(() => {});
+        });
+      }).catch(() => {});
+    });
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (tinhaVersao && window.cifrapalcoVersaoNova) window.cifrapalcoVersaoNova();
     });
   }
 

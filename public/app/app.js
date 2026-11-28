@@ -402,6 +402,7 @@
   let pcServerStamp = null;
   let pcSyncedSnapshot = null;
   let pcPublishing = false;
+  let pcAppVersion = null; // versão dos arquivos do programa quando esta janela abriu
   let pendingRemoteRender = false;
 
   function rememberServerVersion(stamp, songs, setlists) {
@@ -494,6 +495,11 @@
       ver = await res.json();
     } catch {
       return;
+    }
+    // Programa atualizado no PC (arquivos novos): recarrega sozinho quando for seguro
+    if (ver && ver.appVersion) {
+      if (!pcAppVersion) pcAppVersion = ver.appVersion;
+      else if (ver.appVersion !== pcAppVersion && window.cifrapalcoVersaoNova) window.cifrapalcoVersaoNova();
     }
     const remoteStamp = ver && ver.dataSavedAt;
     if (!remoteStamp || remoteStamp === pcServerStamp) return;
@@ -870,19 +876,38 @@
     updateOfflineStrip();
   };
 
+  // Versão nova do programa: troca sozinha, mas nunca no Modo Palco, digitando ou com uma janela aberta.
+  // Celular (APK): o Android já baixou os arquivos novos. PC e versão web: recarrega a página.
   function tryApplyAppUpdate() {
-    if (!pendingAppReload || !IS_ANDROID_APK || typeof window.AndroidBridge.reloadApp !== 'function') return;
+    if (!pendingAppReload) return;
+    if (IS_ANDROID_APK && typeof window.AndroidBridge.reloadApp !== 'function') return;
     if (state.activeView === 'stage') return; // nunca troca o app no meio do palco
     const el = document.activeElement;
-    if (el && el !== document.body && el.matches('input, textarea, select')) {
+    const digitando = el && el !== document.body && el.matches('input, textarea, select');
+    const janelaAberta = !!document.querySelector('dialog[open]');
+    if (digitando || janelaAberta) {
       setTimeout(tryApplyAppUpdate, 3000);
       return;
     }
     pendingAppReload = false;
     saveState(true);
-    showToast('Atualizando o app com a versão nova do PC…');
-    setTimeout(() => window.AndroidBridge.reloadApp(), 1200);
+    showToast('Atualizando o programa com a versão nova…');
+    setTimeout(() => {
+      if (IS_ANDROID_APK) window.AndroidBridge.reloadApp();
+      else location.reload();
+    }, 1200);
   }
+
+  // PC e versão web avisam por aqui quando há versão nova do programa
+  window.cifrapalcoVersaoNova = () => {
+    if (pendingAppReload) return;
+    pendingAppReload = true;
+    if (state.activeView === 'stage') {
+      showToast('Versão nova do programa. Ela entra quando você sair do Modo Palco.');
+      return;
+    }
+    tryApplyAppUpdate();
+  };
 
   window.onAndroidAppUpdate = () => {
     pendingAppReload = true;
