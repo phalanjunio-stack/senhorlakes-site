@@ -28,6 +28,36 @@ export interface Env {
   GITHUB_TOKEN: string;
   /** "dono/repositorio" */
   GITHUB_REPO: string;
+  /** Palco ao vivo: qual música o admin está tocando agora (Durable Object). */
+  PALCO?: { idFromName(nome: string): unknown; get(id: unknown): { fetch(pedido: Request): Promise<Response> } };
+}
+
+/* ── Palco ao vivo ─────────────────────────────────────────
+   Na hora do show o celular do admin avisa aqui em que música está, e
+   o app de cada integrante pergunta a cada segundo e meio e vai junto.
+   Um Durable Object é um "quadro" único na Cloudflare: todo mundo lê
+   e escreve no mesmo lugar, na hora, de qualquer internet (até 4G). */
+type Armazem = { get(chave: string): Promise<unknown>; put(chave: string, valor: unknown): Promise<void> };
+
+export class PalcoAoVivo {
+  private armazem: Armazem;
+  private agora: Record<string, unknown> | null = null;
+
+  constructor(estado: { storage: Armazem }) {
+    this.armazem = estado.storage;
+  }
+
+  async fetch(pedido: Request): Promise<Response> {
+    if (pedido.method === "POST") {
+      const novo = (await pedido.json().catch(() => null)) as Record<string, unknown> | null;
+      if (!novo || typeof novo !== "object") return json({ erro: "pedido inválido" }, { status: 400 });
+      this.agora = { ...novo, ts: Date.now() };
+      await this.armazem.put("agora", this.agora);
+      return json({ ok: true, ts: this.agora.ts });
+    }
+    if (!this.agora) this.agora = ((await this.armazem.get("agora")) as Record<string, unknown>) ?? null;
+    return json(this.agora ?? { ativo: false });
+  }
 }
 
 const COOKIE = "sessao";
@@ -522,6 +552,36 @@ async function atenderCifras(pedido: Request, rota: string, env: Env): Promise<R
   return jsonCifras({ erro: "rota não existe" }, { status: 404 });
 }
 
+/** /api/palco — GET aberto (a banda segue), POST só do admin (quem transmite). */
+async function atenderPalco(pedido: Request, env: Env): Promise<Response> {
+  if (pedido.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+  if (!env.PALCO) return jsonCifras({ erro: "palco ao vivo não configurado" }, { status: 503 });
+  const quadro = env.PALCO.get(env.PALCO.idFromName("sr-lakes"));
+
+  if (pedido.method === "GET") {
+    const r = await quadro.fetch(new Request("https://palco/agora"));
+    return jsonCifras(await r.json(), { headers: { "cache-control": "no-store" } });
+  }
+  if (pedido.method === "POST") {
+    if (!(await ehAdmin(pedido, env))) return jsonCifras({ erro: "só o admin transmite" }, { status: 401 });
+    const corpo = (await pedido.json().catch(() => null)) as Record<string, unknown> | null;
+    if (!corpo) return jsonCifras({ erro: "pedido inválido" }, { status: 400 });
+    /* Só o necessário, com tamanho limitado: ninguém usa o quadro para guardar outra coisa */
+    const texto = (v: unknown, max = 120) => String(v ?? "").slice(0, max);
+    const agora = {
+      ativo: corpo.ativo !== false,
+      setlistId: texto(corpo.setlistId),
+      itemId: texto(corpo.itemId),
+      songId: texto(corpo.songId),
+      titulo: texto(corpo.titulo),
+      tom: texto(corpo.tom, 12),
+    };
+    const r = await quadro.fetch(new Request("https://palco/agora", { method: "POST", body: JSON.stringify(agora) }));
+    return jsonCifras(await r.json());
+  }
+  return jsonCifras({ erro: "rota não existe" }, { status: 404 });
+}
+
 /* ── Porta de entrada ──────────────────────────────────── */
 
 export default {
@@ -564,6 +624,7 @@ async function atender(pedido: Request, env: Env): Promise<Response> {
 
     /* Cifras da banda: leitura aberta, gravação só do admin */
     if (rota === "/api/cifras" || rota.startsWith("/api/cifras/")) return atenderCifras(pedido, rota, env);
+    if (rota === "/api/palco") return atenderPalco(pedido, env);
 
     /* Entrar */
     if (rota === "/api/entrar" && pedido.method === "POST") {

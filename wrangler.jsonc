@@ -49,6 +49,14 @@
     "GITHUB_REPO": "phalanjunio-stack/senhorlakes-site"
   },
 
+  /* Palco ao vivo (worker/index.ts → PalcoAoVivo): um quadro único na
+     Cloudflare com a música que o admin está tocando no show. O app da
+     banda pergunta a cada segundo e meio e acompanha. */
+  "durable_objects": {
+    "bindings": [{ "name": "PALCO", "class_name": "PalcoAoVivo" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PalcoAoVivo"] }],
+
   "assets": {
     "directory": "./out",
     // Só estes endereços passam pelo código; o resto é arquivo estático
