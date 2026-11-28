@@ -38,6 +38,18 @@
     Am6: [X, 0, 2, 2, 1, 2], A7sus4: [X, 0, 2, 0, 3, 0], Am9: [X, 0, 2, 4, 1, 0], A9: [X, 0, 2, 4, 2, 3],
     B7: [X, 2, 1, 2, 0, 2],
   };
+  // Formas do Cifra Club para acordes escritos exatamente assim (vêm antes de tudo)
+  const PREFERIDO = {
+    'A': { frets: [X, 0, 2, 2, 2, X], barre: 0 },
+    'A11': { frets: [X, 0, 0, 2, 2, 0], barre: 0 },
+    'A5+(9)': { frets: [X, 0, 7, 6, 6, 7], barre: 0 },
+    'A5-': { frets: [X, 0, 1, 2, 2, 0], barre: 0 },
+    'A7M(9)': { frets: [X, 0, 6, 6, 0, 4], barre: 0 },
+    'A9': { frets: [X, 0, 7, 6, 0, 0], barre: 0 },
+    'Bm/A': { frets: [X, 0, 0, 11, 12, 10], barre: 0 },
+    'D7M': { frets: [X, 5, 7, 6, 7, 5], barre: 5 },
+    'Dm6': { frets: [X, X, 0, 7, 6, 7], barre: 0 },
+  };
   // Outras posições comuns, mostradas depois da principal (◀ ▶)
   const EXTRA = {
     Aadd9: [[X, 0, 2, 4, 2, 0]],
@@ -95,7 +107,7 @@
     return { frets: tpl.map((v) => (v === X ? X : v + r)), barre: r > 0 ? r : 0 };
   }
 
-  function shapesFor(chord) {
+  function shapesFor(chord, nome) {
     const q = quality(chord.suffix);
     const idx = NOTE_IDX[chord.root];
     const rootName = SHARP[idx];
@@ -106,6 +118,8 @@
       if (seen.has(k) || Math.max(...s.frets.filter((v) => v !== X)) > 15) return;
       seen.add(k); out.push(s);
     };
+    const preferido = nome && PREFERIDO[String(nome).trim()];
+    if (preferido) { add({ frets: preferido.frets.slice(), barre: preferido.barre, preferido: true }); q.exact = true; }
     const flatName = { 'A#': 'Bb', 'D#': 'Eb', 'G#': 'Ab', 'C#': 'Db', 'F#': 'Gb' }[rootName];
     const open = OPEN[rootName + q.key] || (flatName && OPEN[flatName + q.key]);
     if (open) add({ frets: open.slice(), barre: 0 });
@@ -119,6 +133,7 @@
     if (chord.bass && NOTE_IDX[chord.bass] !== undefined) {
       const b = NOTE_IDX[chord.bass];
       out.forEach((s) => {
+        if (s.preferido) { s.bassOk = true; return; }
         const played = s.frets.filter((v) => v !== X && v > 0);
         const lo = played.length ? Math.min(...played) : 0;
         const hi = played.length ? Math.max(...played) : 3;
@@ -229,7 +244,7 @@
     if (!chord) return;
     if (current && current.name === name && current.anchor === anchor) { close(); return; }
     close();
-    const { shapes, q } = shapesFor(chord);
+    const { shapes, q } = shapesFor(chord, name);
     pop = document.createElement('div');
     pop.className = 'chord-pop';
     pop.setAttribute('role', 'dialog');
