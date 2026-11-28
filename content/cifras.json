@@ -1641,7 +1641,7 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0hs7qv-px6tk",
+          "id": "blk-mx0njzyg-n95ty",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1654,7 +1654,20 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0hs7qv-msc6j",
+          "id": "blk-mx0njzyg-oln2z",
+          "label": "Riff (tablatura)",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": true,
+          "chords": "   A                 Bm/A\n\n\n\n\n\n\n   D                    Dm7(6)",
+          "lyrics": "E|----------9-------------------10----------|\nB|-----10-----10----------12-------12-------|\nG|---9----9------9-9---11----11-------11-11-|\nD|------------------------------------------|\nA|-0-----------------0----------------------|\nE|------------------------------------------|\n \nE|------------12-10----------------7--------|\nB|------10----------12-10------6-----6------|\nG|---11----11----------------7---7-----7-7--|\nD|-0-----------------------0----------------|\nA|------------------------------------------|\nE|------------------------------------------|"
+        },
+        {
+          "id": "blk-mx0njzyg-u2k8g",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1667,7 +1680,7 @@
           "lyrics": "Hoje é o dia, eu quase posso tocar o silêncio\nA casa vazia, só as coisas que você não quis\nMe fazem companhia, eu fico à vontade\nCom a sua ausência aaaahhhh...\nEu já me acostumei a esquecer"
         },
         {
-          "id": "blk-mx0hs7qv-xrn6a",
+          "id": "blk-mx0njzyg-88ppb",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1680,7 +1693,7 @@
           "lyrics": "Tudo que vai, deixa o gosto, deixa as fotos\nQuanto tempo faz, deixa os dedos, deixa a memória\nEu nem me lembro"
         },
         {
-          "id": "blk-mx0hs7qv-2lt4o",
+          "id": "blk-mx0njzyg-1e3s0",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1693,7 +1706,7 @@
           "lyrics": "Salas e quartos, somem sem deixar vestígio\nSeu rosto em pedaços, misturado com o que não sobrou\nDo que eu sentia, eu lembro dos filmes que eu nunca vi\nPassando sem parar em algum lugar"
         },
         {
-          "id": "blk-mx0hs7qv-x1cch",
+          "id": "blk-mx0njzyg-y5po3",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1706,7 +1719,7 @@
           "lyrics": "Fica o gosto, ficam as fotos\nQuanto tempo faz, ficam os dedos, fica a memória\nEu nem me lembro mais"
         },
         {
-          "id": "blk-mx0hs7qv-mc0al",
+          "id": "blk-mx0njzyg-7ttk9",
           "label": "Riff",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -1715,11 +1728,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "RIFF: A  Bm/A  D  Dm7(6)  (2x)",
+          "chords": "RIFF: A  Bm/A  D  Dm7(6)  (2x)  ·  igual à introdução",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0hs7qv-h66pi",
+          "id": "blk-mx0njzyg-c0x6o",
           "label": "Ponte",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1732,7 +1745,7 @@
           "lyrics": "Quanto tempo, eu já nem sei mais o que é meu\nNem quando, nem onde"
         },
         {
-          "id": "blk-mx0hs7qv-cgfca",
+          "id": "blk-mx0njzyg-0o4vc",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1745,7 +1758,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0hs7qv-g3r71",
+          "id": "blk-mx0njzyg-8cjeh",
           "label": "Final",
           "chordBg": "#1c4587",
           "chordText": "#ffffff",
@@ -3009,5 +3022,5 @@
       ]
     }
   ],
-  "salvoEm": "2026-11-28T16:42:24.368Z"
+  "salvoEm": "2026-11-28T16:56:49.933Z"
 }
