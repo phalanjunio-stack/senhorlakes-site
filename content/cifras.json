@@ -1084,7 +1084,7 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0i3xw1-fttwz",
+          "id": "blk-mx0nmmk7-u1lyj",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1097,7 +1097,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i3xw1-10k6s",
+          "id": "blk-mx0nmmk7-q5f53",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1110,7 +1110,7 @@
           "lyrics": "Eu acordei com o seu gosto, e a lembrança do seu rosto\nPorque você se fez tão linda?\nMas agora você vai embora, quanto tempo será que demora\nUm mês pra passar?"
         },
         {
-          "id": "blk-mx0i3xw1-58dbf",
+          "id": "blk-mx0nmmk8-xf6qp",
           "label": "Pré-Refrão",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1119,11 +1119,24 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "B  …  C#",
-          "lyrics": "A vida inteira de um inseto, um embrião pra virar feto\nA folha do calendário\nO trabalho pra ganhar o salário"
+          "chords": "B",
+          "lyrics": "A vida inteira de um inseto, um embrião pra virar feto\nA folha do calendário"
         },
         {
-          "id": "blk-mx0i3xw1-qdlx9",
+          "id": "blk-mx0nmmk8-4faj4",
+          "label": "",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#",
+          "lyrics": "O trabalho pra ganhar o salário"
+        },
+        {
+          "id": "blk-mx0nmmk8-xfl6z",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1136,7 +1149,7 @@
           "lyrics": "Mas daqui a um mês (quando você voltar)\nQuando você voltar (daqui a um mês)\nA lua vai tá cheia, e no mesmo lugar"
         },
         {
-          "id": "blk-mx0i3xw1-g9rjc",
+          "id": "blk-mx0nmmk8-pyf9u",
           "label": "Passagem",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -1149,7 +1162,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i3xw1-wy4fw",
+          "id": "blk-mx0nmmk8-vvgc8",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1162,7 +1175,7 @@
           "lyrics": "Se eu pudesse escolher, outra forma de ser\nEu seria você\nE a saudade em mim agora, quanto tempo será que demora\nUm mês pra passar?"
         },
         {
-          "id": "blk-mx0i3xw1-zud2q",
+          "id": "blk-mx0nmmk8-74gny",
           "label": "Pré-Refrão",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1171,11 +1184,24 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "",
-          "lyrics": "Ser campeão da copa do mundo, um dia em Saturno\nPra criança que não sabe contar, vai levar um tempão"
+          "chords": "B",
+          "lyrics": "Ser campeão da copa do mundo, um dia em Saturno"
         },
         {
-          "id": "blk-mx0i3xw1-fzc9i",
+          "id": "blk-mx0nmmk8-tehas",
+          "label": "",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#",
+          "lyrics": "Pra criança que não sabe contar, vai levar um tempão"
+        },
+        {
+          "id": "blk-mx0nmmk8-jqwjf",
           "label": "Refrão 2x",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1188,7 +1214,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i3xw1-ahow1",
+          "id": "blk-mx0nmmk8-uxbbl",
           "label": "Passagem",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -1201,7 +1227,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i3xw1-2f7nj",
+          "id": "blk-mx0nmmk8-se028",
           "label": "Final",
           "chordBg": "#1c4587",
           "chordText": "#ffffff",
@@ -1752,7 +1778,7 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0nkvzh-p8x4f",
+          "id": "blk-mx0nmh9y-f76l0",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1765,7 +1791,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0nkvzh-gswce",
+          "id": "blk-mx0nmh9y-vykqc",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1778,7 +1804,7 @@
           "lyrics": "Hoje é o dia, eu quase posso tocar o silêncio\nA casa vazia, só as coisas que você não quis\nMe fazem companhia, eu fico à vontade"
         },
         {
-          "id": "blk-mx0nkvzh-z68r9",
+          "id": "blk-mx0nmh9y-srgbr",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1791,7 +1817,7 @@
           "lyrics": "Com a sua ausência aaaahhhh...\nEu já me acostumei a esquecer"
         },
         {
-          "id": "blk-mx0nkvzh-xaraf",
+          "id": "blk-mx0nmh9y-bob1e",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1804,7 +1830,7 @@
           "lyrics": "Tudo que vai, deixa o gosto, deixa as fotos\nQuanto tempo faz, deixa os dedos, deixa a memória\nEu nem me lembro"
         },
         {
-          "id": "blk-mx0nkvzh-63s8k",
+          "id": "blk-mx0nmh9y-a5su7",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1813,11 +1839,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "",
+          "chords": "A9  A7M(9)  D  Dm",
           "lyrics": "Salas e quartos, somem sem deixar vestígio\nSeu rosto em pedaços, misturado com o que não sobrou\nDo que eu sentia"
         },
         {
-          "id": "blk-mx0nkvzh-ovzkz",
+          "id": "blk-mx0nmh9y-hi19w",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1826,11 +1852,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "",
+          "chords": "Bm  D  Bm  D  Dm",
           "lyrics": "Eu lembro dos filmes que eu nunca vi\nPassando sem parar em algum lugar"
         },
         {
-          "id": "blk-mx0nkvzh-q0yxn",
+          "id": "blk-mx0nmh9y-p3liu",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1843,7 +1869,7 @@
           "lyrics": "Fica o gosto, ficam as fotos\nQuanto tempo faz, ficam os dedos, fica a memória\nEu nem me lembro mais"
         },
         {
-          "id": "blk-mx0nkvzh-h1bk5",
+          "id": "blk-mx0nmh9y-u8r5o",
           "label": "Solo",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -1856,7 +1882,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0nkvzh-w7epg",
+          "id": "blk-mx0nmh9y-20mii",
           "label": "Ponte",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1869,7 +1895,7 @@
           "lyrics": "Quanto tempo, eu já nem sei mais o que é meu"
         },
         {
-          "id": "blk-mx0nkvzh-2q5fs",
+          "id": "blk-mx0nmh9y-jooj0",
           "label": "",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1882,7 +1908,7 @@
           "lyrics": "Nem quando, nem onde"
         },
         {
-          "id": "blk-mx0nkvzh-w2rxi",
+          "id": "blk-mx0nmh9y-urkve",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1895,7 +1921,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0nkvzh-qpzzs",
+          "id": "blk-mx0nmh9y-uqwlq",
           "label": "Final",
           "chordBg": "#1c4587",
           "chordText": "#ffffff",
@@ -1918,7 +1944,7 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0i4djx-yict2",
+          "id": "blk-mx0nm4uu-lgjfl",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1931,7 +1957,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i4djx-bybwi",
+          "id": "blk-mx0nm4uu-9wcxw",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1944,7 +1970,7 @@
           "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar"
         },
         {
-          "id": "blk-mx0i4djx-a4udj",
+          "id": "blk-mx0nm4uu-57i8y",
           "label": "Pré-Refrão",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1957,7 +1983,7 @@
           "lyrics": "No fundo dos meus olhos (olhos)\nPra dentro da memória te levei\nAmor, você me tentou, ô Carla"
         },
         {
-          "id": "blk-mx0i4djx-i2sic",
+          "id": "blk-mx0nm4uu-1xss3",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -1970,7 +1996,7 @@
           "lyrics": "Eu te amei como jamais\nUm outro alguém vai te amar\nAntes que o sol pudesse acordar\nEu te amei, ô Carla, ô Carla"
         },
         {
-          "id": "blk-mx0i4djx-wno2v",
+          "id": "blk-mx0nm4uu-8wtpu",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -1983,7 +2009,7 @@
           "lyrics": "Eu cheguei a deixar, vestígios pra você me achar\nFoi assim, que entreguei meu coração devagar\nEu tentei te roubar, aos poucos pra você notar\nQue fui eu, te guardei onde ninguém vai tirar"
         },
         {
-          "id": "blk-mx0i4djx-detit",
+          "id": "blk-mx0nm4uu-fu6u3",
           "label": "Pré-Refrão",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -1996,7 +2022,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i4djx-v53tu",
+          "id": "blk-mx0nm4uu-7x8ch",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2009,7 +2035,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i4djx-r91gm",
+          "id": "blk-mx0nm4uu-onmnd",
           "label": "Solo",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -2018,11 +2044,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "C  D  C  D  /  G  Em7  G  A  [PAUSA]",
+          "chords": "C  D  C  D  ·  G  Em7  G  A  [PAUSA]",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i4djx-unb33",
+          "id": "blk-mx0nm4uu-47r60",
           "label": "Pré-Refrão",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2031,11 +2057,37 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "VOZ APENAS  →  Bm7  Em7  A [ACÚSTICO BATIDA] EM \"AMOR\"\n\"Ô CARLA\" SÓ VOZ, TODOS JUNTOS",
-          "lyrics": "No fundo dos meus olhos (olhos)\nPra dentro da memória te levei\nAmor, você me tentou, ô Carla"
+          "chords": "VOZ APENAS",
+          "lyrics": "No fundo dos meus olhos (olhos)\nPra dentro da memória te levei"
         },
         {
-          "id": "blk-mx0i4djx-hj6es",
+          "id": "blk-mx0nm4uu-hnt08",
+          "label": "",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Bm7  Em7  A  [ACÚSTICO BATIDA]",
+          "lyrics": "Amor, você me tentou"
+        },
+        {
+          "id": "blk-mx0nm4uu-awnbv",
+          "label": "",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "SÓ VOZ, TODOS JUNTOS",
+          "lyrics": "Ô Carla"
+        },
+        {
+          "id": "blk-mx0nm4uu-9ls6o",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2048,7 +2100,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i4djx-56rsf",
+          "id": "blk-mx0nm4uu-38is3",
           "label": "Final",
           "chordBg": "#1c4587",
           "chordText": "#ffffff",
@@ -2057,8 +2109,21 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "G  Em7  A  Bm  /  Em7  A  C  D",
-          "lyrics": "Eu te amei, oh Carla\nEu te amei, oh Carla"
+          "chords": "G  Em7  A  Bm",
+          "lyrics": "Eu te amei, oh Carla"
+        },
+        {
+          "id": "blk-mx0nm4uu-916bq",
+          "label": "",
+          "chordBg": "#1c4587",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "Em7  A  C  D",
+          "lyrics": "Eu te amei, oh Carla"
         }
       ]
     },
@@ -2541,7 +2606,7 @@
       "accent": "#c0392b",
       "blocks": [
         {
-          "id": "blk-mx0i0pbg-jfgww",
+          "id": "blk-mx0nlxoe-r0s6a",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2554,7 +2619,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i0pbg-xx1hw",
+          "id": "blk-mx0nlxoe-7u21z",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2567,7 +2632,7 @@
           "lyrics": "Quem te vê passar assim por mim, não sabe o que é sofrer\nTer que ver você, assim, sempre tão linda\nContemplar o Sol do teu olhar, perder você no ar\nNa certeza de um amor"
         },
         {
-          "id": "blk-mx0i0pbg-va9u2",
+          "id": "blk-mx0nlxoe-k82bo",
           "label": "Pré-Refrão",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2580,7 +2645,7 @@
           "lyrics": "Me achar um nada, pois sem ter teu carinho\nEu me sinto sozinho, eu me afogo em solidão"
         },
         {
-          "id": "blk-mx0i0pbg-1d293",
+          "id": "blk-mx0nlxoe-gumqw",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2593,7 +2658,7 @@
           "lyrics": "Ô Anna Julia\nÔ Anna Julia"
         },
         {
-          "id": "blk-mx0i0pbg-311k4",
+          "id": "blk-mx0nlxoe-3xgdb",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2606,7 +2671,7 @@
           "lyrics": "Nunca acreditei na ilusão de ter você pra mim\nMe atormenta a previsão do nosso destino\nEu passando o dia a te esperar, você sem me notar\nQuando tudo tiver fim"
         },
         {
-          "id": "blk-mx0i0pbg-jgvu9",
+          "id": "blk-mx0nlxoe-avfu3",
           "label": "Pré-Refrão",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2619,7 +2684,7 @@
           "lyrics": "Você vai estar com um cara, um alguém sem carinho\nSerá sempre um espinho, dentro do meu coração"
         },
         {
-          "id": "blk-mx0i0pbg-gy79x",
+          "id": "blk-mx0nlxoe-7o1li",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2632,7 +2697,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i0pbg-mhrob",
+          "id": "blk-mx0nlxoe-rnay8",
           "label": "Solo",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -2641,11 +2706,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "E  A  B  (4x)\nC#m  G#m  A  E  /  C#m  G#m  A  B",
+          "chords": "E  A  B  (4x)  ·  C#m  G#m  A  E  ·  C#m  G#m  A  B",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0i0pbg-k3m0x",
+          "id": "blk-mx0nlxoe-qc0w8",
           "label": "Ponte",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2654,11 +2719,24 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "C#m  G#m  A  E  /  C#m  G#m  A  E(B)",
-          "lyrics": "Sei que você já não quer o meu amor\nSei que você já não gosta de mim\nEu sei que eu não sou quem você sempre sonhou\nMas vou reconquistar o seu amor todo pra mim"
+          "chords": "C#m  G#m  A  E",
+          "lyrics": "Sei que você já não quer o meu amor\nSei que você já não gosta de mim"
         },
         {
-          "id": "blk-mx0i0pbg-ky6bi",
+          "id": "blk-mx0nlxoe-u6pz9",
+          "label": "",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "#d9ead3",
+          "lyricColor": "#111111",
+          "lyricBold": true,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "C#m  G#m  A  E(B)",
+          "lyrics": "Eu sei que eu não sou quem você sempre sonhou\nMas vou reconquistar o seu amor todo pra mim"
+        },
+        {
+          "id": "blk-mx0nlxoe-42bqu",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -3159,5 +3237,5 @@
       ]
     }
   ],
-  "salvoEm": "2026-11-28T16:57:49.716Z"
+  "salvoEm": "2026-11-28T16:58:49.785Z"
 }
