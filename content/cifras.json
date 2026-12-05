@@ -2227,7 +2227,7 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0rsc9g-e3kap",
+          "id": "blk-mx9k657j-pcpck",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2236,11 +2236,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Am  F7M/C  G6  (2x)",
+          "chords": "Am  C11  G  (2x)",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rsc9g-jwk9d",
+          "id": "blk-mx9k657j-b0d0e",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2249,11 +2249,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Am  F7M/C  G6",
-          "lyrics": "Me sinto tão estranho aqui, que mal posso me mexer irmão\nNo meio dessa confusão, não consigo encontrar ninguém\nOnde foi que você se meteu então?"
+          "chords": "Am  C11  G",
+          "lyrics": "Me sinto tão estranho aqui, que mal posso me mexer irmão\nNo meio dessa confusão, não consigo encontrar ninguém\nOnde foi que você se meteu então?",
+          "detail": "          Am               C11\nMe sinto tão estranho aqui\n                    G\nQue mal posso me mexer irmão\n         Am           C11\nNo meio dessa confusão\n                   G\nNão consigo encontrar ninguém\n      Am        C11     G\nOnde foi que você se meteu então?"
         },
         {
-          "id": "blk-mx0rsc9g-hplxr",
+          "id": "blk-mx9k657j-ecrvm",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2262,11 +2263,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "F7M/C  Am  G6",
-          "lyrics": "Tô tentando te encontrar, tô tentando me entender\nAs coisas são assim"
+          "chords": "C11  Am  G",
+          "lyrics": "Tô tentando te encontrar, tô tentando me entender\nAs coisas são assim",
+          "detail": "                      C11\nTô tentando te encontrar\n                     Am\nTô tentando me entender\n    G\nAs coisas são assim"
         },
         {
-          "id": "blk-mx0rsc9g-pdlnc",
+          "id": "blk-mx9k657j-ea1h2",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2275,11 +2277,12 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "Am  F7M/C  G  (2x)",
-          "lyrics": "Meus olhos grandes de medo, revelam a solução, a solução\nMeu coração tem segredos, que movem a solidão, a solidão"
+          "chords": "Am  C11  G  (2x)",
+          "lyrics": "Meus olhos grandes de medo, revelam a solução, a solução\nMeu coração tem segredos, que movem a solidão, a solidão",
+          "detail": " Am                    C11\nMeus olhos grandes de medo\n           G\nRevelam a solução, a solução\n\n Am                 C11\nMeu coração tem segredos\n             G\nQue movem a solidão, a solidão"
         },
         {
-          "id": "blk-mx0rsc9g-8vpbf",
+          "id": "blk-mx9k657j-vhhmp",
           "label": "Interlúdio",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -2288,11 +2291,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Am  F7M/C  G6",
+          "chords": "Am  C11  G",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rsc9g-nkgmd",
+          "id": "blk-mx9k657j-pmi2e",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2301,11 +2304,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Am  F7M/C  G6",
-          "lyrics": "Me sinto tão estranho aqui, diferente de você irmão\nA sua forma em distorção, não pareço com ninguém sei lá\nPois eu sei que nós temos, o mesmo destino então"
+          "chords": "Am  C11  G",
+          "lyrics": "Me sinto tão estranho aqui, diferente de você irmão\nA sua forma em distorção, não pareço com ninguém sei lá\nPois eu sei que nós temos, o mesmo destino então",
+          "detail": "          Am               C11\nMe sinto tão estranho aqui\n                G\nDiferente de você irmão\n       Am                C11\nA sua forma em distorção\n                    G\nNão pareço com ninguém sei lá\n         Am          C11\nPois eu sei que nós temos\n            G\nO mesmo destino então"
         },
         {
-          "id": "blk-mx0rsc9g-mj63m",
+          "id": "blk-mx9k657j-ovkf9",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2314,12 +2318,13 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "F7M/C  Am  G",
-          "lyrics": "Tô tentando me encontrar, tô tentando me entender\nPor que tá tudo assim?"
+          "chords": "C11  Am  G",
+          "lyrics": "Tô tentando me encontrar, tô tentando me entender\nPor que tá tudo assim?",
+          "detail": "                      C11\nTô tentando me encontrar\n                     Am\nTo tentando me entender\n      G\nPor que tá tudo assim?"
         },
         {
-          "id": "blk-mx0rsc9g-g4ue8",
-          "label": "Refrão",
+          "id": "blk-mx9k657j-nml41",
+          "label": "Refrão 2x",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
           "lyricBg": "transparent",
@@ -2327,11 +2332,12 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO",
-          "lyrics": ""
+          "chords": "REFRÃO 2X",
+          "lyrics": "",
+          "detail": " Am                    C11\nMeus olhos grandes de medo\n           G\nRevelam a solução, a solução\n\n Am                 C11\nMeu coração tem segredos\n             G\nQue movem a solidão, a solidão\n\n Am                    C11\nMeus olhos grandes de medo\n           G\nRevelam a solução, a solução\n\n Am                 C11\nMeu coração tem segredos\n             G\nQue movem a solidão, a solidão"
         },
         {
-          "id": "blk-mx0rsc9g-lo667",
+          "id": "blk-mx9k657j-drggu",
           "label": "Interlúdio",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -2340,11 +2346,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Am  F7M/C  G6  (2x)",
+          "chords": "Am  C11  G  (2x)",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rsc9g-n8290",
+          "id": "blk-mx9k657j-vj1r1",
           "label": "Ponte",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2353,12 +2359,13 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Am  F7M/C  (3x)  ·  G  F7M/C",
-          "lyrics": "Quem de nós vai insistir e não, se entregar sem resistir então\nJá não há mais pra onde ir, se entregar à solidão e não"
+          "chords": "Am  C11  (3x)  ·  G  C11",
+          "lyrics": "Quem de nós vai insistir e não, se entregar sem resistir então\nJá não há mais pra onde ir, se entregar à solidão e não",
+          "detail": "Am                       C11\n   Quem de nós vai insistir e não\nAm                       C11\n   Se entregar sem resistir então\nAm                         C11\n   Já não há mais pra onde ir\nG                    C11\n  Se entregar à solidão e não"
         },
         {
-          "id": "blk-mx0rsc9g-jc6qh",
-          "label": "Refrão",
+          "id": "blk-mx9k657j-89u4k",
+          "label": "Refrão Final 2x",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
           "lyricBg": "transparent",
@@ -2366,8 +2373,9 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO",
-          "lyrics": ""
+          "chords": "REFRÃO 2X",
+          "lyrics": "",
+          "detail": " Am                    C11\nMeus olhos grandes de medo\n           G\nRevelam a solução, a solução\n\n Am                 C11\nMeu coração tem segredos\n             G\nQue movem a solidão, a solidão\n\n Am                    C11\nMeus olhos grandes de medo\n           G\nRevelam a solução, a solução\n\n Am                 C11\nMeu coração tem segredos\n             G\nQue movem a solidão, a solidão"
         }
       ]
     },
@@ -2738,7 +2746,7 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0rovye-azduk",
+          "id": "blk-mx9jtx6k-p9irr",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2747,11 +2755,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Em7  D/F#  G  A7",
+          "chords": "Em  D  G  A7",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rovye-7qnsl",
+          "id": "blk-mx9jtx6k-xq3um",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2760,12 +2768,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "D  G  A7  D2  ·  Bm11  G  A7  D2",
+          "chords": "D  G  A7  D  ·  Bm  G  A7  D",
           "lyrics": "Quando me perdi, você apareceu\nMe fazendo rir, do que aconteceu",
-          "detail": "        D     G     A7      D2\nQuando me perdi, você apareceu\n      Bm11  G        A7       D2\nMe fazendo rir, do que aconteceu"
+          "detail": "        D     G     A7      D\nQuando me perdi, você apareceu\n      Bm  G        A7       D\nMe fazendo rir, do que aconteceu"
         },
         {
-          "id": "blk-mx0rovye-e72oj",
+          "id": "blk-mx9jtx6k-7eobr",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2774,12 +2782,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "F#m7  Bm11  G  D2  ·  F#m7  Bm11  G  A7  D",
+          "chords": "F#m  Bm  G  D  ·  F#m  Bm  G  A7  D",
           "lyrics": "E de medo olhei tudo ao meu redor\nSó assim enxerguei que agora estou melhor",
-          "detail": "      F#m7   Bm11  G             D2\nE de medo olhei   tudo ao meu redor\n      F#m7      Bm11     G      A7     D\nSó assim enxerguei que agora estou melhor"
+          "detail": "      F#m   Bm  G             D\nE de medo olhei   tudo ao meu redor\n      F#m      Bm     G      A7     D\nSó assim enxerguei que agora estou melhor"
         },
         {
-          "id": "blk-mx0rovye-9uja8",
+          "id": "blk-mx9jtx6k-bvt86",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2793,7 +2801,7 @@
           "detail": "            G          A7   D\nVocê é a escada na minha subida\n           G      A7    D\nVocê é o amor da minha vida"
         },
         {
-          "id": "blk-mx0rovye-a5t09",
+          "id": "blk-mx9jtx6k-2or1v",
           "label": "",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2802,12 +2810,12 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "F#m7  Bm11  ·  Bm11/A  G  A7  D",
+          "chords": "F#m  Bm  ·  G  A7  D",
           "lyrics": "É o meu abrir de olhos, o amanhecer\nVerdade que me leva a viver",
-          "detail": "                 F#m7            Bm11\nÉ o meu abrir de olhos, o amanhecer\n    Bm11/A      G   A7   D\nVerdade que me leva a viver"
+          "detail": "                 F#m            Bm\nÉ o meu abrir de olhos, o amanhecer\n    G   A7   D\nVerdade que me leva a viver"
         },
         {
-          "id": "blk-mx0rovye-3w8zb",
+          "id": "blk-mx9jtx6k-wtk1n",
           "label": "",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2821,7 +2829,7 @@
           "detail": "            G    A7   D\nVocê é a espera na janela\n               G     A7     D\nA ave que vem de longe tão bela"
         },
         {
-          "id": "blk-mx0rovye-qbiqu",
+          "id": "blk-mx9jtx6k-s10km",
           "label": "",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2830,12 +2838,12 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "F#m7  Bm11  ·  Bm11/A  G  A7  D2",
+          "chords": "F#m  Bm  ·  G  A7  D",
           "lyrics": "A esperança que arde em calor\nVocê é a tradução do que é o amor",
-          "detail": "              F#m7         Bm11\nA esperança que arde em calor\n   Bm11/A      G         A7    D2\nVocê é a tradução do que é o amor"
+          "detail": "              F#m         Bm\nA esperança que arde em calor\n   G         A7    D\nVocê é a tradução do que é o amor"
         },
         {
-          "id": "blk-mx0rovye-l9e8u",
+          "id": "blk-mx9jtx6k-3zo3q",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2844,12 +2852,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "D  G  A7  D2  ·  Bm11  G  A7  D2",
+          "chords": "D  G  A7  D  ·  Bm  G  A7  D",
           "lyrics": "E a dor saiu, foi você quem me curou\nQuando o mal partiu, vi que algo em mim mudou",
-          "detail": "     D    G          A7           D2\nE a dor saiu, foi você quem me curou\n          Bm11   G          A7             D2\nQuando o mal partiu, vi que algo em mim mudou"
+          "detail": "     D    G          A7           D\nE a dor saiu, foi você quem me curou\n          Bm   G          A7             D\nQuando o mal partiu, vi que algo em mim mudou"
         },
         {
-          "id": "blk-mx0rovye-pqxcg",
+          "id": "blk-mx9jtx6k-9p17o",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -2858,12 +2866,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "F#m7  Bm11  G  D2  ·  F#m7  Bm11  G  A7  D",
+          "chords": "F#m  Bm  G  D  ·  F#m  Bm  G  A7  D",
           "lyrics": "No momento em que quis ficar junto de ti\nE agora sou feliz, pois lhe tenho bem aqui",
-          "detail": "      F#m7          Bm11  G            D2\nNo momento em que quis ficar junto de ti\n    F#m7       Bm11          G     A7    D\nE agora sou feliz, pois lhe tenho bem aqui"
+          "detail": "      F#m          Bm  G            D\nNo momento em que quis ficar junto de ti\n    F#m       Bm          G     A7    D\nE agora sou feliz, pois lhe tenho bem aqui"
         },
         {
-          "id": "blk-mx0rovye-j2pqw",
+          "id": "blk-mx9jtx6k-xzidj",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2872,24 +2880,11 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO  (termina em Em7)",
+          "chords": "REFRÃO  (termina em Em)",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rovye-nswfq",
-          "label": "Ponte",
-          "chordBg": "#2b78e4",
-          "chordText": "#ffffff",
-          "lyricBg": "transparent",
-          "lyricColor": "",
-          "lyricBold": false,
-          "lyricItalic": false,
-          "interleaved": false,
-          "chords": "Em7  D/F#  G  A7  (2x)",
-          "lyrics": ""
-        },
-        {
-          "id": "blk-mx0rovye-kozii",
+          "id": "blk-mx9jtx6k-ghgul",
           "label": "",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -2898,12 +2893,12 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "D/F#  G  A7  Em7  ·  D/F#  G",
+          "chords": "D  G  A7  Em  ·  D  G",
           "lyrics": "Do que é o amor, do que é o amor\nDo que é o amor",
-          "detail": "D/F#              G   A7              Em7\n     Do que é o amor,    do que é o amor\nD/F#              G\n     Do que é o amor"
+          "detail": "D              G   A7              Em\n     Do que é o amor,    do que é o amor\nD              G\n     Do que é o amor"
         },
         {
-          "id": "blk-mx0rovye-iy9du",
+          "id": "blk-mx9jtx6k-z3e63",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -2912,11 +2907,11 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO  (termina em Em7)",
+          "chords": "REFRÃO  (termina em Em)",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rovye-fqg0a",
+          "id": "blk-mx9jtx6k-n2can",
           "label": "Final",
           "chordBg": "#1c4587",
           "chordText": "#ffffff",
@@ -2925,9 +2920,9 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "Em7  D/F#  G  A7  (2x)  ·  D/F#  G  A7  Em7  ·  D/F#  G  A7  D",
+          "chords": "D  G  A7  Em  ·  D  G  A7  D",
           "lyrics": "Do que é o amor, do que é o amor\nDo que é o amor",
-          "detail": "D/F#              G   A7              Em7\n     Do que é o amor,    do que é o amor\nD/F#              G  A7  D\n     Do que é o amor"
+          "detail": "D              G   A7              Em\n     Do que é o amor,    do que é o amor\nD              G  A7  D\n     Do que é o amor"
         }
       ]
     },
@@ -3429,7 +3424,20 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0nlbsz-pw051",
+          "id": "blk-mx9k7qr1-hdib2",
+          "label": "Introdução",
+          "chordBg": "#2d5a27",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  B9  C#m  G#  A",
+          "lyrics": ""
+        },
+        {
+          "id": "blk-mx9k7qr1-moo8v",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -3438,37 +3446,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "E  B9  C#m  G#7  A9  (E  B)  ·  D9 NO FIM",
-          "lyrics": "É só me recompor, mas eu não sei quem sou\nMe falta um pedaço teu\nPreciso me achar, mas em qualquer lugar estou\nRodando sem direção eu vou (D9)\nMorcego sem radar, voando a procurar\nQuem sabe um indício teu\nQueimando toda fé, seja o que Deus quiser eu sei\nQue amargo é o mundo sem você (D9)"
+          "chords": "E  B9  C#m  G#m  A  E  B9  ·  D no fim",
+          "lyrics": "É só me recompor, mas eu não sei quem sou\nMe falta um pedaço teu\nPreciso me achar, mas em qualquer lugar estou\nRodando sem direção eu vou",
+          "detail": "E            B9 C#m\n  É só me recompor\n            G#m       A\nMas eu não sei quem sou\n               E    B9\nMe falta um pedaço teu\nE          B9   C#m\n  Preciso me achar\n             G#m    A\nMas em qualquer lugar estou\n             E   B9     D\nRodando sem direção eu vou"
         },
         {
-          "id": "blk-mx0nlbsz-8p3y2",
-          "label": "Refrão",
-          "chordBg": "#e69128",
-          "chordText": "#ffffff",
-          "lyricBg": "transparent",
-          "lyricColor": "",
-          "lyricBold": true,
-          "lyricItalic": true,
-          "interleaved": false,
-          "chords": "E  B  C#m  G#7  A9  (E  B)",
-          "lyrics": "Você me entorpeceu, e desapareceu\nVou ficando sem ar\nO mundo me esqueceu, meu sol escureceu"
-        },
-        {
-          "id": "blk-mx0nlbsz-5ps04",
-          "label": "",
-          "chordBg": "#e69128",
-          "chordText": "#ffffff",
-          "lyricBg": "transparent",
-          "lyricColor": "",
-          "lyricBold": true,
-          "lyricItalic": true,
-          "interleaved": false,
-          "chords": "G#m7  F#m  /  A9  B  E",
-          "lyrics": "Vou ficando sem ar, esperando você voltar"
-        },
-        {
-          "id": "blk-mx0nlbsz-psfu7",
+          "id": "blk-mx9k7qr1-dslgo",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -3477,11 +3460,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "",
-          "lyrics": "É só me recompor, mas eu não sei quem sou\nMe falta um pedaço teu\nQueimando toda fé, seja o que Deus quiser eu sei\nQue amargo é o mundo sem você (D9)"
+          "chords": "E  B9  C#m  G#m  A  E  B9  ·  D no fim",
+          "lyrics": "Morcego sem radar, voando a procurar\nQuem sabe um indício teu\nQueimando toda fé, seja o que Deus quiser eu sei\nQue amargo é o mundo sem você",
+          "detail": "E          B9    C#m\n  Morcego sem radar\n           G#m  A\nVoando a procurar\n                E     B9\nQuem sabe um indício teu\nE            B9   C#m\n  Queimando toda fé\n            G#m      A\nSeja o que Deus quiser eu sei\n                E     B9    D\nQue amargo é o mundo sem você"
         },
         {
-          "id": "blk-mx0nlbsz-r0wpr",
+          "id": "blk-mx9k7qr1-ccdvv",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -3490,11 +3474,54 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO",
-          "lyrics": ""
+          "chords": "E  B9  C#m  G#m  A  E  B9",
+          "lyrics": "Você me entorpeceu, e desapareceu\nVou ficando sem ar\nO mundo me esqueceu, meu sol escureceu",
+          "detail": "E            B9   C#m\n  Você me entorpeceu\n         G#m A\nE desapareceu\n       E        B9\nVou ficando sem ar\nE            B9    C#m\n  O mundo me esqueceu\n             G#m A\nMeu sol escureceu"
         },
         {
-          "id": "blk-mx0nlbsz-jdbka",
+          "id": "blk-mx9k7qr1-cdud9",
+          "label": "",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "G#m  F#m  ·  G#m  A  B  E",
+          "lyrics": "Vou ficando sem ar, esperando você voltar",
+          "detail": "     G#m F#m\nVou ficando sem ar\n   G#m   A       B     E\nEsperando você voltar"
+        },
+        {
+          "id": "blk-mx9k7qr1-9e330",
+          "label": "Terceira Parte",
+          "chordBg": "#8db4e2",
+          "chordText": "#111111",
+          "lyricBg": "#f1f3f5",
+          "lyricColor": "",
+          "lyricBold": false,
+          "lyricItalic": false,
+          "interleaved": false,
+          "chords": "E  B9  C#m  G#m  A  E  B9  ·  D no fim",
+          "lyrics": "É só me recompor, mas eu não sei quem sou\nMe falta um pedaço teu\nQueimando toda fé, seja o que Deus quiser eu sei\nQue amargo é o mundo sem você",
+          "detail": "E            B9 C#m\n  É só me recompor\n            G#m       A\nMas eu não sei quem sou\n               E    B9\nMe falta um pedaço teu\nE            B9    C#m\n  Queimando toda fé\n            G#m      A\nSeja o que Deus quiser eu sei\n                E     B9    D\nQue amargo é o mundo sem você"
+        },
+        {
+          "id": "blk-mx9k7qr1-yberj",
+          "label": "Refrão",
+          "chordBg": "#e69128",
+          "chordText": "#ffffff",
+          "lyricBg": "transparent",
+          "lyricColor": "",
+          "lyricBold": true,
+          "lyricItalic": true,
+          "interleaved": false,
+          "chords": "REFRÃO  ·  termina em B (\"Esperando você\")",
+          "lyrics": "",
+          "detail": "E            B9   C#m\n  Você me entorpeceu\n         G#m A\nE desapareceu\n       E        B9\nVou ficando sem ar\nE            B9    C#m\n  O mundo me esqueceu\n             G#m A\nMeu sol escureceu\n     G#m F#m\nVou ficando sem ar\n   G#m   A       B\nEsperando você"
+        },
+        {
+          "id": "blk-mx9k7qr1-l5wsa",
           "label": "Ponte",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -3503,11 +3530,12 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "F#m  G#m7  A9  B",
-          "lyrics": "Escrevendo minha própria lei, desesperadamente eu sei\nTentando aliviar, tentando não chorar\nPor mais que eu tente esquecer, memórias vem me enlouquecer"
+          "chords": "F#m  G#m  A  B  ·  F#m  G#m  A",
+          "lyrics": "Escrevendo minha própria lei, desesperadamente eu sei\nTentando aliviar, tentando não chorar\nPor mais que eu tente esquecer, memórias vem me enlouquecer",
+          "detail": "F#m\n   Escrevendo minha própria lei\nG#m\n   Desesperadamente eu sei\n A               B\nTentando aliviar, tentando não chorar\nF#m\n   Por mais que eu tente esquecer\nG#m                           A\n   Memórias vem me enlouquecer"
         },
         {
-          "id": "blk-mx0nlbsz-0eccd",
+          "id": "blk-mx9k7qr1-gap4c",
           "label": "",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -3516,24 +3544,26 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "F#m  B  D9",
-          "lyrics": "Minha sentença é você"
+          "chords": "F#m  B9  D",
+          "lyrics": "Minha sentença é você",
+          "detail": "F#m           B9        D\n    Minha sentença é você"
         },
         {
-          "id": "blk-mx0nlbsz-svnqn",
-          "label": "Refrão (Volta)",
-          "chordBg": "#f1b82d",
+          "id": "blk-mx9k7qr1-wen9s",
+          "label": "Refrão Final",
+          "chordBg": "#e69128",
           "chordText": "#ffffff",
           "lyricBg": "transparent",
           "lyricColor": "",
-          "lyricBold": false,
-          "lyricItalic": false,
+          "lyricBold": true,
+          "lyricItalic": true,
           "interleaved": false,
-          "chords": "REFRÃO SEM BATERIA, SÓ VOZ E VIOLÃO\nATÉ \"VOU FICANDO SEM AR\"\nVOLTA A BATERIA EM \"O MUNDO ME ESQUECEU\"",
-          "lyrics": ""
+          "chords": "REFRÃO",
+          "lyrics": "",
+          "detail": "E            B9   C#m\n  Você me entorpeceu\n         G#m A\nE desapareceu\n       E        B9\nVou ficando sem ar\nE            B9    C#m\n  O mundo me esqueceu\n             G#m A\nMeu sol escureceu\n     G#m F#m\nVou ficando sem ar\n   G#m   A       B     E\nEsperando você voltar"
         },
         {
-          "id": "blk-mx0nlbsz-p363j",
+          "id": "blk-mx9k7qr1-79gdz",
           "label": "Final",
           "chordBg": "#1c4587",
           "chordText": "#ffffff",
@@ -3542,7 +3572,7 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "E  B  G#m  A9",
+          "chords": "E  B9  G#m  A",
           "lyrics": ""
         }
       ]
@@ -4210,7 +4240,7 @@
       "accent": "#6a1b4d",
       "blocks": [
         {
-          "id": "blk-mx0nmh9y-f76l0",
+          "id": "blk-mx9k2z7f-rquxi",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -4219,11 +4249,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "A  Bm/A  D  Dm7(6)  (2x)",
+          "chords": "A  Bm  D  Dm",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0nmh9y-vykqc",
+          "id": "blk-mx9k2z7f-wfo6q",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -4232,13 +4262,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "A9  A7M(9)  D  Dm",
+          "chords": "A  A7M  D  Dm",
           "lyrics": "Hoje é o dia, eu quase posso tocar o silêncio\nA casa vazia, só as coisas que você não quis\nMe fazem companhia, eu fico à vontade",
-          "lineSpacing": 80,
-          "detail": " A9       A7M(9)\nHoje é o dia\n     D               Dm\nEu quase posso tocar o silêncio\n   A9     A7M(9)\nA casa vazia\n D                  Dm\nSó as coisas que você não quis\n    A9          A7M(9)\nMe fazem companhia\n    D\nEu fico à vontade"
+          "detail": " A       A7M\nHoje é o dia\n     D               Dm\nEu quase posso tocar o silêncio\n   A     A7M\nA casa vazia\n D                  Dm\nSó as coisas que você não quis\n    A          A7M\nMe fazem companhia\n    D\nEu fico à vontade"
         },
         {
-          "id": "blk-mx0nmh9y-srgbr",
+          "id": "blk-mx9k2z7f-xriio",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -4252,7 +4281,7 @@
           "detail": "       Dm             Bm       D\nCom a sua ausência aaaahhhh...\n           Bm        D         Dm\nEu já me acostumei a esquecer"
         },
         {
-          "id": "blk-mx0nmh9y-bob1e",
+          "id": "blk-mx9k2z7f-n18j0",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -4261,12 +4290,12 @@
           "lyricBold": true,
           "lyricItalic": true,
           "interleaved": false,
-          "chords": "A9  A5+(9)  D7M  E",
+          "chords": "A  A5+  D  E",
           "lyrics": "Tudo que vai, deixa o gosto, deixa as fotos\nQuanto tempo faz, deixa os dedos, deixa a memória\nEu nem me lembro",
-          "detail": "          A9\nTudo que vai\n         A5+(9)          D7M\nDeixa o gosto, deixa as fotos\n  E           A9\nQuanto tempo faz\n          A5+(9)           D7M\nDeixa os dedos, deixa a memória\n    E\nEu nem me lembro"
+          "detail": "          A\nTudo que vai\n         A5+          D\nDeixa o gosto, deixa as fotos\n  E           A\nQuanto tempo faz\n          A5+           D\nDeixa os dedos, deixa a memória\n    E\nEu nem me lembro"
         },
         {
-          "id": "blk-mx0nmh9y-a5su7",
+          "id": "blk-mx9k2z7f-tng4z",
           "label": "Segunda Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -4275,12 +4304,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "A9  A7M(9)  D  Dm",
+          "chords": "A  A7M  D  Dm",
           "lyrics": "Salas e quartos, somem sem deixar vestígio\nSeu rosto em pedaços, misturado com o que não sobrou\nDo que eu sentia",
-          "detail": " A9       A7M(9)\nSalas e quartos\n D                   Dm\nSomem sem deixar vestígio\n     A9         A7M(9)\nSeu rosto em pedaços\n D                   Dm\nMisturado com o que não sobrou\n     A9       A7M(9)\nDo que eu sentia"
+          "detail": " A       A7M\nSalas e quartos\n D                   Dm\nSomem sem deixar vestígio\n     A         A7M\nSeu rosto em pedaços\n D                   Dm\nMisturado com o que não sobrou\n     A       A7M\nDo que eu sentia"
         },
         {
-          "id": "blk-mx0nmh9y-hi19w",
+          "id": "blk-mx9k2z7f-qfgf8",
           "label": "",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -4294,7 +4323,7 @@
           "detail": "    D                        Dm    Bm\nEu lembro dos filmes que eu nunca vi\nD           Bm             D         Dm\n  Passando sem parar em algum lugar"
         },
         {
-          "id": "blk-mx0nmh9y-p3liu",
+          "id": "blk-mx9k2z7f-z9td0",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -4305,10 +4334,10 @@
           "interleaved": false,
           "chords": "REFRÃO + 2ª VEZ",
           "lyrics": "Fica o gosto, ficam as fotos\nQuanto tempo faz, ficam os dedos, fica a memória\nEu nem me lembro mais",
-          "detail": "        A5+(9)          D7M\nFica o gosto, ficam as fotos\n  E           A9\nQuanto tempo faz\n          A5+(9)          D7M\nFicam os dedos, fica a memória\n    E\nEu nem me lembro mais"
+          "detail": "        A5+          D\nFica o gosto, ficam as fotos\n  E           A\nQuanto tempo faz\n          A5+          D\nFicam os dedos, fica a memória\n    E\nEu nem me lembro mais"
         },
         {
-          "id": "blk-mx0nmh9y-u8r5o",
+          "id": "blk-mx9k2z7f-e0j3e",
           "label": "Solo",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -4317,11 +4346,11 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "A  Bm/A  D  Dm7(6)  (2x)",
+          "chords": "A  Bm  D  Dm",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0nmh9y-20mii",
+          "id": "blk-mx9k2z7f-cyzhi",
           "label": "Ponte",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -4330,12 +4359,12 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "A  Bm/A  D  Dm6",
+          "chords": "A  Bm  D  Dm",
           "lyrics": "Quanto tempo, eu já nem sei mais o que é meu",
-          "detail": "        A                Bm/A\nQuanto tempo, eu já nem sei\n              D  Dm6\nmais o que é meu"
+          "detail": "        A                Bm\nQuanto tempo, eu já nem sei\n              D  Dm\nmais o que é meu"
         },
         {
-          "id": "blk-mx0nmh9y-jooj0",
+          "id": "blk-mx9k2z7f-birl1",
           "label": "",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -4344,12 +4373,12 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "A  A5-  A11  Dm7",
+          "chords": "A  A7M  D  Dm",
           "lyrics": "Nem quando, nem onde",
-          "detail": "      A        A5-  A11  Dm7\nNem quando, nem onde"
+          "detail": "      A         A7M  D  Dm\nNem quando, nem onde"
         },
         {
-          "id": "blk-mx0nmh9y-urkve",
+          "id": "blk-mx9k2z7f-sfi1g",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -4362,7 +4391,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0nmh9y-uqwlq",
+          "id": "blk-mx9k2z7f-34kuc",
           "label": "Final",
           "chordBg": "#1c4587",
           "chordText": "#ffffff",
@@ -4371,9 +4400,9 @@
           "lyricBold": true,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "A5+(9)  D7M  E  A9  (repete)",
+          "chords": "A5+  D  E  A  (repete)",
           "lyrics": "Eu nem me lembro mais (4x)",
-          "detail": "    A5+(9)        D7M\nEu nem me lembro mais\n    E             A9\nEu nem me lembro mais\n    A5+(9)        D7M\nEu nem me lembro mais\n    E\nEu nem me lembro mais"
+          "detail": "    A5+        D\nEu nem me lembro mais\n    E             A\nEu nem me lembro mais\n    A5+        D\nEu nem me lembro mais\n    E\nEu nem me lembro mais"
         }
       ]
     },
@@ -4635,7 +4664,7 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "Dm7  Am7  Gm7",
-          "lyrics": "Na moral, na moral **(Só na moral)**\nNa moral.\nNa moral, na moral **(Só na moral)**\nNa moral."
+          "lyrics": ""
         },
         {
           "id": "nm-5",
@@ -4659,8 +4688,8 @@
           "lyricColor": "#111111",
           "lyricBold": true,
           "lyricItalic": false,
-          "interleaved": true,
-          "chords": "Bb7   Am7   D4\nD                                    Bb7\n              Am7                  Gm7",
+          "interleaved": false,
+          "chords": "Bb7   Am7   D4   D   Bb7   Am7     Gm7",
           "lyrics": "Quando tudo parece não ter lógica\nBombas de amor, tiros de amor, drogas de amor\nQualquer paranóia vai virar prazer de viver"
         },
         {
@@ -4674,7 +4703,7 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "Dm7  Am7  Gm7",
-          "lyrics": "Na moral, na moral **(Só na moral)**\nNa moral.\nNa moral, na moral **(Só na moral)**\nNa moral."
+          "lyrics": ""
         },
         {
           "id": "nm-8",
@@ -5008,7 +5037,7 @@
       "accent": "#f1b82d",
       "blocks": [
         {
-          "id": "blk-mx0rr9yq-l1wnt",
+          "id": "blk-mx9k4bzc-57xm2",
           "label": "Introdução",
           "chordBg": "#2d5a27",
           "chordText": "#ffffff",
@@ -5021,7 +5050,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rr9yq-nwnl7",
+          "id": "blk-mx9k4bzc-ljbmi",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -5031,10 +5060,11 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "A  E  G  D",
-          "lyrics": "Ei, dor, eu não te escuto mais\nVocê não me leva a nada\nEi, medo, eu não te escuto mais\nVocê não me leva a nada"
+          "lyrics": "Ei, dor, eu não te escuto mais\nVocê não me leva a nada\nEi, medo, eu não te escuto mais\nVocê não me leva a nada",
+          "detail": "A\nEi, dor\n             E\nEu não te escuto mais\n   G                  D\nVocê não me leva a nada\nA\nEi, medo\n             E\nEu não te escuto mais\n   G                  D\nVocê não me leva a nada"
         },
         {
-          "id": "blk-mx0rr9yq-p9e4o",
+          "id": "blk-mx9k4bzc-5pby0",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -5044,10 +5074,11 @@
           "lyricItalic": true,
           "interleaved": false,
           "chords": "A  E  D  A  (2x)",
-          "lyrics": "E se quiser saber pra onde eu vou\nPra onde tenha Sol, é pra lá que eu vou (2x)"
+          "lyrics": "E se quiser saber pra onde eu vou\nPra onde tenha Sol, é pra lá que eu vou (2x)",
+          "detail": "A\n  E se quiser saber\n    E\nPra onde eu vou\n    D\nPra onde tenha Sol\nA\nÉ pra lá que eu vou\n\nA\n  E se quiser saber\n    E\nPra onde eu vou\n    D\nPra onde tenha Sol\nA\nÉ pra lá que eu vou"
         },
         {
-          "id": "blk-mx0rr9yq-umja2",
+          "id": "blk-mx9k4bzc-7f5rw",
           "label": "Interlúdio",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -5060,7 +5091,7 @@
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rr9yq-cc47q",
+          "id": "blk-mx9k4bzc-q3ntu",
           "label": "Primeira Parte",
           "chordBg": "#8db4e2",
           "chordText": "#111111",
@@ -5070,10 +5101,11 @@
           "lyricItalic": false,
           "interleaved": false,
           "chords": "PRIMEIRA PARTE (repete)",
-          "lyrics": ""
+          "lyrics": "",
+          "detail": "A\nEi, dor\n             E\nEu não te escuto mais\n   G                  D\nVocê não me leva a nada\nA\nEi, medo\n             E\nEu não te escuto mais\n   G                  D\nVocê não me leva a nada"
         },
         {
-          "id": "blk-mx0rr9yq-nz6kg",
+          "id": "blk-mx9k4bzc-vkh9v",
           "label": "Refrão",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
@@ -5083,10 +5115,11 @@
           "lyricItalic": true,
           "interleaved": false,
           "chords": "REFRÃO",
-          "lyrics": ""
+          "lyrics": "",
+          "detail": "A\n  E se quiser saber\n    E\nPra onde eu vou\n    D\nPra onde tenha Sol\nA\nÉ pra lá que eu vou\n\nA\n  E se quiser saber\n    E\nPra onde eu vou\n    D\nPra onde tenha Sol\nA\nÉ pra lá que eu vou"
         },
         {
-          "id": "blk-mx0rr9yq-9g7ko",
+          "id": "blk-mx9k4bzc-c138s",
           "label": "Solo",
           "chordBg": "#2b78e4",
           "chordText": "#ffffff",
@@ -5095,12 +5128,12 @@
           "lyricBold": false,
           "lyricItalic": false,
           "interleaved": false,
-          "chords": "G/A  A  G/A  A  (2x)",
+          "chords": "G  A  G  A  (2x)",
           "lyrics": ""
         },
         {
-          "id": "blk-mx0rr9yq-r0med",
-          "label": "Refrão",
+          "id": "blk-mx9k4bzc-wgg52",
+          "label": "Refrão Final",
           "chordBg": "#e69128",
           "chordText": "#ffffff",
           "lyricBg": "transparent",
@@ -5109,7 +5142,8 @@
           "lyricItalic": true,
           "interleaved": false,
           "chords": "REFRÃO",
-          "lyrics": ""
+          "lyrics": "",
+          "detail": "A\n  E se quiser saber\n    E\nPra onde eu vou\n    D\nPra onde tenha Sol\nA\nÉ pra lá que eu vou\n\nA\n  E se quiser saber\n    E\nPra onde eu vou\n    D\nPra onde tenha Sol\nA\nÉ pra lá que eu vou"
         }
       ]
     },
@@ -5716,6 +5750,11 @@
       "band": "Repertório Sr Lakes",
       "items": [
         {
+          "id": "it-mxa8dtrk-hewtc",
+          "type": "song",
+          "songId": "song-na-moral"
+        },
+        {
           "id": "it-mx0h53nz-q8d4m",
           "type": "divider",
           "title": "Abertura"
@@ -5948,5 +5987,5 @@
       ]
     }
   ],
-  "salvoEm": "2026-11-28T19:23:30.043Z"
+  "salvoEm": "2026-12-05T10:55:28.305Z"
 }
