@@ -5985,7 +5985,259 @@
           "songId": "song-mx0sjnac-r0bs7"
         }
       ]
+    },
+    {
+      "id": "set-mxjjp061-rgt9f",
+      "name": "SR LAKES — SHOW COMPLETO | NOVA SEQUÊNCIA",
+      "band": "SR Lakes",
+      "items": [
+        {
+          "id": "it-mxjjoz6g-jtaky",
+          "type": "divider",
+          "title": "ABERTURA DE IMPACTO"
+        },
+        {
+          "id": "it-mxjjoz6g-ux5c1",
+          "type": "song",
+          "songId": "song-mx0h4rff-7cop9"
+        },
+        {
+          "id": "it-mxjjoz6g-wzvua",
+          "type": "song",
+          "songId": "song-sua-maneira"
+        },
+        {
+          "id": "it-mxjjoz6g-yk51k",
+          "type": "song",
+          "songId": "song-meu-erro"
+        },
+        {
+          "id": "it-mxjjoz6g-8keys",
+          "type": "song",
+          "songId": "song-na-moral"
+        },
+        {
+          "id": "it-mxjjoz6g-mmsmf",
+          "type": "song",
+          "songId": "song-ana-julia"
+        },
+        {
+          "id": "it-mxjjp061-k3wq3",
+          "type": "divider",
+          "title": "FALA — Boa noite e apresentação da banda"
+        },
+        {
+          "id": "it-mxjjp061-qkqx9",
+          "type": "divider",
+          "title": "NOSTALGIA DOS ANOS 2000"
+        },
+        {
+          "id": "it-mxjjp061-534ln",
+          "type": "song",
+          "songId": "song-mx0h44mp-4lasu"
+        },
+        {
+          "id": "it-mxjjp061-rvpoz",
+          "type": "song",
+          "songId": "song-mx0h45li-vk8h3"
+        },
+        {
+          "id": "it-mxjjp061-n82ni",
+          "type": "song",
+          "songId": "song-mx0h49ge-ip9rh"
+        },
+        {
+          "id": "it-mxjjp061-xs5pp",
+          "type": "song",
+          "songId": "song-mx0riowc-0v2gj"
+        },
+        {
+          "id": "it-mxjjp061-xsghm",
+          "type": "song",
+          "songId": "song-mx0h4aex-ml42k"
+        },
+        {
+          "id": "it-mxjjp061-7cks0",
+          "type": "song",
+          "songId": "song-mx0h4bdn-z3rmx"
+        },
+        {
+          "id": "it-mxjjp061-x3tmy",
+          "type": "divider",
+          "title": "O PÚBLICO CANTA"
+        },
+        {
+          "id": "it-mxjjp061-hs2mz",
+          "type": "song",
+          "songId": "song-mx0h4cdr-rrfqz"
+        },
+        {
+          "id": "it-mxjjp061-oc10x",
+          "type": "song",
+          "songId": "song-mx0h4dch-ks7zn"
+        },
+        {
+          "id": "it-mxjjp061-i1xz7",
+          "type": "song",
+          "songId": "song-mx0h4e9u-siu33"
+        },
+        {
+          "id": "it-mxjjp061-3aqlr",
+          "type": "song",
+          "songId": "song-mx0h4f9w-79xs8"
+        },
+        {
+          "id": "it-mxjjp061-ac2hu",
+          "type": "song",
+          "songId": "song-o-sol"
+        },
+        {
+          "id": "it-mxjjp061-rojqm",
+          "type": "song",
+          "songId": "song-mx0h48gf-f6l1r"
+        },
+        {
+          "id": "it-mxjjp061-qsf7a",
+          "type": "divider",
+          "title": "GROOVE, REGGAE E SOUL"
+        },
+        {
+          "id": "it-mxjjp061-2f149",
+          "type": "song",
+          "songId": "song-mx0h4sb2-ko2f5"
+        },
+        {
+          "id": "it-mxjjp061-wqxdh",
+          "type": "song",
+          "songId": "song-mx0s21pt-h5xtu"
+        },
+        {
+          "id": "it-mxjjp061-k598d",
+          "type": "song",
+          "songId": "song-mx0h4gbg-11r38"
+        },
+        {
+          "id": "it-mxjjp061-dzagg",
+          "type": "song",
+          "songId": "song-mx0rqk5v-hbwek"
+        },
+        {
+          "id": "it-mxjjp061-rcka3",
+          "type": "song",
+          "songId": "song-mx0h4tbc-wv788"
+        },
+        {
+          "id": "it-mxjjp061-a2rdh",
+          "type": "song",
+          "songId": "song-mx0lc941-iboty"
+        },
+        {
+          "id": "it-mxjjp061-3l40f",
+          "type": "song",
+          "songId": "song-mx0sjnac-r0bs7"
+        },
+        {
+          "id": "it-mxjjp061-p38dj",
+          "type": "divider",
+          "title": "CONEXÃO EMOCIONAL"
+        },
+        {
+          "id": "it-mxjjp061-3y6qh",
+          "type": "song",
+          "songId": "song-mx0h47ir-1sp5c"
+        },
+        {
+          "id": "it-mxjjp061-vkm5n",
+          "type": "song",
+          "songId": "song-mx0h46k7-yz8g8"
+        },
+        {
+          "id": "it-mxjjp061-k8liy",
+          "type": "song",
+          "songId": "song-mx0h4h65-sq05d"
+        },
+        {
+          "id": "it-mxjjp061-bintv",
+          "type": "song",
+          "songId": "song-mx0h4wap-x7e3s"
+        },
+        {
+          "id": "it-mxjjp061-3qvu8",
+          "type": "song",
+          "songId": "song-whats-up"
+        },
+        {
+          "id": "it-mxjjp061-5fwsl",
+          "type": "divider",
+          "title": "GUITARRAS E ROCK"
+        },
+        {
+          "id": "it-mxjjp061-lza0q",
+          "type": "song",
+          "songId": "song-mx0h4var-zzbh0"
+        },
+        {
+          "id": "it-mxjjp061-pka9l",
+          "type": "song",
+          "songId": "song-mx0h4ua5-bcymu"
+        },
+        {
+          "id": "it-mxjjp061-ndp2v",
+          "type": "song",
+          "songId": "song-mx0h4laf-dn0uw"
+        },
+        {
+          "id": "it-mxjjp061-2mnjd",
+          "type": "song",
+          "songId": "song-mx0rvnbw-armrf"
+        },
+        {
+          "id": "it-mxjjp061-scz67",
+          "type": "song",
+          "songId": "song-mx0h4oge-xoqx9"
+        },
+        {
+          "id": "it-mxjjp061-2yy4g",
+          "type": "song",
+          "songId": "song-mx0h4phn-3ypls"
+        },
+        {
+          "id": "it-mxjjp061-mdups",
+          "type": "divider",
+          "title": "GRANDE FINAL"
+        },
+        {
+          "id": "it-mxjjp061-831pu",
+          "type": "song",
+          "songId": "song-mx0h4mg2-4p8wj"
+        },
+        {
+          "id": "it-mxjjp061-8jgm2",
+          "type": "song",
+          "songId": "song-mx0h4ng2-pfqu1"
+        },
+        {
+          "id": "it-mxjjp061-5mjpu",
+          "type": "song",
+          "songId": "song-mx0h4qgh-0pnj9"
+        },
+        {
+          "id": "it-mxjjp061-xyyxi",
+          "type": "song",
+          "songId": "song-mx0h4x2i-m38ur"
+        },
+        {
+          "id": "it-mxjjp061-a2en1",
+          "type": "song",
+          "songId": "song-tempo-perdido"
+        },
+        {
+          "id": "it-mxjjp061-9smno",
+          "type": "song",
+          "songId": "song-primeiros-erros"
+        }
+      ]
     }
   ],
-  "salvoEm": "2026-12-05T10:55:28.305Z"
+  "salvoEm": "2026-12-11T22:16:14.809Z"
 }
